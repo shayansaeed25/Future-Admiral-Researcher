@@ -40,7 +40,7 @@
         "[Macro_CPI_PPI] The Fed is likely to raise rates in December. What it means for your holiday spending - CNBC",
         "[Macro_CPI_PPI] Another Hot Inflation Reading Keeps Fed on Track to Raise Rates Again - The New York Times",
         "[Geopolitics_Iran_US] Iran used Elon Musk\u2019s Starlink to help wage attacks against U.S. - The Washington Post",
-        "[Geopolitics_Iran_US] Iran Update, November 27, 2026 - Institute for the Study of War",
+        "[Geopolitics_Iran_US] Iran Update, November 28, 2026 - Institute for the Study of War",
         "[Geopolitics_Iran_US] Nikki Haley urges Trump to end Iran war through economic pressure, abandon negotiations - The Jerusalem Post",
         "[Geopolitics_Iran_US] Saudi-led coalition strikes Houthi targets as the Iran-backed group vows to hit key ports - CNBC",
         "[World] Israeli leadership rivals discuss differences but no more talks planned, reports say",
@@ -55,7 +55,7 @@
       "news_sentiment": 0.48,
       "notes": [
         "US10Y 4.94% (-0.12pp 5d)",
-        "Dollar +0.1% 5d",
+        "Dollar +0.2% 5d",
         "Oil $83 (-19% 20d)",
         "VIX 23.8",
         "Nasdaq +1.0% 5d",
@@ -69,7 +69,7 @@
       ],
       "total": 2
     },
-    "fetched_utc": "2026-11-29T22:05:26.143168+00:00",
+    "fetched_utc": "2026-11-29T22:52:40.482876+00:00",
     "ok": true
   },
   "paused_until": "2026-11-23T18:05:29.663774+00:00"
