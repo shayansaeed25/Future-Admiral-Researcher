@@ -4,7 +4,7 @@
     "ETH-USDT": "2026-11-29T16:05:31.638108+00:00",
     "TRX-USDT": "2026-11-29T15:05:27.360165+00:00"
   },
-  "last_briefing_slot": "2026-11-29-3",
+  "last_briefing_slot": "2026-11-29-4",
   "last_feed_alert_utc": "",
   "last_heartbeat_date": "2026-11-29",
   "last_signal_candle_ts": {
@@ -38,15 +38,15 @@
         "[Macro_CPI_PPI] Inflation Continues to Climb, Fed Poised to Raise Interest Rates | National News | U.S. News - U.S. News & World Report",
         "[Macro_CPI_PPI] The Fed is likely to raise rates in December. What it means for your holiday spending - CNBC",
         "[Macro_CPI_PPI] Another Hot Inflation Reading Keeps Fed on Track to Raise Rates Again - The New York Times",
-        "[Macro_CPI_PPI] Will US jobs data ease calls for higher interest rates? - Financial Times",
+        "[Macro_CPI_PPI] Inflation gets worse. Now the Fed has no choice but to raise U.S. interest rates. - MarketWatch",
         "[Geopolitics_Iran_US] Iran used Elon Musk\u2019s Starlink to help wage attacks against U.S. - The Washington Post",
         "[Geopolitics_Iran_US] Iran Update, November 28, 2026 - Institute for the Study of War",
+        "[Geopolitics_Iran_US] Did Iran use Musk\u2019s Starlink in attacks against US forces? - Al Jazeera",
         "[Geopolitics_Iran_US] US disables ship trying to leave Iran, as Tehran vows to confront blockade - Reuters",
-        "[Geopolitics_Iran_US] Iran Used Elon Musk\u2019s Starlink to Strike US Military Bases in the Middle East, WP Reports - UNITED24 Media",
         "[World] Israeli leadership rivals discuss differences but no more talks planned, reports say",
-        "[World] Spaniards vote in general election with PM Sanchez in tight race",
         "[World] 'They just kept killing': Ex-president's murder trial to re-open memories of violent drug war",
         "[World] Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty",
+        "[World] Switzerland votes to ease strict arms export rules",
         "[CNBC_Economy] Saudi Arabia shifts Vision 2030 spending amid economic and security pressure",
         "[CNBC_Economy] China\u2019s factories are growing profits again, but the AI boom is picking the winners",
         "[CNBC_Economy] Spain\u2019s Pablo Hern\u00e1ndez de Cos set to lead European Central Bank",
@@ -69,7 +69,7 @@
       ],
       "total": 2
     },
-    "fetched_utc": "2026-11-29T15:05:28.146124+00:00",
+    "fetched_utc": "2026-11-29T16:05:34.488192+00:00",
     "ok": true
   },
   "paused_until": "2026-11-23T18:05:29.663774+00:00"
