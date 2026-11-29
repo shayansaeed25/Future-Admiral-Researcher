@@ -35,14 +35,6 @@
       ],
       "fear_greed": 11,
       "headlines": [
-        "[Macro_CPI_PPI] Inflation Continues to Climb, Fed Poised to Raise Interest Rates | National News | U.S. News - U.S. News & World Report",
-        "[Macro_CPI_PPI] The Fed is likely to raise rates in December. What it means for your holiday spending - CNBC",
-        "[Macro_CPI_PPI] Another Hot Inflation Reading Keeps Fed on Track to Raise Rates Again - The New York Times",
-        "[Macro_CPI_PPI] Will US jobs data ease calls for higher interest rates? - Financial Times",
-        "[Geopolitics_Iran_US] Iran used Elon Musk\u2019s Starlink to help wage attacks against U.S. - The Washington Post",
-        "[Geopolitics_Iran_US] Iran Update, November 28, 2026 - Institute for the Study of War",
-        "[Geopolitics_Iran_US] Iran Used Elon Musk\u2019s Starlink to Strike US Military Bases in the Middle East, WP Reports - UNITED24 Media",
-        "[Geopolitics_Iran_US] US disables ship trying to leave Iran, as Tehran vows to confront blockade - Reuters",
         "[World] Israeli leadership rivals discuss differences but no more talks planned, reports say",
         "[World] 'They just kept killing': Ex-president's murder trial to re-open memories of violent drug war",
         "[World] Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty",
@@ -50,7 +42,15 @@
         "[CNBC_Economy] Saudi Arabia shifts Vision 2030 spending amid economic and security pressure",
         "[CNBC_Economy] China\u2019s factories are growing profits again, but the AI boom is picking the winners",
         "[CNBC_Economy] Spain\u2019s Pablo Hern\u00e1ndez de Cos set to lead European Central Bank",
-        "[CNBC_Economy] U.S. tariff-hike threats pile pressure on partners to sign trade deals"
+        "[CNBC_Economy] U.S. tariff-hike threats pile pressure on partners to sign trade deals",
+        "[Crypto] Top cryptographers form review group as rumors swirl over AI breakthroughs in encryption",
+        "[Crypto] Binance founder CZ blasts \u2018outrageously false\u2019 Netflix FTX show \u2018The Altruists\u2019",
+        "[Crypto] Latvia's central bank pushes back on bitcoin reserve plans, takes cautious line on tokenization",
+        "[Crypto] Tether adds $10 million in Bitdeer stock after holding through an 87% drop",
+        "[Cointelegraph] Here\u2019s what happened in crypto today",
+        "[Cointelegraph] Crypto ATM kiosks face potential January deadline in Massachusetts: Report",
+        "[Cointelegraph] AI agents can already move money \u2014 who is accountable when they get it wrong?",
+        "[Cointelegraph] Pots Money IBS exploit drains $5.71M in USDT on BNB Chain"
       ],
       "news_sentiment": 0.48,
       "notes": [
@@ -69,7 +69,7 @@
       ],
       "total": 2
     },
-    "fetched_utc": "2026-11-29T18:05:28.228479+00:00",
+    "fetched_utc": "2026-11-29T19:05:26.138594+00:00",
     "ok": true
   },
   "paused_until": "2026-11-23T18:05:29.663774+00:00"
