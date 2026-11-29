@@ -36,12 +36,12 @@
       "fear_greed": 11,
       "headlines": [
         "[Macro_CPI_PPI] Inflation Continues to Climb, Fed Poised to Raise Interest Rates | National News | U.S. News - U.S. News & World Report",
+        "[Macro_CPI_PPI] The Fed Is All but Guaranteed to Hike Rates in December. Here's the Good News for Investors. - The Motley Fool",
         "[Macro_CPI_PPI] The Fed is likely to raise rates in December. What it means for your holiday spending - CNBC",
         "[Macro_CPI_PPI] Another Hot Inflation Reading Keeps Fed on Track to Raise Rates Again - The New York Times",
-        "[Macro_CPI_PPI] The Fed Is All but Guaranteed to Hike Rates in December. Here's the Good News for Investors. - The Motley Fool",
         "[Geopolitics_Iran_US] Iran used Elon Musk\u2019s Starlink to help wage attacks against U.S. - The Washington Post",
         "[Geopolitics_Iran_US] Iran Update, November 27, 2026 - Institute for the Study of War",
-        "[Geopolitics_Iran_US] Asia still stuck in Trump\u2019s Iran quagmire - East Asia Forum",
+        "[Geopolitics_Iran_US] Nikki Haley urges Trump to end Iran war through economic pressure, abandon negotiations - The Jerusalem Post",
         "[Geopolitics_Iran_US] Saudi-led coalition strikes Houthi targets as the Iran-backed group vows to hit key ports - CNBC",
         "[World] Israeli leadership rivals discuss differences but no more talks planned, reports say",
         "[World] 'They just kept killing': Ex-president's murder trial to re-open memories of violent drug war",
@@ -69,7 +69,7 @@
       ],
       "total": 2
     },
-    "fetched_utc": "2026-11-29T21:05:26.982848+00:00",
+    "fetched_utc": "2026-11-29T22:05:26.143168+00:00",
     "ok": true
   },
   "paused_until": "2026-11-23T18:05:29.663774+00:00"
