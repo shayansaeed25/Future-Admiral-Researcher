@@ -35,22 +35,22 @@
       ],
       "fear_greed": 11,
       "headlines": [
+        "[Macro_CPI_PPI] Monetary Policy - Federal Reserve (.gov)",
         "[Macro_CPI_PPI] The Fed is likely to raise rates in December. What it means for your holiday spending - CNBC",
         "[Macro_CPI_PPI] Inflation Continues to Climb, Fed Poised to Raise Interest Rates | National News | U.S. News - U.S. News & World Report",
-        "[Macro_CPI_PPI] What is the relationship between inflation, interest rates, and economic growth, and what does it mean for the new Federal Reserve chair? - Equitable Growth",
         "[Macro_CPI_PPI] Another Hot Inflation Reading Keeps Fed on Track to Raise Rates Again - The New York Times",
-        "[World] Israeli leadership rivals to hold critical talks to break election deadlock",
+        "[Geopolitics_Iran_US] Iran used Elon Musk\u2019s Starlink to help wage attacks against U.S. - The Washington Post",
+        "[Geopolitics_Iran_US] Iran Update, November 28, 2026 - Institute for the Study of War",
+        "[Geopolitics_Iran_US] Iran Update, November 27, 2026 - Critical Threats",
+        "[Geopolitics_Iran_US] The Iran war could shatter rising expectations of surplus oil supply in coming months - CNBC",
+        "[World] Israeli leadership rivals begin talks to break election deadlock",
         "[World] 'They just kept killing': Ex-president's murder trial to re-open memories of violent drug war",
         "[World] Spaniards vote in general election with PM Sanchez in tight race",
         "[World] Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty",
         "[CNBC_Economy] Saudi Arabia shifts Vision 2030 spending amid economic and security pressure",
         "[CNBC_Economy] China\u2019s factories are growing profits again, but the AI boom is picking the winners",
         "[CNBC_Economy] Spain\u2019s Pablo Hern\u00e1ndez de Cos set to lead European Central Bank",
-        "[CNBC_Economy] U.S. tariff-hike threats pile pressure on partners to sign trade deals",
-        "[Crypto] Latvia's central bank pushes back on bitcoin reserve plans, takes cautious line on tokenization",
-        "[Crypto] Tether adds $10 million in Bitdeer stock after holding through an 87% drop",
-        "[Crypto] Bybit\u2019s $1.4 billion hack postmortem is ready. You won\u2019t get to see it.",
-        "[Crypto] Bitcoin not delivering: The bear market has digital asset veteran questioning BTC's value"
+        "[CNBC_Economy] U.S. tariff-hike threats pile pressure on partners to sign trade deals"
       ],
       "news_sentiment": 0.48,
       "notes": [
@@ -69,7 +69,7 @@
       ],
       "total": 2
     },
-    "fetched_utc": "2026-11-29T09:05:47.198816+00:00",
+    "fetched_utc": "2026-11-29T10:05:37.639638+00:00",
     "ok": true
   },
   "paused_until": "2026-11-23T18:05:29.663774+00:00"
