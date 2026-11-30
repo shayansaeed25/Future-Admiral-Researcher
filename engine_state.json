@@ -42,8 +42,8 @@
         "[Macro_CPI_PPI] The Fed Is All but Guaranteed to Hike Rates in December. Here's the Good News for Investors. - Yahoo Finance",
         "[Geopolitics_Iran_US] Exclusive: Iran\u2019s top security official vows to inflict \u2018economic crisis\u2019 if US restarts conflict - CNN",
         "[Geopolitics_Iran_US] Iran war live: US troop levels \u2018lowest yet\u2019 after \u2018decisive attacks\u2019 \u2013 IRGC - Al Jazeera",
-        "[Geopolitics_Iran_US] Live Updates: Iran threatens to inflict \"greatest economic crisis of the century\" if U.S. restarts war - CBS News",
         "[Geopolitics_Iran_US] Iran live updates: CENTCOM claims strike on Iranian minelaying drone - ABC News - Breaking News, Latest News and Videos",
+        "[Geopolitics_Iran_US] Live Updates: Iran threatens to inflict \"greatest economic crisis of the century\" if U.S. restarts war - CBS News",
         "[World] Spain's right wing seeks coalition as PM resigns as party leader over election loss",
         "[World] What Spain's election means for Europe",
         "[World] New Israeli government is opportunity for reset, Unrwa chief tells BBC",
@@ -55,11 +55,11 @@
       ],
       "news_sentiment": -1.0,
       "notes": [
-        "US10Y 4.93% (+0.02pp 5d)",
+        "US10Y 4.92% (+0.01pp 5d)",
         "Dollar +0.6% 5d",
         "Oil $83 (-21% 20d)",
-        "VIX 22.1",
-        "Nasdaq +8.0% 5d",
+        "VIX 21.6",
+        "Nasdaq +8.2% 5d",
         "Fear&Greed 19",
         "News: Macro-: rate hike, Macro-: rate hike"
       ],
@@ -71,7 +71,7 @@
       ],
       "total": 1
     },
-    "fetched_utc": "2026-11-30T20:05:37.948891+00:00",
+    "fetched_utc": "2026-11-30T21:05:33.624385+00:00",
     "ok": true
   },
   "paused_until": "2026-11-23T18:05:29.663774+00:00"
