@@ -20,7 +20,7 @@
     "LINK-USDT": 1794880800000,
     "LTC-USDT": 1795298400000,
     "OP-USDT": 1795064400000,
-    "TRX-USDT": 1795777200000,
+    "TRX-USDT": 1796043600000,
     "XRP-USDT": 1794751200000
   },
   "loss_streak": 0,
@@ -45,7 +45,7 @@
         "[Geopolitics_Iran_US] Iran Update, November 29, 2026 - Institute for the Study of War",
         "[Geopolitics_Iran_US] Iran used Elon Musk\u2019s Starlink to help wage attacks against U.S. - The Washington Post",
         "[Geopolitics_Iran_US] Iran threatens to target US data centers in Middle East if war resumes - Anadolu Ajans\u0131",
-        "[World] New Mexico recaptures pregnant inmate who took control of police vehicle",
+        "[World] Pregnant inmate who took police vehicle recaptured in New Mexico",
         "[World] Kim Jong Un to visit China, says state media",
         "[World] Modi revives bill to dramatically redraw India's political map",
         "[World] More than 100 aftershocks so far recorded after Los Angeles earthquake",
@@ -56,10 +56,10 @@
       ],
       "news_sentiment": -1.0,
       "notes": [
-        "US10Y 4.94% (-0.12pp 5d)",
+        "US10Y 4.94% (+0.02pp 5d)",
         "Dollar +0.5% 5d",
-        "Oil $84 (-20% 20d)",
-        "VIX 23.6",
+        "Oil $84 (-19% 20d)",
+        "VIX 23.8",
         "Nasdaq +1.0% 5d",
         "Fear&Greed 19",
         "News: Macro-: rate hike, Macro-: rate hike"
@@ -71,7 +71,7 @@
       ],
       "total": 0
     },
-    "fetched_utc": "2026-11-30T13:05:40.454207+00:00",
+    "fetched_utc": "2026-11-30T14:05:34.885869+00:00",
     "ok": true
   },
   "paused_until": "2026-11-23T18:05:29.663774+00:00"
