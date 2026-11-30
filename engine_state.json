@@ -27,9 +27,7 @@
     "data": {
       "blackout": false,
       "blackout_reason": "",
-      "catalysts": [
-        "Geopolitics+: trade deal"
-      ],
+      "catalysts": [],
       "errors": [
         "FREDcsv T10YIE: ReadTimeout HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed "
       ],
@@ -44,32 +42,30 @@
         "[Geopolitics_Iran_US] Ghalibaf claims Iran ready for another war, was victorious over Israel, US - The Jerusalem Post",
         "[Geopolitics_Iran_US] Trump suggested that Iran may have used Starlink to attack U.S. troops in the Middle East - \u0423\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u0456 \u041d\u0430\u0446\u0456\u043e\u043d\u0430\u043b\u044c\u043d\u0456 \u041d\u043e\u0432\u0438\u043d\u0438 (\u0423\u041d\u041d)",
         "[World] Israeli leadership rivals discuss differences but no more talks planned, reports say",
-        "[World] 'They just kept killing': Ex-president's murder trial to re-open memories of violent drug war",
-        "[World] Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty",
         "[World] Switzerland votes to ease strict arms export rules",
+        "[World] North Korean barbecue boom points to cash influx from war and cyber-crime",
+        "[World] About 2,000 migrants arrive in Crete by boat since Friday, Greek officials say",
+        "[CNBC_Economy] Bank of Japan flags monthly core inflation could exceed 3% in 2027",
         "[CNBC_Economy] Saudi Arabia shifts Vision 2030 spending amid economic and security pressure",
         "[CNBC_Economy] China\u2019s factories are growing profits again, but the AI boom is picking the winners",
-        "[CNBC_Economy] Spain\u2019s Pablo Hern\u00e1ndez de Cos set to lead European Central Bank",
-        "[CNBC_Economy] U.S. tariff-hike threats pile pressure on partners to sign trade deals"
+        "[CNBC_Economy] Spain\u2019s Pablo Hern\u00e1ndez de Cos set to lead European Central Bank"
       ],
-      "news_sentiment": 0.48,
+      "news_sentiment": 0.0,
       "notes": [
         "US10Y 4.94% (-0.12pp 5d)",
-        "Dollar +0.3% 5d",
+        "Dollar +0.4% 5d",
         "Oil $83 (-20% 20d)",
         "VIX 23.8",
         "Nasdaq +1.0% 5d",
-        "Fear&Greed 19",
-        "News: Geopolitics+: trade deal"
+        "Fear&Greed 19"
       ],
-      "risk": 1,
+      "risk": 0,
       "story": [
-        "extreme retail fear (contrarian whale accumulation zone)",
-        "geopolitical de-escalation / talks progress"
+        "extreme retail fear (contrarian whale accumulation zone)"
       ],
-      "total": 2
+      "total": 1
     },
-    "fetched_utc": "2026-11-30T01:05:37.290787+00:00",
+    "fetched_utc": "2026-11-30T02:05:37.514762+00:00",
     "ok": true
   },
   "paused_until": "2026-11-23T18:05:29.663774+00:00"
