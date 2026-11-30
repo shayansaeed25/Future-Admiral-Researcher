@@ -42,9 +42,9 @@
         "[Macro_CPI_PPI] The Fed Is All but Guaranteed to Hike Rates in December. Here's the Good News for Investors. - Yahoo Finance",
         "[Macro_CPI_PPI] Gold poised for third monthly decline as focus shifts to U.S. jobs data - CNBC",
         "[Geopolitics_Iran_US] Iran threatens to target US data centers in Middle East if war resumes - Anadolu Ajans\u0131",
-        "[Geopolitics_Iran_US] SpaceX denies report that Iran used Starlink in attacks against U.S. - CBS News",
-        "[Geopolitics_Iran_US] Iran used Elon Musk\u2019s Starlink to help wage attacks against U.S. - The Washington Post",
         "[Geopolitics_Iran_US] Iran Update, November 29, 2026 - Institute for the Study of War",
+        "[Geopolitics_Iran_US] Iran used Elon Musk\u2019s Starlink to help wage attacks against U.S. - The Washington Post",
+        "[Geopolitics_Iran_US] Iran vows 'economic crisis of century' if US resumes war - The New Arab",
         "[World] Spain's right-wing parties look to form coalition as S\u00e1nchez quits Socialist Party over election loss",
         "[World] Court rejects Sarkozy appeal in Libya campaign financing case",
         "[World] Pregnant inmate who took police vehicle recaptured in New Mexico",
@@ -56,23 +56,24 @@
       ],
       "news_sentiment": -1.0,
       "notes": [
-        "US10Y 4.98% (+0.07pp 5d)",
-        "Dollar +0.6% 5d",
-        "Oil $84 (-19% 20d)",
-        "VIX 23.1",
-        "Nasdaq +7.6% 5d",
+        "US10Y 4.98% (+0.06pp 5d)",
+        "Dollar +0.7% 5d",
+        "Oil $84 (-20% 20d)",
+        "VIX 23.0",
+        "Nasdaq +7.8% 5d",
         "Fear&Greed 19",
         "News: Macro-: rate hike, Macro-: rate hike"
       ],
       "risk": 0,
       "story": [
+        "dollar strengthening",
         "US tech stocks rising",
         "extreme retail fear (contrarian whale accumulation zone)",
         "inflation/Fed headlines hawkish (CPI/PPI/rates pressure)"
       ],
-      "total": 1
+      "total": 0
     },
-    "fetched_utc": "2026-11-30T16:05:52.190217+00:00",
+    "fetched_utc": "2026-11-30T17:05:41.863172+00:00",
     "ok": true
   },
   "paused_until": "2026-11-23T18:05:29.663774+00:00"
