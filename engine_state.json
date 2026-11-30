@@ -35,14 +35,14 @@
       ],
       "fear_greed": 19,
       "headlines": [
+        "[Macro_CPI_PPI] The Fed Is All but Guaranteed to Hike Rates in December. Here's the Good News for Investors. - Yahoo Finance",
+        "[Macro_CPI_PPI] Another Hot Inflation Reading Keeps Fed on Track to Raise Rates Again - The New York Times",
         "[Macro_CPI_PPI] Inflation Continues to Climb, Fed Poised to Raise Interest Rates | National News | U.S. News - U.S. News & World Report",
         "[Macro_CPI_PPI] The Fed Is All but Guaranteed to Hike Rates in December. Here's the Good News for Investors. - The Motley Fool",
-        "[Macro_CPI_PPI] Another Hot Inflation Reading Keeps Fed on Track to Raise Rates Again - The New York Times",
-        "[Macro_CPI_PPI] Fed's John Williams indicates higher interest rates likely 'over time' to address inflation - CNBC",
         "[Geopolitics_Iran_US] Iran used Elon Musk\u2019s Starlink to help wage attacks against U.S. - The Washington Post",
-        "[Geopolitics_Iran_US] Iran's Ghalibaf claims victory over Israel, US, warns Tehran ready for another war - The Jerusalem Post",
-        "[Geopolitics_Iran_US] Iran Update, November 27, 2026 - Institute for the Study of War",
-        "[Geopolitics_Iran_US] Asia still stuck in Trump\u2019s Iran quagmire - East Asia Forum",
+        "[Geopolitics_Iran_US] Iran Update, November 29, 2026 - Institute for the Study of War",
+        "[Geopolitics_Iran_US] Ghalibaf claims Iran ready for another war, was victorious over Israel, US - The Jerusalem Post",
+        "[Geopolitics_Iran_US] Trump suggested that Iran may have used Starlink to attack U.S. troops in the Middle East - \u0423\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u0456 \u041d\u0430\u0446\u0456\u043e\u043d\u0430\u043b\u044c\u043d\u0456 \u041d\u043e\u0432\u0438\u043d\u0438 (\u0423\u041d\u041d)",
         "[World] Israeli leadership rivals discuss differences but no more talks planned, reports say",
         "[World] 'They just kept killing': Ex-president's murder trial to re-open memories of violent drug war",
         "[World] Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty",
@@ -55,7 +55,7 @@
       "news_sentiment": 0.48,
       "notes": [
         "US10Y 4.94% (-0.12pp 5d)",
-        "Dollar +0.2% 5d",
+        "Dollar +0.3% 5d",
         "Oil $83 (-20% 20d)",
         "VIX 23.8",
         "Nasdaq +1.0% 5d",
@@ -69,7 +69,7 @@
       ],
       "total": 2
     },
-    "fetched_utc": "2026-11-30T00:05:30.023572+00:00",
+    "fetched_utc": "2026-11-30T01:05:37.290787+00:00",
     "ok": true
   },
   "paused_until": "2026-11-23T18:05:29.663774+00:00"
