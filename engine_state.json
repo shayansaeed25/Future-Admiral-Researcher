@@ -1,6 +1,7 @@
 {
   "cooldown": {
-    "ARB-USDT": "2026-11-30T22:05:29.196924+00:00"
+    "ADA-USDT": "2026-12-01T11:05:28.219293+00:00",
+    "UNI-USDT": "2026-12-01T11:05:33.212319+00:00"
   },
   "last_briefing_slot": "2026-11-30-5",
   "last_feed_alert_utc": "",
@@ -41,13 +42,13 @@
         "[Macro_CPI_PPI] The Latest Inflation Data all but Seals the Deal: Interest Rates Are Likely Going Up in December - The Motley Fool",
         "[Macro_CPI_PPI] Market Minute: RSM\u2019s Federal Reserve outlook for 2027 - The Real Economy Blog",
         "[Geopolitics_Iran_US] Exclusive: Iran\u2019s top security official vows to inflict \u2018economic crisis\u2019 if US restarts conflict - CNN",
-        "[Geopolitics_Iran_US] Iran war live: US troop levels \u2018lowest yet\u2019 after \u2018decisive attacks\u2019 \u2013 IRGC - Al Jazeera",
         "[Geopolitics_Iran_US] Live Updates: Iran threatens to inflict \"greatest economic crisis of the century\" if U.S. restarts war - CBS News",
         "[Geopolitics_Iran_US] Iran live updates: CENTCOM claims strike on Iranian minelaying drone - ABC News - Breaking News, Latest News and Videos",
+        "[Geopolitics_Iran_US] Iran preparing to break US blockade, top official says - The Hill",
         "[World] Spain's right wing seeks coalition as PM resigns as party leader over election loss",
         "[World] What Spain's election means for Europe",
-        "[World] New Israeli government is opportunity for reset, Unrwa chief tells BBC",
-        "[World] Lebanon arrests Syrian ex-general wanted in connection with chemical weapons attacks",
+        "[World] Ex-president Duterte pleads not guilty as his crimes against humanity trial opens",
+        "[World] Estonia's border shutdown with Russia poses dilemma for families",
         "[CNBC_Economy] India\u2019s economy expands 7.9%, making room for a central bank rate hike",
         "[CNBC_Economy] Bank of Japan flags monthly core inflation could exceed 3% in 2027, raising rate hike expectations",
         "[CNBC_Economy] Saudi Arabia shifts Vision 2030 spending amid economic and security pressure",
@@ -71,8 +72,8 @@
       ],
       "total": 1
     },
-    "fetched_utc": "2026-11-30T22:05:34.192171+00:00",
+    "fetched_utc": "2026-11-30T23:05:35.513438+00:00",
     "ok": true
   },
-  "paused_until": "2026-11-23T18:05:29.663774+00:00"
+  "paused_until": "2026-12-01T05:05:33.212319+00:00"
 }
