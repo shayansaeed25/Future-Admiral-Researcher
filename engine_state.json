@@ -41,14 +41,14 @@
         "[Macro_CPI_PPI] Gold poised for third monthly decline as focus shifts to U.S. jobs data - CNBC",
         "[Macro_CPI_PPI] Market Minute: RSM\u2019s Federal Reserve outlook for 2027 - The Real Economy Blog",
         "[Macro_CPI_PPI] BOJ chief signals strong chance of December rate hike - Reuters",
+        "[Geopolitics_Iran_US] Iran threatens to target US data centers in Middle East if war resumes - Anadolu Ajans\u0131",
         "[Geopolitics_Iran_US] SpaceX denies report that Iran used Starlink in attacks against U.S. - CBS News",
         "[Geopolitics_Iran_US] Iran Update, November 29, 2026 - Institute for the Study of War",
         "[Geopolitics_Iran_US] Iran used Elon Musk\u2019s Starlink to help wage attacks against U.S. - The Washington Post",
-        "[Geopolitics_Iran_US] Iran threatens to target US data centers in Middle East if war resumes - Anadolu Ajans\u0131",
+        "[World] Spain's right wing heads for power as S\u00e1nchez resigns as Socialist Party leader",
         "[World] Pregnant inmate who took police vehicle recaptured in New Mexico",
         "[World] Kim Jong Un to visit China, says state media",
         "[World] Modi revives bill to dramatically redraw India's political map",
-        "[World] More than 100 aftershocks so far recorded after Los Angeles earthquake",
         "[CNBC_Economy] India\u2019s economy expands 7.9%, making room for a central bank rate hike",
         "[CNBC_Economy] Bank of Japan flags monthly core inflation could exceed 3% in 2027, raising rate hike expectations",
         "[CNBC_Economy] Saudi Arabia shifts Vision 2030 spending amid economic and security pressure",
@@ -56,22 +56,23 @@
       ],
       "news_sentiment": -1.0,
       "notes": [
-        "US10Y 4.94% (+0.02pp 5d)",
-        "Dollar +0.5% 5d",
+        "US10Y 4.97% (+0.06pp 5d)",
+        "Dollar +0.6% 5d",
         "Oil $84 (-19% 20d)",
-        "VIX 23.8",
-        "Nasdaq +1.0% 5d",
+        "VIX 22.9",
+        "Nasdaq +7.5% 5d",
         "Fear&Greed 19",
         "News: Macro-: rate hike, Macro-: rate hike"
       ],
       "risk": 0,
       "story": [
+        "US tech stocks rising",
         "extreme retail fear (contrarian whale accumulation zone)",
         "inflation/Fed headlines hawkish (CPI/PPI/rates pressure)"
       ],
-      "total": 0
+      "total": 1
     },
-    "fetched_utc": "2026-11-30T14:05:34.885869+00:00",
+    "fetched_utc": "2026-11-30T15:05:35.265989+00:00",
     "ok": true
   },
   "paused_until": "2026-11-23T18:05:29.663774+00:00"
