@@ -41,8 +41,8 @@
         "[Geopolitics_Iran_US] Iran Update, November 29, 2026 - Institute for the Study of War",
         "[Geopolitics_Iran_US] Ghalibaf claims Iran ready for another war, was victorious over Israel, US - The Jerusalem Post",
         "[Geopolitics_Iran_US] Trump suggested that Iran may have used Starlink to attack U.S. troops in the Middle East - \u0423\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u0456 \u041d\u0430\u0446\u0456\u043e\u043d\u0430\u043b\u044c\u043d\u0456 \u041d\u043e\u0432\u0438\u043d\u0438 (\u0423\u041d\u041d)",
+        "[World] What you need to know about Rodrigo Duterte\u2019s historic ICC trial",
         "[World] Israeli leadership rivals discuss differences but no more talks planned, reports say",
-        "[World] Switzerland votes to ease strict arms export rules",
         "[World] North Korean barbecue boom points to cash influx from war and cyber-crime",
         "[World] About 2,000 migrants arrive in Crete by boat since Friday, Greek officials say",
         "[CNBC_Economy] Bank of Japan flags monthly core inflation could exceed 3% in 2027",
@@ -54,7 +54,7 @@
       "notes": [
         "US10Y 4.94% (-0.12pp 5d)",
         "Dollar +0.4% 5d",
-        "Oil $83 (-20% 20d)",
+        "Oil $84 (-20% 20d)",
         "VIX 23.8",
         "Nasdaq +1.0% 5d",
         "Fear&Greed 19"
@@ -65,7 +65,7 @@
       ],
       "total": 1
     },
-    "fetched_utc": "2026-11-30T02:05:37.514762+00:00",
+    "fetched_utc": "2026-11-30T03:05:26.137373+00:00",
     "ok": true
   },
   "paused_until": "2026-11-23T18:05:29.663774+00:00"
