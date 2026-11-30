@@ -37,28 +37,28 @@
       "fear_greed": 19,
       "headlines": [
         "[Macro_CPI_PPI] The Fed Is All but Guaranteed to Hike Rates in December. Here's the Good News for Investors. - Yahoo Finance",
-        "[Macro_CPI_PPI] BOJ chief signals strong chance of December rate hike - Reuters",
         "[Macro_CPI_PPI] Another Hot Inflation Reading Keeps Fed on Track to Raise Rates Again - The New York Times",
+        "[Macro_CPI_PPI] BOJ chief signals strong chance of December rate hike - Reuters",
         "[Macro_CPI_PPI] Gold poised for third monthly decline as focus shifts to U.S. jobs data - CNBC",
         "[Geopolitics_Iran_US] Iran used Elon Musk\u2019s Starlink to help wage attacks against U.S. - The Washington Post",
         "[Geopolitics_Iran_US] Iran Update, November 29, 2026 - Institute for the Study of War",
         "[Geopolitics_Iran_US] Iran threatens to target US data centers in Middle East if war resumes - Anadolu Ajans\u0131",
         "[Geopolitics_Iran_US] Nikki Haley urges Trump to end Iran war through economic pressure, abandon negotiations - The Jerusalem Post",
-        "[World] Spain's far right eyeing role in power for first time in 51 years",
         "[World] Kim Jong Un to visit China, says state media",
+        "[World] More than 100 aftershocks so far recorded after Los Angeles earthquake",
         "[World] Chile arrests 14 French athletes for allegedly desecrating archaeological site",
         "[World] Musetti leads Italy to fourth straight Davis Cup",
+        "[CNBC_Economy] India\u2019s economy expands 7.9% in the second quarter, beating estimates",
         "[CNBC_Economy] Bank of Japan flags monthly core inflation could exceed 3% in 2027, raising rate hike expectations",
         "[CNBC_Economy] Saudi Arabia shifts Vision 2030 spending amid economic and security pressure",
-        "[CNBC_Economy] China\u2019s factories are growing profits again, but the AI boom is picking the winners",
-        "[CNBC_Economy] Spain\u2019s Pablo Hern\u00e1ndez de Cos set to lead European Central Bank"
+        "[CNBC_Economy] China\u2019s factories are growing profits again, but the AI boom is picking the winners"
       ],
       "news_sentiment": -0.96,
       "notes": [
         "US10Y 4.94% (-0.12pp 5d)",
         "Dollar +0.5% 5d",
         "Oil $84 (-19% 20d)",
-        "VIX 23.5",
+        "VIX 23.4",
         "Nasdaq +1.0% 5d",
         "Fear&Greed 19",
         "News: Macro-: rate hike, Macro-: rate hike"
@@ -70,7 +70,7 @@
       ],
       "total": 0
     },
-    "fetched_utc": "2026-11-30T10:05:31.218041+00:00",
+    "fetched_utc": "2026-11-30T11:05:41.189545+00:00",
     "ok": true
   },
   "paused_until": "2026-11-23T18:05:29.663774+00:00"
