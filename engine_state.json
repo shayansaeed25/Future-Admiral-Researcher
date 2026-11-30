@@ -4,12 +4,12 @@
     "ETH-USDT": "2026-11-29T16:05:31.638108+00:00",
     "TRX-USDT": "2026-11-29T15:05:27.360165+00:00"
   },
-  "last_briefing_slot": "2026-11-30-1",
+  "last_briefing_slot": "2026-11-30-2",
   "last_feed_alert_utc": "",
   "last_heartbeat_date": "2026-11-30",
   "last_signal_candle_ts": {
     "APT-USDT": 1794988800000,
-    "ARB-USDT": 1795345200000,
+    "ARB-USDT": 1796022000000,
     "ATOM-USDT": 1795075200000,
     "BCH-USDT": 1795143600000,
     "BNB-USDT": 1795525200000,
@@ -28,6 +28,7 @@
       "blackout": false,
       "blackout_reason": "",
       "catalysts": [
+        "Macro-: rate hike",
         "Macro-: rate hike"
       ],
       "errors": [
@@ -37,22 +38,22 @@
       "headlines": [
         "[Macro_CPI_PPI] The Fed Is All but Guaranteed to Hike Rates in December. Here's the Good News for Investors. - Yahoo Finance",
         "[Macro_CPI_PPI] Another Hot Inflation Reading Keeps Fed on Track to Raise Rates Again - The New York Times",
+        "[Macro_CPI_PPI] BOJ chief signals strong chance of December rate hike - Reuters",
         "[Macro_CPI_PPI] Gold poised for third monthly decline as focus shifts to U.S. jobs data - CNBC",
-        "[Macro_CPI_PPI] Inflation Continues to Climb, Fed Poised to Raise Interest Rates | National News | U.S. News - U.S. News & World Report",
         "[Geopolitics_Iran_US] Iran used Elon Musk\u2019s Starlink to help wage attacks against U.S. - The Washington Post",
         "[Geopolitics_Iran_US] Iran Update, November 29, 2026 - Institute for the Study of War",
         "[Geopolitics_Iran_US] Iran security chief vows to target US data centers in region if war resumes - CNN - Iran International",
-        "[Geopolitics_Iran_US] Ghalibaf claims Iran ready for another war, was victorious over Israel, US - The Jerusalem Post",
+        "[Geopolitics_Iran_US] Oil heads for first monthly loss in five on Middle East exports - Reuters",
         "[World] Spain's far right eyeing role in power for first time in 51 years",
         "[World] Spain's conservatives celebrate win, but can they reach deal to govern with Vox?",
-        "[World] North Korean barbecue boom points to cash influx from war and cyber-crime",
+        "[World] BBQ restaurants are a sign of new wealth in North Korea - but where is the money from?",
         "[World] Kim Jong Un to visit China, says state media",
         "[CNBC_Economy] Bank of Japan flags monthly core inflation could exceed 3% in 2027, raising rate hike expectations",
         "[CNBC_Economy] Saudi Arabia shifts Vision 2030 spending amid economic and security pressure",
         "[CNBC_Economy] China\u2019s factories are growing profits again, but the AI boom is picking the winners",
         "[CNBC_Economy] Spain\u2019s Pablo Hern\u00e1ndez de Cos set to lead European Central Bank"
       ],
-      "news_sentiment": -0.48,
+      "news_sentiment": -0.96,
       "notes": [
         "US10Y 4.94% (-0.12pp 5d)",
         "Dollar +0.4% 5d",
@@ -60,7 +61,7 @@
         "VIX 23.8",
         "Nasdaq +1.0% 5d",
         "Fear&Greed 19",
-        "News: Macro-: rate hike"
+        "News: Macro-: rate hike, Macro-: rate hike"
       ],
       "risk": 0,
       "story": [
@@ -69,7 +70,7 @@
       ],
       "total": 0
     },
-    "fetched_utc": "2026-11-30T07:05:25.697979+00:00",
+    "fetched_utc": "2026-11-30T08:05:32.117192+00:00",
     "ok": true
   },
   "paused_until": "2026-11-23T18:05:29.663774+00:00"
