@@ -1,6 +1,7 @@
 {
   "cooldown": {
     "ADA-USDT": "2026-12-01T11:05:28.219293+00:00",
+    "TRX-USDT": "2026-12-01T07:05:30.756756+00:00",
     "UNI-USDT": "2026-12-01T11:05:33.212319+00:00"
   },
   "last_briefing_slot": "2026-12-01-0",
@@ -44,7 +45,7 @@
         "[Geopolitics_Iran_US] Exclusive: Iran\u2019s top security official vows to inflict \u2018economic crisis\u2019 if US restarts conflict - CNN",
         "[Geopolitics_Iran_US] Live Updates: Iran threatens to inflict \"greatest economic crisis of the century\" if U.S. restarts war - CBS News",
         "[Geopolitics_Iran_US] Iran live updates: CENTCOM claims strike on Iranian minelaying drone - ABC News - Breaking News, Latest News and Videos",
-        "[Geopolitics_Iran_US] Iran reels from \u2018silent war\u2019 as Trump\u2019s blockade hits hard - NBC News",
+        "[Geopolitics_Iran_US] Iran preparing to break US blockade, top official says - The Hill",
         "[World] US judge pauses planned firing squad execution of Fort Hood attacker",
         "[World] Spain's right wing seeks coalition as PM resigns as party leader over election loss",
         "[World] What Spain's election means for Europe",
@@ -72,7 +73,7 @@
       ],
       "total": 1
     },
-    "fetched_utc": "2026-12-01T02:05:33.558859+00:00",
+    "fetched_utc": "2026-12-01T03:05:32.665214+00:00",
     "ok": true
   },
   "paused_until": "2026-12-01T05:05:33.212319+00:00"
