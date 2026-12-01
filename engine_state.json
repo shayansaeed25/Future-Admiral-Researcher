@@ -45,20 +45,20 @@
         "[Geopolitics_Iran_US] Live Updates: Iran threatens to inflict \"greatest economic crisis of the century\" if U.S. restarts war - CBS News",
         "[Geopolitics_Iran_US] Iran live updates: CENTCOM claims strike on Iranian minelaying drone - ABC News - Breaking News, Latest News and Videos",
         "[Geopolitics_Iran_US] Iran reels from \u2018silent war\u2019 as Trump\u2019s blockade hits hard - NBC News",
+        "[World] US judge pauses planned firing squad execution of Fort Hood attacker",
         "[World] Spain's right wing seeks coalition as PM resigns as party leader over election loss",
         "[World] What Spain's election means for Europe",
         "[World] Ex-president Duterte pleads not guilty as his crimes against humanity trial opens",
-        "[World] Estonia's border shutdown with Russia poses dilemma for families",
+        "[CNBC_Economy] China tightens grip on outbound investment as firms grow more cautious of going abroad",
         "[CNBC_Economy] India\u2019s economy expands 7.9%, making room for a central bank rate hike",
         "[CNBC_Economy] Bank of Japan flags monthly core inflation could exceed 3% in 2027, raising rate hike expectations",
-        "[CNBC_Economy] Saudi Arabia shifts Vision 2030 spending amid economic and security pressure",
-        "[CNBC_Economy] China\u2019s factories are growing profits again, but the AI boom is picking the winners"
+        "[CNBC_Economy] Saudi Arabia shifts Vision 2030 spending amid economic and security pressure"
       ],
       "news_sentiment": -1.0,
       "notes": [
         "US10Y 4.92% (+0.01pp 5d)",
-        "Dollar +0.6% 5d",
-        "Oil $83 (-21% 20d)",
+        "Dollar +0.0% 5d",
+        "Oil $83 (-14% 20d)",
         "VIX 22.0",
         "Nasdaq +8.2% 5d",
         "Fear&Greed 12",
@@ -72,7 +72,7 @@
       ],
       "total": 1
     },
-    "fetched_utc": "2026-12-01T01:05:32.876949+00:00",
+    "fetched_utc": "2026-12-01T02:05:33.558859+00:00",
     "ok": true
   },
   "paused_until": "2026-12-01T05:05:33.212319+00:00"
