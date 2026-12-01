@@ -30,7 +30,6 @@
       "blackout": false,
       "blackout_reason": "",
       "catalysts": [
-        "Geopolitics-: strait of hormuz",
         "Macro-: rate hike",
         "Macro-: rate hike"
       ],
@@ -40,13 +39,13 @@
       "fear_greed": 12,
       "headlines": [
         "[Macro_CPI_PPI] Wall St brokerages expect Fed to raise rates in 2027 as inflation persists - Reuters",
+        "[Macro_CPI_PPI] U.S. Treasury Yields Rise on Wall Street Optimism; Eurozone Yields Shake off Lower Inflation Data - WSJ",
         "[Macro_CPI_PPI] The Fed Shouldn\u2019t Raise Interest Rates? Get a Grip - Bloomberg",
         "[Macro_CPI_PPI] How will Fed rate hikes impact markets? - UBS",
-        "[Macro_CPI_PPI] Experts Agree: Rising Debt and Interest Rates are Harming America\u2019s Fiscal and Economic Outlook - Peter G. Peterson Foundation",
-        "[Geopolitics_Iran_US] Iran war live: Trump says US \u2018not looking\u2019 for a deal with Tehran - Al Jazeera",
         "[Geopolitics_Iran_US] Exclusive: Iran\u2019s top security official vows to inflict \u2018economic crisis\u2019 if US restarts conflict - CNN",
         "[Geopolitics_Iran_US] Iran War Updates: U.N. accuses Israel of war crimes in Lebanon as Houthis kill dozens of Yemeni soldiers - CBS News",
-        "[Geopolitics_Iran_US] Iran raises temperature in Strait of Hormuz, testing Trump\u2019s strategic patience - The Hill",
+        "[Geopolitics_Iran_US] Iran live updates: Trump says US 'not looking' for agreement with Iran 'in any way, shape, or form' - ABC News - Breaking News, Latest News and Videos",
+        "[Geopolitics_Iran_US] An Iran-US deal is still possible - Al Jazeera",
         "[World] Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
         "[World] Israeli extremists set fire to West Bank churches as US envoy condemns 'disgusting acts'",
         "[World] China's Xi vows 'firm support' to Kim on first day of North Korean leader's state visit",
@@ -56,26 +55,24 @@
         "[CNBC_Economy] Euro zone inflation eases from three-year high \u2014 but rate hike still looms",
         "[CNBC_Economy] South Korea exports more than double in November as chip shipments surge 265%"
       ],
-      "news_sentiment": -1.0,
+      "news_sentiment": -0.96,
       "notes": [
-        "US10Y 5.06% (+0.14pp 5d)",
+        "US10Y 5.05% (+0.14pp 5d)",
         "Dollar +0.4% 5d",
         "Oil $86 (-11% 20d)",
-        "VIX 19.3",
-        "Nasdaq +3.0% 5d",
+        "VIX 19.4",
+        "Nasdaq +2.9% 5d",
         "Fear&Greed 12",
-        "News: Geopolitics-: strait of hormuz, Macro-: rate hike"
+        "News: Macro-: rate hike, Macro-: rate hike"
       ],
       "risk": 0,
       "story": [
-        "US tech stocks rising",
         "extreme retail fear (contrarian whale accumulation zone)",
-        "geopolitical tension elevated (US/Iran/conflict headlines)",
         "inflation/Fed headlines hawkish (CPI/PPI/rates pressure)"
       ],
-      "total": 1
+      "total": 0
     },
-    "fetched_utc": "2026-12-01T20:05:26.552447+00:00",
+    "fetched_utc": "2026-12-01T21:05:26.373499+00:00",
     "ok": true
   },
   "paused_until": "2026-12-01T05:05:33.212319+00:00"
