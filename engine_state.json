@@ -4,7 +4,7 @@
     "TRX-USDT": "2026-12-01T07:05:30.756756+00:00",
     "UNI-USDT": "2026-12-01T11:05:33.212319+00:00"
   },
-  "last_briefing_slot": "2026-12-01-3",
+  "last_briefing_slot": "2026-12-01-4",
   "last_feed_alert_utc": "",
   "last_heartbeat_date": "2026-12-01",
   "last_signal_candle_ts": {
@@ -39,7 +39,7 @@
       ],
       "fear_greed": 12,
       "headlines": [
-        "[Macro_CPI_PPI] The Fed Shouldn't Raise Interest Rates? Get a Grip - Bloomberg.com",
+        "[Macro_CPI_PPI] The Fed Shouldn\u2019t Raise Interest Rates? Get a Grip - Bloomberg.com",
         "[Macro_CPI_PPI] Wall St brokerages expect Fed to raise rates in 2027 as inflation persists - Reuters",
         "[Macro_CPI_PPI] How will Fed rate hikes impact markets? - UBS",
         "[Macro_CPI_PPI] Fed Rate Hike Expected December 9 As Inflation Stays High - Forbes",
@@ -47,22 +47,22 @@
         "[Geopolitics_Iran_US] Iran War Updates: U.N. accuses Israel of war crimes in Lebanon as Houthis kill dozens of Yemeni soldiers - CBS News",
         "[Geopolitics_Iran_US] Exclusive: Iran\u2019s top security official vows to inflict \u2018economic crisis\u2019 if US restarts conflict - CNN",
         "[Geopolitics_Iran_US] Iran raises temperature in Strait of Hormuz, testing Trump\u2019s strategic patience - The Hill",
-        "[World] Jensen Huang tells lawmakers he doesn't believe he gave sensitive information to alleged China spy",
+        "[World] Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
         "[World] Israeli extremists set fire to West Bank churches as US envoy condemns 'disgusting acts'",
         "[World] China's Xi vows 'firm support' to Kim on first day of North Korean leader's state visit",
         "[World] Modi government's bills to expand parliament clear first hurdle",
+        "[CNBC_Economy] Job openings rose in October to highest level in more than two years",
         "[CNBC_Economy] Euro zone inflation eases from three-year high \u2014 but rate hike still looms",
         "[CNBC_Economy] South Korea exports more than double in November as chip shipments surge 265%",
-        "[CNBC_Economy] China tightens grip on outbound investment as firms grow more cautious of going abroad",
-        "[CNBC_Economy] India\u2019s economy expands 7.9%, making room for a central bank rate hike"
+        "[CNBC_Economy] China tightens grip on outbound investment as firms grow more cautious of going abroad"
       ],
       "news_sentiment": -1.0,
       "notes": [
-        "US10Y 4.99% (+0.08pp 5d)",
-        "Dollar +0.1% 5d",
-        "Oil $86 (-11% 20d)",
-        "VIX 20.3",
-        "Nasdaq +2.2% 5d",
+        "US10Y 5.04% (+0.12pp 5d)",
+        "Dollar +0.2% 5d",
+        "Oil $86 (-10% 20d)",
+        "VIX 19.8",
+        "Nasdaq +2.7% 5d",
         "Fear&Greed 12",
         "News: Geopolitics-: strait of hormuz, Macro-: rate hike"
       ],
@@ -74,7 +74,7 @@
       ],
       "total": 0
     },
-    "fetched_utc": "2026-12-01T15:05:28.100860+00:00",
+    "fetched_utc": "2026-12-01T16:05:27.738580+00:00",
     "ok": true
   },
   "paused_until": "2026-12-01T05:05:33.212319+00:00"
