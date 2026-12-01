@@ -30,7 +30,6 @@
       "blackout": false,
       "blackout_reason": "",
       "catalysts": [
-        "Macro-: rate hike",
         "Macro-: rate hike"
       ],
       "errors": [
@@ -38,10 +37,10 @@
       ],
       "fear_greed": 12,
       "headlines": [
-        "[Macro_CPI_PPI] Wall St brokerages expect Fed to raise rates in 2027 as inflation persists - Reuters",
+        "[Macro_CPI_PPI] What is the Federal Reserve? A former Fed official explains - University of Rochester",
         "[Macro_CPI_PPI] U.S. Treasury Yields Rise on Wall Street Optimism; Eurozone Yields Shake off Lower Inflation Data - WSJ",
-        "[Macro_CPI_PPI] The Fed Shouldn\u2019t Raise Interest Rates? Get a Grip - Bloomberg",
-        "[Macro_CPI_PPI] How will Fed rate hikes impact markets? - UBS",
+        "[Macro_CPI_PPI] Wall St brokerages expect Fed to raise rates in 2027 as inflation persists - Reuters",
+        "[Macro_CPI_PPI] The Fed Shouldn\u2019t Raise Interest Rates? Get a Grip - Bloomberg.com",
         "[Geopolitics_Iran_US] Exclusive: Iran\u2019s top security official vows to inflict \u2018economic crisis\u2019 if US restarts conflict - CNN",
         "[Geopolitics_Iran_US] Iran War Updates: U.N. accuses Israel of war crimes in Lebanon as Houthis kill dozens of Yemeni soldiers - CBS News",
         "[Geopolitics_Iran_US] Iran live updates: Trump says US 'not looking' for agreement with Iran 'in any way, shape, or form' - ABC News - Breaking News, Latest News and Videos",
@@ -55,15 +54,15 @@
         "[CNBC_Economy] Euro zone inflation eases from three-year high \u2014 but rate hike still looms",
         "[CNBC_Economy] South Korea exports more than double in November as chip shipments surge 265%"
       ],
-      "news_sentiment": -0.96,
+      "news_sentiment": -0.48,
       "notes": [
         "US10Y 5.05% (+0.14pp 5d)",
         "Dollar +0.4% 5d",
-        "Oil $86 (-11% 20d)",
-        "VIX 19.4",
+        "Oil $86 (-10% 20d)",
+        "VIX 19.3",
         "Nasdaq +2.9% 5d",
         "Fear&Greed 12",
-        "News: Macro-: rate hike, Macro-: rate hike"
+        "News: Macro-: rate hike"
       ],
       "risk": 0,
       "story": [
@@ -72,7 +71,7 @@
       ],
       "total": 0
     },
-    "fetched_utc": "2026-12-01T21:05:26.373499+00:00",
+    "fetched_utc": "2026-12-01T22:05:32.631990+00:00",
     "ok": true
   },
   "paused_until": "2026-12-01T05:05:33.212319+00:00"
