@@ -38,12 +38,12 @@
       ],
       "fear_greed": 12,
       "headlines": [
+        "[Macro_CPI_PPI] Experts Agree: Rising Debt and Interest Rates are Harming America\u2019s Fiscal and Economic Outlook - Peter G. Peterson Foundation",
         "[Macro_CPI_PPI] How will Fed rate hikes impact markets? - UBS",
         "[Macro_CPI_PPI] Fed Rate Hike Expected December 9 As Inflation Stays High - Forbes",
-        "[Macro_CPI_PPI] The Latest Inflation Data all but Seals the Deal: Interest Rates Are Likely Going Up in December - The Motley Fool",
-        "[Macro_CPI_PPI] The Fed Is All but Guaranteed to Hike Rates in December. Here's the Good News for Investors. - Yahoo Finance",
+        "[Macro_CPI_PPI] Monetary Policy - Federal Reserve (.gov)",
         "[Geopolitics_Iran_US] Exclusive: Iran\u2019s top security official vows to inflict \u2018economic crisis\u2019 if US restarts conflict - CNN",
-        "[Geopolitics_Iran_US] Iran war live: Iran vows new naval steps to counter US blockade \u2018soon\u2019 - Al Jazeera",
+        "[Geopolitics_Iran_US] Iran vows new actions to counter US blockade \u2018soon\u2019, says navy commander - Al Jazeera",
         "[Geopolitics_Iran_US] Live Updates: Iran threatens to inflict \"greatest economic crisis of the century\" if U.S. restarts war - CBS News",
         "[Geopolitics_Iran_US] Iran live updates: CENTCOM claims strike on Iranian minelaying drone - ABC News - Breaking News, Latest News and Videos",
         "[World] US judge pauses planned firing squad execution of Fort Hood attacker",
@@ -58,8 +58,8 @@
       "news_sentiment": -1.0,
       "notes": [
         "US10Y 4.92% (+0.01pp 5d)",
-        "Dollar +0.6% 5d",
-        "Oil $82 (-21% 20d)",
+        "Dollar +0.1% 5d",
+        "Oil $84 (-13% 20d)",
         "VIX 22.0",
         "Nasdaq +8.2% 5d",
         "Fear&Greed 12",
@@ -73,7 +73,7 @@
       ],
       "total": 1
     },
-    "fetched_utc": "2026-12-01T05:05:29.967646+00:00",
+    "fetched_utc": "2026-12-01T06:05:35.789928+00:00",
     "ok": true
   },
   "paused_until": "2026-12-01T05:05:33.212319+00:00"
