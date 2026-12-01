@@ -47,9 +47,9 @@
         "[Geopolitics_Iran_US] Live Updates: Iran threatens to inflict \"greatest economic crisis of the century\" if U.S. restarts war - CBS News",
         "[Geopolitics_Iran_US] Iran raises temperature in Strait of Hormuz, testing Trump\u2019s strategic patience - The Hill",
         "[Geopolitics_Iran_US] An Iran-US deal is still possible - Al Jazeera",
-        "[World] Israeli extremists set fire to churches in West Bank, drawing outrage",
+        "[World] Israeli extremists set fire to West Bank churches as US envoy condemns 'disgusting acts'",
         "[World] China's Xi vows 'firm support' to Kim on first day of North Korean leader's state visit",
-        "[World] Duterte defence dismiss death squad accusations as 'folklore'",
+        "[World] Ex-president Duterte defence dismiss death squad accusations as 'folklore'",
         "[World] French mother sentenced to 16 years for role as IS propagandist",
         "[CNBC_Economy] Euro zone inflation eases from three-year high \u2014 but rate hike still looms",
         "[CNBC_Economy] South Korea exports more than double in November as chip shipments surge 265%",
@@ -58,10 +58,10 @@
       ],
       "news_sentiment": -1.0,
       "notes": [
-        "US10Y 4.92% (+0.01pp 5d)",
-        "Dollar -0.1% 5d",
-        "Oil $84 (-13% 20d)",
-        "VIX 20.7",
+        "US10Y 5.00% (+0.09pp 5d)",
+        "Dollar +0.0% 5d",
+        "Oil $85 (-12% 20d)",
+        "VIX 20.9",
         "Nasdaq +8.2% 5d",
         "Fear&Greed 12",
         "News: Geopolitics-: strait of hormuz, Macro-: rate hike"
@@ -75,7 +75,7 @@
       ],
       "total": 1
     },
-    "fetched_utc": "2026-12-01T13:05:30.387606+00:00",
+    "fetched_utc": "2026-12-01T14:05:29.975097+00:00",
     "ok": true
   },
   "paused_until": "2026-12-01T05:05:33.212319+00:00"
