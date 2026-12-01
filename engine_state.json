@@ -40,9 +40,9 @@
       "fear_greed": 12,
       "headlines": [
         "[Macro_CPI_PPI] Wall St brokerages expect Fed to raise rates in 2027 as inflation persists - Reuters",
-        "[Macro_CPI_PPI] The Fed Shouldn\u2019t Raise Interest Rates? Get a Grip - Bloomberg.com",
+        "[Macro_CPI_PPI] The Fed Shouldn\u2019t Raise Interest Rates? Get a Grip - Bloomberg",
         "[Macro_CPI_PPI] How will Fed rate hikes impact markets? - UBS",
-        "[Macro_CPI_PPI] Fed Rate Hike Expected December 9 As Inflation Stays High - Forbes",
+        "[Macro_CPI_PPI] Experts Agree: Rising Debt and Interest Rates are Harming America\u2019s Fiscal and Economic Outlook - Peter G. Peterson Foundation",
         "[Geopolitics_Iran_US] Exclusive: Iran\u2019s top security official vows to inflict \u2018economic crisis\u2019 if US restarts conflict - CNN",
         "[Geopolitics_Iran_US] Iran war live: Mediators try to revive US-Iran talks amid Hormuz tensions - Al Jazeera",
         "[Geopolitics_Iran_US] Iran raises temperature in Strait of Hormuz, testing Trump\u2019s strategic patience - The Hill",
@@ -58,11 +58,11 @@
       ],
       "news_sentiment": -1.0,
       "notes": [
-        "US10Y 5.06% (+0.14pp 5d)",
-        "Dollar +0.3% 5d",
-        "Oil $86 (-10% 20d)",
-        "VIX 19.8",
-        "Nasdaq +2.7% 5d",
+        "US10Y 5.05% (+0.13pp 5d)",
+        "Dollar +0.4% 5d",
+        "Oil $86 (-11% 20d)",
+        "VIX 19.6",
+        "Nasdaq +2.8% 5d",
         "Fear&Greed 12",
         "News: Geopolitics-: strait of hormuz, Macro-: rate hike"
       ],
@@ -74,7 +74,7 @@
       ],
       "total": 0
     },
-    "fetched_utc": "2026-12-01T17:05:25.221223+00:00",
+    "fetched_utc": "2026-12-01T18:05:34.116240+00:00",
     "ok": true
   },
   "paused_until": "2026-12-01T05:05:33.212319+00:00"
