@@ -32,7 +32,8 @@
       "catalysts": [
         "Geopolitics+: peace deal",
         "Macro-: rate hike",
-        "Macro-: rate hike"
+        "Macro-: rate hike",
+        "Inst-: etf outflow"
       ],
       "errors": [
         "FREDcsv T10YIE: ReadTimeout HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed "
@@ -41,8 +42,8 @@
       "headlines": [
         "[Macro_CPI_PPI] What is the Federal Reserve? A former Fed official explains - University of Rochester",
         "[Macro_CPI_PPI] Wall St brokerages expect Fed to raise rates in 2027 as inflation persists - Reuters",
-        "[Macro_CPI_PPI] Monetary Policy - Federal Reserve (.gov)",
         "[Macro_CPI_PPI] How will Fed rate hikes impact markets? - UBS",
+        "[Macro_CPI_PPI] U.S. Treasury Yields Rise on Wall Street Optimism; Eurozone Yields Shake off Lower Inflation Data - WSJ",
         "[Geopolitics_Iran_US] Trump Says U.S. Is Not Looking For Iran Peace Deal \u2018In Any Way Shape Or Form\u2019 - Forbes",
         "[Geopolitics_Iran_US] An Iran-US deal is still possible - Al Jazeera",
         "[Geopolitics_Iran_US] Exclusive: Iran\u2019s top security official vows to inflict \u2018economic crisis\u2019 if US restarts conflict - CNN",
@@ -56,12 +57,12 @@
         "[CNBC_Economy] Job openings rose in October to highest level in more than two years",
         "[CNBC_Economy] Euro zone inflation eases from three-year high \u2014 but rate hike still looms"
       ],
-      "news_sentiment": -0.333,
+      "news_sentiment": -0.478,
       "notes": [
         "US10Y 5.05% (+0.14pp 5d)",
-        "Dollar +0.8% 5d",
-        "Oil $87 (-9% 20d)",
-        "VIX 19.3",
+        "Dollar +0.9% 5d",
+        "Oil $88 (-9% 20d)",
+        "VIX 19.8",
         "Nasdaq +2.9% 5d",
         "Fear&Greed 12",
         "News: Geopolitics+: peace deal, Macro-: rate hike"
@@ -75,7 +76,7 @@
       ],
       "total": -2
     },
-    "fetched_utc": "2026-12-02T08:05:29.988902+00:00",
+    "fetched_utc": "2026-12-02T09:05:31.741885+00:00",
     "ok": true
   },
   "paused_until": "2026-12-01T05:05:33.212319+00:00"
