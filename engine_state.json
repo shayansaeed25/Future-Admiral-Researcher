@@ -48,10 +48,10 @@
         "[Geopolitics_Iran_US] An Iran-US deal is still possible - Al Jazeera",
         "[Geopolitics_Iran_US] Exclusive: Iran\u2019s top security official vows to inflict \u2018economic crisis\u2019 if US restarts conflict - CNN",
         "[Geopolitics_Iran_US] Iran raises temperature in Strait of Hormuz, testing Trump\u2019s strategic patience - The Hill",
-        "[World] Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
-        "[World] Israeli extremists set fire to West Bank churches as US envoy condemns 'disgusting acts'",
-        "[World] Spain's vote-winner vows to govern but not cling to power at all costs",
-        "[World] UN says Israel and Hezbollah may have committed war crimes in Lebanon conflict",
+        "[World] Republicans say Jensen Huang was evasive in hearing and had 'wilful blindness' in Chinese spy scandal",
+        "[World] Asbestos in the air: Russian strikes spark fears of hidden health crisis in Ukraine",
+        "[World] China tested a new space-based weapon, Pentagon says",
+        "[World] North Korea and China pledged closer ties in Kim's first state visit",
         "[CNBC_Economy] Australia's growth slows to more than 1-year low at 1.9% in third quarter, missing estimates",
         "[CNBC_Economy] Trump\u2019s immigration crackdown is slowing the economy and shrinking the population, report says",
         "[CNBC_Economy] Job openings rose in October to highest level in more than two years",
@@ -60,7 +60,7 @@
       "news_sentiment": -0.51,
       "notes": [
         "US10Y 5.05% (+0.14pp 5d)",
-        "Dollar +0.9% 5d",
+        "Dollar +0.8% 5d",
         "Oil $87 (-9% 20d)",
         "VIX 19.3",
         "Nasdaq +2.9% 5d",
@@ -75,7 +75,7 @@
       ],
       "total": -2
     },
-    "fetched_utc": "2026-12-02T06:05:34.849496+00:00",
+    "fetched_utc": "2026-12-02T07:05:27.641892+00:00",
     "ok": true
   },
   "paused_until": "2026-12-01T05:05:33.212319+00:00"
