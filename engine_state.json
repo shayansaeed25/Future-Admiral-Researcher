@@ -40,7 +40,7 @@
       "headlines": [
         "[Macro_CPI_PPI] What is the Federal Reserve? A former Fed official explains - University of Rochester",
         "[Macro_CPI_PPI] Wall St brokerages expect Fed to raise rates in 2027 as inflation persists - Reuters",
-        "[Macro_CPI_PPI] Monetary Policy - Federal Reserve (.gov)",
+        "[Macro_CPI_PPI] Federal Reserve raises interest rates for the 1st time since 2023 - ABC News - Breaking News, Latest News and Videos",
         "[Macro_CPI_PPI] The Fed Shouldn\u2019t Raise Interest Rates? Get a Grip - Bloomberg.com",
         "[Geopolitics_Iran_US] Trump Says U.S. Is Not Looking For Iran Peace Deal \u2018In Any Way Shape Or Form\u2019 - Forbes",
         "[Geopolitics_Iran_US] Exclusive: Iran\u2019s top security official vows to inflict \u2018economic crisis\u2019 if US restarts conflict - CNN",
@@ -58,7 +58,7 @@
       "news_sentiment": 0.0,
       "notes": [
         "US10Y 5.05% (+0.14pp 5d)",
-        "Dollar +0.9% 5d",
+        "Dollar +0.8% 5d",
         "Oil $87 (-10% 20d)",
         "VIX 19.3",
         "Nasdaq +2.9% 5d",
@@ -74,7 +74,7 @@
       ],
       "total": -1
     },
-    "fetched_utc": "2026-12-02T04:05:24.438794+00:00",
+    "fetched_utc": "2026-12-02T04:57:59.573203+00:00",
     "ok": true
   },
   "paused_until": "2026-12-01T05:05:33.212319+00:00"
