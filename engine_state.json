@@ -32,7 +32,6 @@
       "catalysts": [
         "Geopolitics+: peace deal",
         "Macro-: rate hike",
-        "Macro-: rate hike",
         "Inst-: etf outflow"
       ],
       "errors": [
@@ -42,22 +41,22 @@
       "headlines": [
         "[Macro_CPI_PPI] What is the Federal Reserve? A former Fed official explains - University of Rochester",
         "[Macro_CPI_PPI] Wall St brokerages expect Fed to raise rates in 2027 as inflation persists - Reuters",
+        "[Macro_CPI_PPI] Federal Reserve raises interest rates for the 1st time since 2023 - ABC News - Breaking News, Latest News and Videos",
         "[Macro_CPI_PPI] How will Fed rate hikes impact markets? - UBS",
-        "[Macro_CPI_PPI] U.S. Treasury Yields Rise on Wall Street Optimism; Eurozone Yields Shake off Lower Inflation Data - WSJ",
-        "[Geopolitics_Iran_US] Trump Says U.S. Is Not Looking For Iran Peace Deal \u2018In Any Way Shape Or Form\u2019 - Forbes",
+        "[Geopolitics_Iran_US] Live Updates: Iran vows to break stalemate in 9-month war as Trump says U.S. no longer needs a deal - CBS News",
         "[Geopolitics_Iran_US] An Iran-US deal is still possible - Al Jazeera",
+        "[Geopolitics_Iran_US] Trump Says U.S. Is Not Looking For Iran Peace Deal \u2018In Any Way Shape Or Form\u2019 - Forbes",
         "[Geopolitics_Iran_US] Exclusive: Iran\u2019s top security official vows to inflict \u2018economic crisis\u2019 if US restarts conflict - CNN",
-        "[Geopolitics_Iran_US] Iranians feel the pain of the U.S. military blockade, enduring electricity cuts as winter arrives - PBS",
+        "[World] Obama and Clinton lead tributes after billionaire investor Warren Buffett dies aged 96",
         "[World] Republicans say Jensen Huang was evasive in hearing and had 'wilful blindness' in Chinese spy scandal",
         "[World] Asbestos in the air: Russian strikes spark fears of hidden health crisis in Ukraine",
         "[World] China tested a new space-based weapon, Pentagon says",
-        "[World] North Korea and China pledged closer ties in Kim's first state visit",
+        "[CNBC_Economy] North Korea vows to make China ties top foreign policy priority in historic meeting",
         "[CNBC_Economy] Australia's growth slows to more than 1-year low at 1.9% in third quarter, missing estimates",
         "[CNBC_Economy] Trump\u2019s immigration crackdown is slowing the economy and shrinking the population, report says",
-        "[CNBC_Economy] Job openings rose in October to highest level in more than two years",
-        "[CNBC_Economy] Euro zone inflation eases from three-year high \u2014 but rate hike still looms"
+        "[CNBC_Economy] Job openings rose in October to highest level in more than two years"
       ],
-      "news_sentiment": -0.478,
+      "news_sentiment": -0.294,
       "notes": [
         "US10Y 5.05% (+0.14pp 5d)",
         "Dollar +0.9% 5d",
@@ -76,7 +75,7 @@
       ],
       "total": -2
     },
-    "fetched_utc": "2026-12-02T09:05:31.741885+00:00",
+    "fetched_utc": "2026-12-02T10:05:33.935029+00:00",
     "ok": true
   },
   "paused_until": "2026-12-01T05:05:33.212319+00:00"
