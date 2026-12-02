@@ -31,7 +31,7 @@
       "blackout_reason": "",
       "catalysts": [
         "Geopolitics+: peace deal",
-        "Inst-: etf outflow",
+        "Macro-: rate hike",
         "Inst-: etf outflow"
       ],
       "errors": [
@@ -39,6 +39,10 @@
       ],
       "fear_greed": 12,
       "headlines": [
+        "[Macro_CPI_PPI] Federal Reserve raises interest rates for the 1st time since 2023 - ABC News - Breaking News, Latest News and Videos",
+        "[Macro_CPI_PPI] Fed to raise interest rates this month and again early next year - Reuters",
+        "[Macro_CPI_PPI] What is the Federal Reserve? A former Fed official explains - University of Rochester",
+        "[Macro_CPI_PPI] How will Fed rate hikes impact markets? - UBS",
         "[Geopolitics_Iran_US] Live Updates: Iran vows to break stalemate in 9-month war as Trump says U.S. no longer needs a deal - CBS News",
         "[Geopolitics_Iran_US] Trump Says U.S. Is Not Looking For Iran Peace Deal \u2018In Any Way Shape Or Form\u2019 - Forbes",
         "[Geopolitics_Iran_US] An Iran-US deal is still possible - Al Jazeera",
@@ -50,31 +54,28 @@
         "[CNBC_Economy] North Korea vows to make China ties top foreign policy priority in historic meeting",
         "[CNBC_Economy] Australia's growth slows to more than 1-year low at 1.9% in third quarter, missing estimates",
         "[CNBC_Economy] Trump\u2019s immigration crackdown is slowing the economy and shrinking the population, report says",
-        "[CNBC_Economy] Job openings rose in October to highest level in more than two years",
-        "[Crypto] Spot bitcoin ETF outflow streak hits 10 days as price rebound fades",
-        "[Crypto] Amazon releases free coding AI tool Ergo that takes on Anthropic, a company it backs",
-        "[Crypto] World\u2019s second-largest Perp DEX opens registrations for its VAR token airdrop",
-        "[Crypto] Kalshi to stop taking sports bets from New Yorkers under 21"
+        "[CNBC_Economy] Job openings rose in October to highest level in more than two years"
       ],
-      "news_sentiment": -0.25,
+      "news_sentiment": -0.294,
       "notes": [
         "US10Y 5.05% (+0.14pp 5d)",
         "Dollar +0.9% 5d",
         "Oil $88 (-9% 20d)",
-        "VIX 19.5",
+        "VIX 19.3",
         "Nasdaq +2.9% 5d",
         "Fear&Greed 12",
-        "News: Geopolitics+: peace deal, Inst-: etf outflow"
+        "News: Geopolitics+: peace deal, Macro-: rate hike"
       ],
       "risk": -1,
       "story": [
         "dollar strengthening",
         "extreme retail fear (contrarian whale accumulation zone)",
-        "geopolitical de-escalation / talks progress"
+        "geopolitical de-escalation / talks progress",
+        "inflation/Fed headlines hawkish (CPI/PPI/rates pressure)"
       ],
       "total": -2
     },
-    "fetched_utc": "2026-12-02T12:05:31.947425+00:00",
+    "fetched_utc": "2026-12-02T13:05:30.704721+00:00",
     "ok": true
   },
   "paused_until": "2026-12-01T05:05:33.212319+00:00"
