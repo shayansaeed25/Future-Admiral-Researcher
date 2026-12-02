@@ -38,13 +38,13 @@
       "fear_greed": 12,
       "headlines": [
         "[Macro_CPI_PPI] Fed to raise interest rates this month and again early next year - Reuters",
+        "[Macro_CPI_PPI] Will the Fed \u2018shock people\u2019 at its December 2026 meeting? Fed\u2019s Waller thinks a half-point hike may be needed - Chase Bank",
         "[Macro_CPI_PPI] Monetary Policy - Federal Reserve (.gov)",
-        "[Macro_CPI_PPI] What is the Federal Reserve? A former Fed official explains - University of Rochester",
         "[Macro_CPI_PPI] How will Fed rate hikes impact markets? - UBS",
         "[Geopolitics_Iran_US] Live Updates: Iran vows to break stalemate in 9-month war as Trump says U.S. no longer needs a deal - CBS News",
         "[Geopolitics_Iran_US] An Iran-US deal is still possible - Al Jazeera",
         "[Geopolitics_Iran_US] Iran seeks to break US blockade - The Hill",
-        "[Geopolitics_Iran_US] Trump rules out deal with Iran, insists on lasting end to war - The Arab Weekly",
+        "[Geopolitics_Iran_US] Iranians mock security chief\u2019s threat to cripple US economy - Iran International",
         "[World] Rubio warns Ukraine war risks spreading into other countries",
         "[World] German embassy in Kyiv damaged as eight killed in Russian drone attacks, Ukraine says",
         "[World] South Africa police investigate funeral parlour fraud after 122 bodies found in Cape Town",
@@ -59,7 +59,7 @@
         "US10Y 5.07% (+0.17pp 5d)",
         "Dollar +1.0% 5d",
         "Oil $87 (-10% 20d)",
-        "VIX 18.4",
+        "VIX 18.6",
         "Nasdaq +4.2% 5d",
         "Fear&Greed 12",
         "News: Macro-: rate hike"
@@ -74,7 +74,7 @@
       ],
       "total": -2
     },
-    "fetched_utc": "2026-12-02T18:05:33.683827+00:00",
+    "fetched_utc": "2026-12-02T19:05:28.473683+00:00",
     "ok": true
   },
   "paused_until": "2026-12-01T05:05:33.212319+00:00"
