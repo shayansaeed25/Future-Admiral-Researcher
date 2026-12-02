@@ -30,7 +30,6 @@
       "blackout": false,
       "blackout_reason": "",
       "catalysts": [
-        "Geopolitics-: strait of hormuz",
         "Macro-: rate hike"
       ],
       "errors": [
@@ -44,8 +43,8 @@
         "[Macro_CPI_PPI] How will Fed rate hikes impact markets? - UBS",
         "[Geopolitics_Iran_US] Live Updates: Iran vows to break stalemate in 9-month war as Trump says U.S. no longer needs a deal - CBS News",
         "[Geopolitics_Iran_US] An Iran-US deal is still possible - Al Jazeera",
-        "[Geopolitics_Iran_US] Iran raises temperature in Strait of Hormuz, testing Trump\u2019s strategic patience - The Hill",
-        "[Geopolitics_Iran_US] Iran's security chief threatens economic crisis if US restarts war, 'akin to the Great Depression' - The Jerusalem Post",
+        "[Geopolitics_Iran_US] Iran seeks to break US blockade - The Hill",
+        "[Geopolitics_Iran_US] Iranians mock security chief\u2019s threat to cripple US economy - Iran International",
         "[World] Rubio warns Ukraine war risks spreading into other countries",
         "[World] German embassy in Kyiv damaged as eight killed in Russian drone attacks, Ukraine says",
         "[World] South Africa police investigate funeral parlour fraud after 122 bodies found in Cape Town",
@@ -55,15 +54,15 @@
         "[CNBC_Economy] Australia's growth slows to more than 1-year low at 1.9% in third quarter, missing estimates",
         "[CNBC_Economy] Trump\u2019s immigration crackdown is slowing the economy and shrinking the population, report says"
       ],
-      "news_sentiment": -1.0,
+      "news_sentiment": -0.48,
       "notes": [
         "US10Y 5.08% (+0.17pp 5d)",
         "Dollar +1.0% 5d",
         "Oil $87 (-9% 20d)",
-        "VIX 18.5",
-        "Nasdaq +4.4% 5d",
+        "VIX 18.2",
+        "Nasdaq +4.0% 5d",
         "Fear&Greed 12",
-        "News: Geopolitics-: strait of hormuz, Macro-: rate hike"
+        "News: Macro-: rate hike"
       ],
       "risk": -1,
       "story": [
@@ -71,12 +70,11 @@
         "dollar strengthening",
         "US tech stocks rising",
         "extreme retail fear (contrarian whale accumulation zone)",
-        "geopolitical tension elevated (US/Iran/conflict headlines)",
         "inflation/Fed headlines hawkish (CPI/PPI/rates pressure)"
       ],
       "total": -2
     },
-    "fetched_utc": "2026-12-02T20:05:32.748293+00:00",
+    "fetched_utc": "2026-12-02T21:05:29.373591+00:00",
     "ok": true
   },
   "paused_until": "2026-12-01T05:05:33.212319+00:00"
