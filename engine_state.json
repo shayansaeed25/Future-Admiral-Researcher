@@ -30,7 +30,6 @@
       "blackout": false,
       "blackout_reason": "",
       "catalysts": [
-        "Geopolitics+: peace deal",
         "Macro-: rate hike"
       ],
       "errors": [
@@ -38,42 +37,41 @@
       ],
       "fear_greed": 12,
       "headlines": [
-        "[Macro_CPI_PPI] Wall St brokerages expect Fed to raise rates in 2027 as inflation persists - Reuters",
         "[Macro_CPI_PPI] What is the Federal Reserve? A former Fed official explains - University of Rochester",
-        "[Macro_CPI_PPI] U.S. Treasury Yields Rise on Wall Street Optimism; Eurozone Yields Shake off Lower Inflation Data - WSJ",
+        "[Macro_CPI_PPI] Wall St brokerages expect Fed to raise rates in 2027 as inflation persists - Reuters",
         "[Macro_CPI_PPI] The Fed Shouldn\u2019t Raise Interest Rates? Get a Grip - Bloomberg.com",
-        "[Geopolitics_Iran_US] Trump Says U.S. Is Not Looking For Iran Peace Deal \u2018In Any Way Shape Or Form\u2019 - Forbes",
-        "[Geopolitics_Iran_US] Iran War Updates: U.N. accuses Israel of war crimes in Lebanon as Houthis kill dozens of Yemeni soldiers - CBS News",
+        "[Macro_CPI_PPI] Monetary Policy - Federal Reserve (.gov)",
         "[Geopolitics_Iran_US] Exclusive: Iran\u2019s top security official vows to inflict \u2018economic crisis\u2019 if US restarts conflict - CNN",
         "[Geopolitics_Iran_US] Iranians feel the pain of the U.S. military blockade, enduring electricity cuts as winter arrives - PBS",
+        "[Geopolitics_Iran_US] An Iran-US deal is still possible - Al Jazeera",
+        "[Geopolitics_Iran_US] Iran live updates: Trump says US 'not looking' for agreement with Iran - Yahoo",
         "[World] Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
         "[World] Israeli extremists set fire to West Bank churches as US envoy condemns 'disgusting acts'",
         "[World] Spain's vote-winner vows to govern but not cling to power at all costs",
         "[World] UN says Israel and Hezbollah may have committed war crimes in Lebanon conflict",
+        "[CNBC_Economy] Australia's growth slows to more than 1-year low at 1.9% in third quarter, missing estimates",
         "[CNBC_Economy] Trump\u2019s immigration crackdown is slowing the economy and shrinking the population, report says",
         "[CNBC_Economy] Job openings rose in October to highest level in more than two years",
-        "[CNBC_Economy] Euro zone inflation eases from three-year high \u2014 but rate hike still looms",
-        "[CNBC_Economy] South Korea exports more than double in November as chip shipments surge 265%"
+        "[CNBC_Economy] Euro zone inflation eases from three-year high \u2014 but rate hike still looms"
       ],
-      "news_sentiment": 0.0,
+      "news_sentiment": -0.48,
       "notes": [
         "US10Y 5.05% (+0.14pp 5d)",
         "Dollar +0.4% 5d",
-        "Oil $86 (-10% 20d)",
+        "Oil $87 (-10% 20d)",
         "VIX 19.3",
         "Nasdaq +2.9% 5d",
         "Fear&Greed 12",
-        "News: Geopolitics+: peace deal, Macro-: rate hike"
+        "News: Macro-: rate hike"
       ],
       "risk": 0,
       "story": [
         "extreme retail fear (contrarian whale accumulation zone)",
-        "geopolitical de-escalation / talks progress",
         "inflation/Fed headlines hawkish (CPI/PPI/rates pressure)"
       ],
-      "total": 1
+      "total": -1
     },
-    "fetched_utc": "2026-12-02T01:05:36.610907+00:00",
+    "fetched_utc": "2026-12-02T02:05:26.666702+00:00",
     "ok": true
   },
   "paused_until": "2026-12-01T05:05:33.212319+00:00"
