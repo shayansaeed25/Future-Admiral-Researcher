@@ -39,9 +39,9 @@
       "fear_greed": 12,
       "headlines": [
         "[Macro_CPI_PPI] Fed to raise interest rates this month and again early next year - Reuters",
+        "[Macro_CPI_PPI] Federal Reserve raises interest rates for the 1st time since 2023 - ABC News - Breaking News, Latest News and Videos",
         "[Macro_CPI_PPI] What is the Federal Reserve? A former Fed official explains - University of Rochester",
         "[Macro_CPI_PPI] How will Fed rate hikes impact markets? - UBS",
-        "[Macro_CPI_PPI] The Fed Shouldn\u2019t Raise Interest Rates? Get a Grip - Bloomberg.com",
         "[Geopolitics_Iran_US] Live Updates: Iran vows to break stalemate in 9-month war as Trump says U.S. no longer needs a deal - CBS News",
         "[Geopolitics_Iran_US] Trump Says U.S. Is Not Looking For Iran Peace Deal \u2018In Any Way Shape Or Form\u2019 - Forbes",
         "[Geopolitics_Iran_US] An Iran-US deal is still possible - Al Jazeera",
@@ -49,7 +49,7 @@
         "[World] Obama and Clinton lead tributes after billionaire investor Warren Buffett dies aged 96",
         "[World] Asbestos in the air: Russian strikes spark fears of hidden health crisis in Ukraine",
         "[World] US considering new Arctic strategy that would push allies to ramp up security spending",
-        "[World] EU force boards suspected Russian 'shadow fleet' ship in Arabian Sea",
+        "[World] North Korea and China pledged closer ties in Kim's first state visit",
         "[CNBC_Economy] Private companies added 76,000 jobs in November, close to expectations",
         "[CNBC_Economy] North Korea vows to make China ties top foreign policy priority in historic meeting",
         "[CNBC_Economy] Australia's growth slows to more than 1-year low at 1.9% in third quarter, missing estimates",
@@ -57,25 +57,26 @@
       ],
       "news_sentiment": 0.0,
       "notes": [
-        "US10Y 5.07% (+0.16pp 5d)",
+        "US10Y 5.08% (+0.17pp 5d)",
         "Dollar +0.9% 5d",
-        "Oil $87 (-9% 20d)",
-        "VIX 19.2",
-        "Nasdaq +2.9% 5d",
+        "Oil $88 (-9% 20d)",
+        "VIX 19.0",
+        "Nasdaq +4.1% 5d",
         "Fear&Greed 12",
         "News: Geopolitics+: peace deal, Macro-: rate hike"
       ],
-      "risk": -1,
+      "risk": 0,
       "story": [
         "yields rising -> tighter money",
         "dollar strengthening",
+        "US tech stocks rising",
         "extreme retail fear (contrarian whale accumulation zone)",
         "geopolitical de-escalation / talks progress",
         "inflation/Fed headlines hawkish (CPI/PPI/rates pressure)"
       ],
-      "total": -2
+      "total": -1
     },
-    "fetched_utc": "2026-12-02T14:05:33.346641+00:00",
+    "fetched_utc": "2026-12-02T15:05:37.475750+00:00",
     "ok": true
   },
   "paused_until": "2026-12-01T05:05:33.212319+00:00"
