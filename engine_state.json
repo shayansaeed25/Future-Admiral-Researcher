@@ -41,15 +41,15 @@
       "headlines": [
         "[Macro_CPI_PPI] What is the Federal Reserve? A former Fed official explains - University of Rochester",
         "[Macro_CPI_PPI] Wall St brokerages expect Fed to raise rates in 2027 as inflation persists - Reuters",
-        "[Macro_CPI_PPI] Federal Reserve raises interest rates for the 1st time since 2023 - ABC News - Breaking News, Latest News and Videos",
         "[Macro_CPI_PPI] How will Fed rate hikes impact markets? - UBS",
-        "[Geopolitics_Iran_US] Live Updates: Iran vows to break stalemate in 9-month war as Trump says U.S. no longer needs a deal - CBS News",
-        "[Geopolitics_Iran_US] An Iran-US deal is still possible - Al Jazeera",
+        "[Macro_CPI_PPI] U.S. Treasury Yields Rise on Wall Street Optimism; Eurozone Yields Shake off Lower Inflation Data - WSJ",
         "[Geopolitics_Iran_US] Trump Says U.S. Is Not Looking For Iran Peace Deal \u2018In Any Way Shape Or Form\u2019 - Forbes",
+        "[Geopolitics_Iran_US] Iran threatens Gulf oil exports as Trump says he\u2019s not looking for a deal - Al Jazeera",
+        "[Geopolitics_Iran_US] Iran live updates: Trump says US 'not looking' for agreement with Iran 'in any way, shape, or form' - ABC News - Breaking News, Latest News and Videos",
         "[Geopolitics_Iran_US] Exclusive: Iran\u2019s top security official vows to inflict \u2018economic crisis\u2019 if US restarts conflict - CNN",
         "[World] Obama and Clinton lead tributes after billionaire investor Warren Buffett dies aged 96",
-        "[World] Republicans say Jensen Huang was evasive in hearing and had 'wilful blindness' in Chinese spy scandal",
         "[World] Asbestos in the air: Russian strikes spark fears of hidden health crisis in Ukraine",
+        "[World] US considering new Arctic strategy that would push allies to ramp up security spending",
         "[World] China tested a new space-based weapon, Pentagon says",
         "[CNBC_Economy] North Korea vows to make China ties top foreign policy priority in historic meeting",
         "[CNBC_Economy] Australia's growth slows to more than 1-year low at 1.9% in third quarter, missing estimates",
@@ -75,7 +75,7 @@
       ],
       "total": -2
     },
-    "fetched_utc": "2026-12-02T10:05:33.935029+00:00",
+    "fetched_utc": "2026-12-02T11:05:31.658836+00:00",
     "ok": true
   },
   "paused_until": "2026-12-01T05:05:33.212319+00:00"
