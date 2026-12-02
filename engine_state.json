@@ -30,7 +30,7 @@
       "blackout": false,
       "blackout_reason": "",
       "catalysts": [
-        "Geopolitics+: peace deal"
+        "Macro-: rate hike"
       ],
       "errors": [
         "FREDcsv T10YIE: ReadTimeout HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed "
@@ -38,13 +38,13 @@
       "fear_greed": 12,
       "headlines": [
         "[Macro_CPI_PPI] Fed to raise interest rates this month and again early next year - Reuters",
-        "[Macro_CPI_PPI] Federal Reserve raises interest rates for the 1st time since 2023 - ABC News - Breaking News, Latest News and Videos",
+        "[Macro_CPI_PPI] Monetary Policy - Federal Reserve (.gov)",
         "[Macro_CPI_PPI] What is the Federal Reserve? A former Fed official explains - University of Rochester",
-        "[Macro_CPI_PPI] The Fed is expected to hike rates this month. Should you try for a mortgage ahead of that? - MarketWatch",
+        "[Macro_CPI_PPI] How will Fed rate hikes impact markets? - UBS",
         "[Geopolitics_Iran_US] Live Updates: Iran vows to break stalemate in 9-month war as Trump says U.S. no longer needs a deal - CBS News",
-        "[Geopolitics_Iran_US] Trump Says U.S. Is Not Looking For Iran Peace Deal \u2018In Any Way Shape Or Form\u2019 - Forbes",
         "[Geopolitics_Iran_US] An Iran-US deal is still possible - Al Jazeera",
-        "[Geopolitics_Iran_US] Iranians feel the pain of the U.S. military blockade, enduring electricity cuts as winter arrives - PBS",
+        "[Geopolitics_Iran_US] Iran seeks to break US blockade - The Hill",
+        "[Geopolitics_Iran_US] Trump rules out deal with Iran, insists on lasting end to war - The Arab Weekly",
         "[World] Rubio warns Ukraine war risks spreading into other countries",
         "[World] German embassy in Kyiv damaged as eight killed in Russian drone attacks, Ukraine says",
         "[World] South Africa police investigate funeral parlour fraud after 122 bodies found in Cape Town",
@@ -54,27 +54,27 @@
         "[CNBC_Economy] Australia's growth slows to more than 1-year low at 1.9% in third quarter, missing estimates",
         "[CNBC_Economy] Trump\u2019s immigration crackdown is slowing the economy and shrinking the population, report says"
       ],
-      "news_sentiment": 0.48,
+      "news_sentiment": -0.48,
       "notes": [
         "US10Y 5.07% (+0.17pp 5d)",
         "Dollar +1.0% 5d",
         "Oil $87 (-10% 20d)",
-        "VIX 18.7",
-        "Nasdaq +3.8% 5d",
+        "VIX 18.4",
+        "Nasdaq +4.2% 5d",
         "Fear&Greed 12",
-        "News: Geopolitics+: peace deal"
+        "News: Macro-: rate hike"
       ],
-      "risk": 0,
+      "risk": -1,
       "story": [
         "yields rising -> tighter money",
         "dollar strengthening",
         "US tech stocks rising",
         "extreme retail fear (contrarian whale accumulation zone)",
-        "geopolitical de-escalation / talks progress"
+        "inflation/Fed headlines hawkish (CPI/PPI/rates pressure)"
       ],
-      "total": 0
+      "total": -2
     },
-    "fetched_utc": "2026-12-02T17:05:30.657018+00:00",
+    "fetched_utc": "2026-12-02T18:05:33.683827+00:00",
     "ok": true
   },
   "paused_until": "2026-12-01T05:05:33.212319+00:00"
