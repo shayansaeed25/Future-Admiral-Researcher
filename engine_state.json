@@ -38,11 +38,11 @@
         "[Macro_CPI_PPI] Fed to raise interest rates this month and again early next year - Reuters",
         "[Macro_CPI_PPI] Will the Fed \u2018shock people\u2019 at its December 2026 meeting? Fed\u2019s Waller thinks a half-point hike may be needed - Chase Bank",
         "[Macro_CPI_PPI] Monetary Policy - Federal Reserve (.gov)",
-        "[Macro_CPI_PPI] Gold gains as soft jobs data eases higher-for-longer rates outlook - CNBC",
+        "[Macro_CPI_PPI] The Fed Shouldn\u2019t Raise Interest Rates? Get a Grip - Bloomberg.com",
         "[Geopolitics_Iran_US] Live Updates: Iran vows to break stalemate in 9-month war as Trump says U.S. no longer needs a deal - CBS News",
-        "[Geopolitics_Iran_US] An Iran-US deal is still possible - Al Jazeera",
-        "[Geopolitics_Iran_US] Iran seeks to break US blockade - The Hill",
+        "[Geopolitics_Iran_US] Iran threatens Gulf oil exports as Trump says he\u2019s not looking for a deal - Al Jazeera",
         "[Geopolitics_Iran_US] Iranians mock security chief\u2019s threat to cripple US economy - Iran International",
+        "[Geopolitics_Iran_US] Trump rules out deal with Iran, insists on lasting end to war - The Arab Weekly",
         "[World] Rubio warns Ukraine war risks spreading into other countries",
         "[World] German embassy in Kyiv damaged as 25 killed in Russian attacks across Ukraine, officials say",
         "[World] South Africa police investigate funeral parlour fraud after 122 bodies found in Cape Town",
@@ -55,8 +55,8 @@
       "news_sentiment": 0.0,
       "notes": [
         "US10Y 5.08% (+0.17pp 5d)",
-        "Dollar +1.1% 5d",
-        "Oil $87 (-9% 20d)",
+        "Dollar +1.2% 5d",
+        "Oil $87 (-1% 20d)",
         "VIX 18.4",
         "Nasdaq +4.0% 5d",
         "Fear&Greed 13"
@@ -70,7 +70,7 @@
       ],
       "total": -1
     },
-    "fetched_utc": "2026-12-03T02:05:32.329826+00:00",
+    "fetched_utc": "2026-12-03T03:05:36.987602+00:00",
     "ok": true
   },
   "paused_until": "2026-12-01T05:05:33.212319+00:00"
