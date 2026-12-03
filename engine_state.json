@@ -4,7 +4,7 @@
     "TRX-USDT": "2026-12-01T07:05:30.756756+00:00",
     "UNI-USDT": "2026-12-01T11:05:33.212319+00:00"
   },
-  "last_briefing_slot": "2026-12-03-2",
+  "last_briefing_slot": "2026-12-03-3",
   "last_feed_alert_utc": "",
   "last_heartbeat_date": "2026-12-03",
   "last_signal_candle_ts": {
@@ -38,11 +38,11 @@
         "[Macro_CPI_PPI] Fed to raise interest rates this month and again early next year - Reuters",
         "[Macro_CPI_PPI] Federal Reserve raises interest rates for the 1st time since 2023 - ABC News - Breaking News, Latest News and Videos",
         "[Macro_CPI_PPI] Will the Fed \u2018shock people\u2019 at its December 2026 meeting? Fed\u2019s Waller thinks a half-point hike may be needed - Chase Bank",
-        "[Macro_CPI_PPI] The Fed Shouldn\u2019t Raise Interest Rates? Get a Grip - Bloomberg.com",
+        "[Macro_CPI_PPI] Factbox-Wall St brokerages expect Fed to raise rates in 2027 as inflation persists - Yahoo Finance",
         "[Geopolitics_Iran_US] Iran Strikes Ships and U.S. Drones in Hormuz as Trump Weighs Next Move - The New York Times",
         "[Geopolitics_Iran_US] Iran Update, December 2, 2026 - Critical Threats",
         "[Geopolitics_Iran_US] Iran threatens to target US data centers in Middle East if war resumes - Anadolu Ajans\u0131",
-        "[Geopolitics_Iran_US] Army investigation indicates air defenses failed in deadly Kuwait attack but stops short of assigning blame - ABC News - Breaking News, Latest News and Videos",
+        "[Geopolitics_Iran_US] Iran threatens to retaliate regionwide if its energy sites are hit - CNBC",
         "[World] Tech companies issue urgent call for advanced security over AI threat",
         "[World] Record-breaking El Ni\u00f1o pushes global temperatures to new heights",
         "[World] Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
@@ -56,8 +56,8 @@
       "notes": [
         "US10Y 5.08% (+0.17pp 5d)",
         "Dollar +1.2% 5d",
-        "Oil $86 (-3% 20d)",
-        "VIX 20.1",
+        "Oil $85 (-3% 20d)",
+        "VIX 20.6",
         "Nasdaq +4.0% 5d",
         "Fear&Greed 13"
       ],
@@ -70,7 +70,7 @@
       ],
       "total": -1
     },
-    "fetched_utc": "2026-12-03T11:05:32.520786+00:00",
+    "fetched_utc": "2026-12-03T12:05:28.232993+00:00",
     "ok": true
   },
   "paused_until": "2026-12-01T05:05:33.212319+00:00"
