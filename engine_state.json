@@ -43,10 +43,10 @@
         "[Geopolitics_Iran_US] Iran Update, December 2, 2026 - Critical Threats",
         "[Geopolitics_Iran_US] Iran threatens to target US data centers in Middle East if war resumes - Anadolu Ajans\u0131",
         "[Geopolitics_Iran_US] Army investigation indicates air defenses failed in deadly Kuwait attack but stops short of assigning blame - ABC News - Breaking News, Latest News and Videos",
+        "[World] Tech companies issue urgent call for advanced security over AI threat",
         "[World] Record-breaking El Ni\u00f1o pushes global temperatures to new heights",
         "[World] Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
-        "[World] What we've learned and what we still don't know as Jensen Huang appears for public hearing",
-        "[World] 'Seven of my relatives secretly left on a boat from Senegal for Europe, they all died'",
+        "[World] Suspected China spy Alice Huang asked Jensen Huang for Nvidia job, says lawmaker",
         "[CNBC_Economy] Global economy to add 89 million net new jobs by 2032 \u2014 but worker skills gap looms",
         "[CNBC_Economy] Private companies added 76,000 jobs in November, close to expectations",
         "[CNBC_Economy] North Korea vows to make China ties top foreign policy priority in historic meeting",
@@ -56,8 +56,8 @@
       "notes": [
         "US10Y 5.08% (+0.17pp 5d)",
         "Dollar +1.2% 5d",
-        "Oil $86 (-2% 20d)",
-        "VIX 19.4",
+        "Oil $86 (-3% 20d)",
+        "VIX 20.1",
         "Nasdaq +4.0% 5d",
         "Fear&Greed 13"
       ],
@@ -70,7 +70,7 @@
       ],
       "total": -1
     },
-    "fetched_utc": "2026-12-03T10:05:29.273041+00:00",
+    "fetched_utc": "2026-12-03T11:05:32.520786+00:00",
     "ok": true
   },
   "paused_until": "2026-12-01T05:05:33.212319+00:00"
