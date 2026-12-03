@@ -37,16 +37,16 @@
       "headlines": [
         "[Macro_CPI_PPI] Fed to raise interest rates this month and again early next year - Reuters",
         "[Macro_CPI_PPI] Market Minute: A Fed rate hike for the holidays - The Real Economy Blog",
-        "[Macro_CPI_PPI] Will the Fed \u2018shock people\u2019 at its December 2026 meeting? Fed\u2019s Waller thinks a half-point hike may be needed - Chase Bank",
-        "[Macro_CPI_PPI] Factbox-Wall St brokerages expect Fed to raise rates in 2027 as inflation persists - Yahoo Finance",
+        "[Macro_CPI_PPI] Trump Said Fed Chairman Called Him to Laud Strong Economy - The New York Times",
+        "[Macro_CPI_PPI] 'Never been anything like it': Trump says Fed's Warsh called to gush about economy - Politico",
         "[Geopolitics_Iran_US] Iran Strikes Ships and U.S. Drones in Hormuz as Trump Weighs Next Move - The New York Times",
         "[Geopolitics_Iran_US] Nvidia\u2019s chips helped train a Chinese satellite\u2019s AI. Then Iran used it to attack the U.S. - CNBC",
         "[Geopolitics_Iran_US] Iran Update, December 2, 2026 - Institute for the Study of War",
-        "[Geopolitics_Iran_US] How Congress Can Use the Funding Deadline to Constrain the Iran War - Council on Foreign Relations",
+        "[Geopolitics_Iran_US] U.S. general says 500 troops could deploy to Gaza within 60 days, and other Middle East news - PBS",
         "[World] Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
-        "[World] Tech companies issue urgent call for advanced security over AI threat",
+        "[World] Carney abandons 2030 climate target as his major projects bill advances",
+        "[World] Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
         "[World] Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack",
-        "[World] Ethiopia backs plans for Prime Minister Abiy to become president",
         "[CNBC_Economy] The big November jobs report will be released Friday. Here's what to expect",
         "[CNBC_Economy] Trump says he received phone call from Warsh ahead of Fed meeting",
         "[CNBC_Economy] Global economy to add 89 million net new jobs by 2032 \u2014 but worker skills gap looms",
@@ -72,7 +72,7 @@
       ],
       "total": -2
     },
-    "fetched_utc": "2026-12-03T22:05:29.780393+00:00",
+    "fetched_utc": "2026-12-03T23:05:32.056599+00:00",
     "ok": true
   },
   "paused_until": "2026-12-01T05:05:33.212319+00:00"
