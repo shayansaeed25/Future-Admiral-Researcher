@@ -38,17 +38,17 @@
       "fear_greed": 13,
       "headlines": [
         "[Macro_CPI_PPI] Fed to raise interest rates this month and again early next year - Reuters",
+        "[Macro_CPI_PPI] Federal Reserve raises interest rates for the 1st time since 2023 - ABC News - Breaking News, Latest News and Videos",
         "[Macro_CPI_PPI] Will the Fed \u2018shock people\u2019 at its December 2026 meeting? Fed\u2019s Waller thinks a half-point hike may be needed - Chase Bank",
-        "[Macro_CPI_PPI] Monetary Policy - Federal Reserve (.gov)",
         "[Macro_CPI_PPI] How will Fed rate hikes impact markets? - UBS",
-        "[Geopolitics_Iran_US] Live Updates: Iran vows to break stalemate in 9-month war as Trump says U.S. no longer needs a deal - CBS News",
-        "[Geopolitics_Iran_US] Exclusive: Iran\u2019s top security official vows to inflict \u2018economic crisis\u2019 if US restarts conflict - CNN",
-        "[Geopolitics_Iran_US] Iran seeks to break US blockade - The Hill",
-        "[Geopolitics_Iran_US] Iran threatens Gulf oil exports as Trump says he\u2019s not looking for a deal - Al Jazeera",
+        "[Geopolitics_Iran_US] Iran Strikes Ships and U.S. Drones in Hormuz as Trump Weighs Next Move - The New York Times",
+        "[Geopolitics_Iran_US] Iran Update, December 2, 2026 - Critical Threats",
+        "[Geopolitics_Iran_US] Iran threatens to target US data centers in Middle East if war resumes - Anadolu Ajans\u0131",
+        "[Geopolitics_Iran_US] Iran Update, December 1, 2026 - Institute for the Study of War",
         "[World] Rubio warns Ukraine war risks spreading into other countries",
+        "[World] Norway ousts Nobel Peace Prize chair in rare move",
         "[World] German embassy in Kyiv damaged as 25 killed in Russian attacks across Ukraine, officials say",
         "[World] South Africa police investigate funeral parlour fraud after 122 bodies found in Cape Town",
-        "[World] US considering new Arctic strategy that would push allies to ramp up security spending",
         "[CNBC_Economy] Global economy to add 89 million net new jobs by 2032 \u2014 but worker skills gap looms",
         "[CNBC_Economy] Private companies added 76,000 jobs in November, close to expectations",
         "[CNBC_Economy] North Korea vows to make China ties top foreign policy priority in historic meeting",
@@ -58,7 +58,7 @@
       "notes": [
         "US10Y 5.08% (+0.17pp 5d)",
         "Dollar +1.3% 5d",
-        "Oil $86 (-2% 20d)",
+        "Oil $87 (-1% 20d)",
         "VIX 18.4",
         "Nasdaq +4.0% 5d",
         "Fear&Greed 13",
@@ -74,7 +74,7 @@
       ],
       "total": -2
     },
-    "fetched_utc": "2026-12-03T06:05:29.024453+00:00",
+    "fetched_utc": "2026-12-03T07:05:33.546101+00:00",
     "ok": true
   },
   "paused_until": "2026-12-01T05:05:33.212319+00:00"
