@@ -4,7 +4,7 @@
     "TRX-USDT": "2026-12-01T07:05:30.756756+00:00",
     "UNI-USDT": "2026-12-01T11:05:33.212319+00:00"
   },
-  "last_briefing_slot": "2026-12-03-1",
+  "last_briefing_slot": "2026-12-03-2",
   "last_feed_alert_utc": "",
   "last_heartbeat_date": "2026-12-03",
   "last_signal_candle_ts": {
@@ -44,11 +44,11 @@
         "[Geopolitics_Iran_US] Iran Strikes Ships and U.S. Drones in Hormuz as Trump Weighs Next Move - The New York Times",
         "[Geopolitics_Iran_US] Iran Update, December 2, 2026 - Critical Threats",
         "[Geopolitics_Iran_US] Iran threatens to target US data centers in Middle East if war resumes - Anadolu Ajans\u0131",
-        "[Geopolitics_Iran_US] Iran Update, December 1, 2026 - Institute for the Study of War",
+        "[Geopolitics_Iran_US] Army investigation indicates air defenses failed in deadly Kuwait attack but stops short of assigning blame - ABC News - Breaking News, Latest News and Videos",
         "[World] Rubio warns Ukraine war risks spreading into other countries",
         "[World] Norway ousts Nobel Peace Prize chair in rare move",
         "[World] German embassy in Kyiv damaged as 25 killed in Russian attacks across Ukraine, officials say",
-        "[World] South Africa police investigate funeral parlour fraud after 122 bodies found in Cape Town",
+        "[World] 'Seven of my relatives secretly left on a boat from Senegal for Europe, they all died'",
         "[CNBC_Economy] Global economy to add 89 million net new jobs by 2032 \u2014 but worker skills gap looms",
         "[CNBC_Economy] Private companies added 76,000 jobs in November, close to expectations",
         "[CNBC_Economy] North Korea vows to make China ties top foreign policy priority in historic meeting",
@@ -74,7 +74,7 @@
       ],
       "total": -2
     },
-    "fetched_utc": "2026-12-03T07:05:33.546101+00:00",
+    "fetched_utc": "2026-12-03T08:05:49.706707+00:00",
     "ok": true
   },
   "paused_until": "2026-12-01T05:05:33.212319+00:00"
