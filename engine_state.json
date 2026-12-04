@@ -35,43 +35,42 @@
       ],
       "fear_greed": 6,
       "headlines": [
-        "[Macro_CPI_PPI] Fed to raise interest rates this month and again early next year - Reuters",
         "[Macro_CPI_PPI] US unexpectedly lost jobs in November, report shows - ABC News - Breaking News, Latest News and Videos",
+        "[Macro_CPI_PPI] Fed to raise interest rates this month and again early next year - Reuters",
         "[Macro_CPI_PPI] Fed interest rate outlook set to test US stock market's rebound - Yahoo Finance",
         "[Macro_CPI_PPI] Trump Said Fed Chairman Called Him to Laud Strong Economy - The New York Times",
         "[Geopolitics_Iran_US] Iran Strikes Ships and U.S. Drones in Hormuz as Trump Weighs Next Move - The New York Times",
-        "[Geopolitics_Iran_US] Internal Army report raises questions about U.S. preparedness at Iran war's start - NPR",
         "[Geopolitics_Iran_US] Iran claims more tankers hitting sea mines in Strait of Hormuz despite U.S. military protection - CBS News",
+        "[Geopolitics_Iran_US] Internal Army report raises questions about U.S. preparedness at Iran war's start - NPR",
         "[Geopolitics_Iran_US] Iran Update, December 3, 2026 - Institute for the Study of War",
         "[World] Five killed in explosives accident at Russian nuclear centre, officials say",
-        "[World] Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+        "[World] Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
         "[World] Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her brutal murder",
         "[World] BBC boss warns of 'real jeopardy' for UK media as licence fee decision looms",
-        "[CNBC_Economy] Labor market slams on brakes as jobs fell by 6,000 in November; unemployment at 4%",
+        "[CNBC_Economy] World economy\u2019s \u2018buffers wearing thin\u2019 as OECD warns AI sell-off could hamper global growth",
+        "[CNBC_Economy] Jobs market hits the brakes with 6,000 drop in November, clouding the picture for the Fed",
         "[CNBC_Economy] India\u2019s central bank hikes rates by a sharper-than-expected 50 basis points as inflation risks rise",
-        "[CNBC_Economy] The big November jobs report will be released Friday. Here's what to expect",
-        "[CNBC_Economy] Trump says he received phone call from Warsh ahead of Fed meeting"
+        "[CNBC_Economy] The big November jobs report will be released Friday. Here's what to expect"
       ],
       "news_sentiment": -0.52,
       "notes": [
         "US10Y 5.04% (+0.10pp 5d)",
-        "Dollar +0.8% 5d",
-        "Oil $82 (-9% 20d)",
-        "VIX 19.2",
-        "Nasdaq +5.0% 5d",
+        "Dollar +0.9% 5d",
+        "Oil $83 (-9% 20d)",
+        "VIX 19.9",
+        "Nasdaq +1.3% 5d",
         "Fear&Greed 6",
         "News: Geopolitics-: strait of hormuz"
       ],
-      "risk": 0,
+      "risk": -1,
       "story": [
         "dollar strengthening",
-        "US tech stocks rising",
         "extreme retail fear (contrarian whale accumulation zone)",
         "geopolitical tension elevated (US/Iran/conflict headlines)"
       ],
-      "total": -1
+      "total": -2
     },
-    "fetched_utc": "2026-12-04T14:05:35.903850+00:00",
+    "fetched_utc": "2026-12-04T14:41:53.943077+00:00",
     "ok": true
   },
   "paused_until": "2026-12-01T05:05:33.212319+00:00"
