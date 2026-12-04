@@ -27,18 +27,16 @@
     "data": {
       "blackout": false,
       "blackout_reason": "",
-      "catalysts": [
-        "Macro-: rate hike"
-      ],
+      "catalysts": [],
       "errors": [
         "FREDcsv T10YIE: ReadTimeout HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed "
       ],
       "fear_greed": 6,
       "headlines": [
         "[Macro_CPI_PPI] Fed to raise interest rates this month and again early next year - Reuters",
-        "[Macro_CPI_PPI] Market Minute: A Fed rate hike for the holidays - The Real Economy Blog",
-        "[Macro_CPI_PPI] Trump Said Fed Chairman Called Him to Laud Strong Economy - The New York Times",
         "[Macro_CPI_PPI] Will the Fed \u2018shock people\u2019 at its December 2026 meeting? Fed\u2019s Waller thinks a half-point hike may be needed - Chase Bank",
+        "[Macro_CPI_PPI] Trump Said Fed Chairman Called Him to Laud Strong Economy - The New York Times",
+        "[Macro_CPI_PPI] 'Never been anything like it': Trump says Fed's Warsh called to gush about economy - Politico",
         "[Geopolitics_Iran_US] Iran Strikes Ships and U.S. Drones in Hormuz as Trump Weighs Next Move - The New York Times",
         "[Geopolitics_Iran_US] Nvidia\u2019s chips helped train a Chinese satellite\u2019s AI. Then Iran used it to attack the U.S. - CNBC",
         "[Geopolitics_Iran_US] Iran Update, December 2, 2026 - Institute for the Study of War",
@@ -52,27 +50,25 @@
         "[CNBC_Economy] Global economy to add 89 million net new jobs by 2032 \u2014 but worker skills gap looms",
         "[CNBC_Economy] Private companies added 76,000 jobs in November, close to expectations"
       ],
-      "news_sentiment": -0.48,
+      "news_sentiment": 0.0,
       "notes": [
         "US10Y 5.08% (+0.23pp 5d)",
-        "Dollar +1.3% 5d",
+        "Dollar +1.4% 5d",
         "Oil $84 (-4% 20d)",
         "VIX 18.5",
         "Nasdaq +5.0% 5d",
-        "Fear&Greed 6",
-        "News: Macro-: rate hike"
+        "Fear&Greed 6"
       ],
-      "risk": -1,
+      "risk": 0,
       "story": [
         "yields rising -> tighter money",
         "dollar strengthening",
         "US tech stocks rising",
-        "extreme retail fear (contrarian whale accumulation zone)",
-        "inflation/Fed headlines hawkish (CPI/PPI/rates pressure)"
+        "extreme retail fear (contrarian whale accumulation zone)"
       ],
-      "total": -2
+      "total": -1
     },
-    "fetched_utc": "2026-12-04T00:05:29.449510+00:00",
+    "fetched_utc": "2026-12-04T01:05:32.735834+00:00",
     "ok": true
   },
   "paused_until": "2026-12-01T05:05:33.212319+00:00"
