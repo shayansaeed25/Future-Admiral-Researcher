@@ -1,6 +1,6 @@
 {
   "cooldown": {
-    "TRX-USDT": "2026-12-03T23:05:28.039744+00:00"
+    "TRX-USDT": "2026-12-05T02:05:33.313449+00:00"
   },
   "last_briefing_slot": "2026-12-04-3",
   "last_feed_alert_utc": "",
@@ -22,7 +22,7 @@
     "UNI-USDT": 1796061600000,
     "XRP-USDT": 1794751200000
   },
-  "loss_streak": 0,
+  "loss_streak": 1,
   "macro_cache": {
     "data": {
       "blackout": false,
@@ -35,44 +35,43 @@
       ],
       "fear_greed": 6,
       "headlines": [
-        "[Macro_CPI_PPI] Trump says he spoke with Fed Chair Warsh about strong US economy - Reuters",
+        "[Macro_CPI_PPI] Fed to raise interest rates this month and again early next year - Reuters",
+        "[Macro_CPI_PPI] US unexpectedly lost jobs in November, report shows - ABC News - Breaking News, Latest News and Videos",
+        "[Macro_CPI_PPI] Fed interest rate outlook set to test US stock market's rebound - Yahoo Finance",
         "[Macro_CPI_PPI] Trump Said Fed Chairman Called Him to Laud Strong Economy - The New York Times",
-        "[Macro_CPI_PPI] The New York Times. . President Trump said Kevin M. Warsh, the chairman of the Federal Reserve, called him to laud the strength of the economy ahead of the central bank\u2019s policy meeting next week, at which officials are expected to raise interest rates. Read - Facebook",
-        "[Macro_CPI_PPI] The Federal Reserve Looks Certain to Hike Interest Rates Next Week, and Here's What It Means for the Stock Market (Hint: It's Not Good News) - The Motley Fool",
         "[Geopolitics_Iran_US] Iran Strikes Ships and U.S. Drones in Hormuz as Trump Weighs Next Move - The New York Times",
-        "[Geopolitics_Iran_US] Iran claims more tankers hitting sea mines in Strait of Hormuz despite U.S. military protection - CBS News",
         "[Geopolitics_Iran_US] Internal Army report raises questions about U.S. preparedness at Iran war's start - NPR",
+        "[Geopolitics_Iran_US] Iran claims more tankers hitting sea mines in Strait of Hormuz despite U.S. military protection - CBS News",
         "[Geopolitics_Iran_US] Iran Update, December 3, 2026 - Institute for the Study of War",
         "[World] Five killed in explosives accident at Russian nuclear centre, officials say",
         "[World] Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
         "[World] Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her brutal murder",
         "[World] BBC boss warns of 'real jeopardy' for UK media as licence fee decision looms",
+        "[CNBC_Economy] Labor market slams on brakes as jobs fell by 6,000 in November; unemployment at 4%",
         "[CNBC_Economy] India\u2019s central bank hikes rates by a sharper-than-expected 50 basis points as inflation risks rise",
         "[CNBC_Economy] The big November jobs report will be released Friday. Here's what to expect",
-        "[CNBC_Economy] Trump says he received phone call from Warsh ahead of Fed meeting",
-        "[CNBC_Economy] Global economy to add 89 million net new jobs by 2032 \u2014 but worker skills gap looms"
+        "[CNBC_Economy] Trump says he received phone call from Warsh ahead of Fed meeting"
       ],
       "news_sentiment": -0.52,
       "notes": [
-        "US10Y 5.08% (+0.23pp 5d)",
-        "Dollar +1.1% 5d",
+        "US10Y 5.04% (+0.10pp 5d)",
+        "Dollar +0.8% 5d",
         "Oil $82 (-9% 20d)",
-        "VIX 19.9",
+        "VIX 19.2",
         "Nasdaq +5.0% 5d",
         "Fear&Greed 6",
         "News: Geopolitics-: strait of hormuz"
       ],
-      "risk": -1,
+      "risk": 0,
       "story": [
-        "yields rising -> tighter money",
         "dollar strengthening",
         "US tech stocks rising",
         "extreme retail fear (contrarian whale accumulation zone)",
         "geopolitical tension elevated (US/Iran/conflict headlines)"
       ],
-      "total": -2
+      "total": -1
     },
-    "fetched_utc": "2026-12-04T13:05:29.161675+00:00",
+    "fetched_utc": "2026-12-04T14:05:35.903850+00:00",
     "ok": true
   },
   "paused_until": "2026-12-01T05:05:33.212319+00:00"
