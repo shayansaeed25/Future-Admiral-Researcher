@@ -29,6 +29,7 @@
       "blackout_reason": "",
       "catalysts": [
         "Geopolitics-: strait of hormuz",
+        "Macro-: rate hike",
         "Macro-: rate hike"
       ],
       "errors": [
@@ -38,10 +39,10 @@
       "headlines": [
         "[Macro_CPI_PPI] Fed rate hike seen next week, with two on tap in 2027 - Reuters",
         "[Macro_CPI_PPI] Fed holds interest rates steady as inflation hits 3-year high - ABC News - Breaking News, Latest News and Videos",
-        "[Macro_CPI_PPI] Despite Lackluster Job Gains, Fed Remains Focused on Inflation - The New York Times",
+        "[Macro_CPI_PPI] Fed seen sticking to rate hike next week - Maryland Daily Record",
         "[Macro_CPI_PPI] Fed Interest-Rate Decision: A December Hike Is Expected. What Comes Next? - Barron's",
-        "[Geopolitics_Iran_US] Iran Is Hitting Ships and U.S. Drones as Hormuz Fighting Escalates - The New York Times",
         "[Geopolitics_Iran_US] Internal Army report raises questions about U.S. preparedness at Iran war's start - NPR",
+        "[Geopolitics_Iran_US] Iran Is Hitting Ships and U.S. Drones as Hormuz Fighting Escalates - The New York Times",
         "[Geopolitics_Iran_US] Iran claims more tankers hitting sea mines in Strait of Hormuz despite U.S. military protection - CBS News",
         "[Geopolitics_Iran_US] Iran Update, December 2, 2026 - Institute for the Study of War",
         "[World] Five killed in explosion at Russian nuclear centre, officials say",
@@ -72,7 +73,7 @@
       ],
       "total": -2
     },
-    "fetched_utc": "2026-12-04T21:05:32.491474+00:00",
+    "fetched_utc": "2026-12-04T22:05:30.374027+00:00",
     "ok": true
   },
   "paused_until": "2026-12-01T05:05:33.212319+00:00"
