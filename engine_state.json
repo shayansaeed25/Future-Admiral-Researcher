@@ -35,10 +35,10 @@
       ],
       "fear_greed": 6,
       "headlines": [
-        "[Macro_CPI_PPI] Fed to raise interest rates this month and again early next year - Reuters",
         "[Macro_CPI_PPI] Despite Lackluster Job Gains, Fed Remains Focused on Inflation - The New York Times",
+        "[Macro_CPI_PPI] Fed to raise interest rates this month and again early next year - Reuters",
+        "[Macro_CPI_PPI] US unexpectedly lost jobs in November, report shows - ABC News - Breaking News, Latest News and Videos",
         "[Macro_CPI_PPI] The Federal Reserve Looks Certain to Hike Interest Rates Next Week, and Here's What It Means for the Stock Market (Hint: It's Not Good News) - The Motley Fool",
-        "[Macro_CPI_PPI] US unexpectedly lost jobs in November, report shows - ABC30 Fresno",
         "[Geopolitics_Iran_US] Iran Strikes Ships and U.S. Drones in Hormuz as Trump Weighs Next Move - The New York Times",
         "[Geopolitics_Iran_US] Iran claims more tankers hitting sea mines in Strait of Hormuz despite U.S. military protection - CBS News",
         "[Geopolitics_Iran_US] Internal Army report raises questions about U.S. preparedness at Iran war's start - NPR",
@@ -54,11 +54,11 @@
       ],
       "news_sentiment": -0.52,
       "notes": [
-        "US10Y 5.00% (+0.06pp 5d)",
+        "US10Y 5.01% (+0.07pp 5d)",
         "Dollar +0.8% 5d",
-        "Oil $82 (-9% 20d)",
-        "VIX 21.0",
-        "Nasdaq +0.3% 5d",
+        "Oil $83 (-8% 20d)",
+        "VIX 20.3",
+        "Nasdaq +0.8% 5d",
         "Fear&Greed 6",
         "News: Geopolitics-: strait of hormuz"
       ],
@@ -70,7 +70,7 @@
       ],
       "total": -2
     },
-    "fetched_utc": "2026-12-04T16:05:33.653011+00:00",
+    "fetched_utc": "2026-12-04T17:05:33.250635+00:00",
     "ok": true
   },
   "paused_until": "2026-12-01T05:05:33.212319+00:00"
