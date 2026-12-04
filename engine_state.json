@@ -2,7 +2,7 @@
   "cooldown": {
     "TRX-USDT": "2026-12-03T23:05:28.039744+00:00"
   },
-  "last_briefing_slot": "2026-12-04-1",
+  "last_briefing_slot": "2026-12-04-2",
   "last_feed_alert_utc": "",
   "last_heartbeat_date": "2026-12-04",
   "last_signal_candle_ts": {
@@ -18,7 +18,7 @@
     "LINK-USDT": 1794880800000,
     "LTC-USDT": 1795298400000,
     "OP-USDT": 1795064400000,
-    "TRX-USDT": 1796252400000,
+    "TRX-USDT": 1796367600000,
     "UNI-USDT": 1796061600000,
     "XRP-USDT": 1794751200000
   },
@@ -33,6 +33,14 @@
       ],
       "fear_greed": 6,
       "headlines": [
+        "[Macro_CPI_PPI] Trump says he spoke with Fed Chair Warsh about strong US economy - Reuters",
+        "[Macro_CPI_PPI] Will the Fed \u2018shock people\u2019 at its December 2026 meeting? Fed\u2019s Waller thinks a half-point hike may be needed - Chase Bank",
+        "[Macro_CPI_PPI] Will the Fed raise interest rates this year? Divided economists weigh in - ABC News - Breaking News, Latest News and Videos",
+        "[Macro_CPI_PPI] 'Never been anything like it': Trump says Fed's Warsh called to gush about economy - Politico",
+        "[Geopolitics_Iran_US] Iran Strikes Ships and U.S. Drones in Hormuz as Trump Weighs Next Move - The New York Times",
+        "[Geopolitics_Iran_US] Iran Update, December 3, 2026 - Institute for the Study of War",
+        "[Geopolitics_Iran_US] We Must Stop Funding Trump\u2019s War in Iran - Time Magazine",
+        "[Geopolitics_Iran_US] U.S. general says 500 troops could deploy to Gaza within 60 days, and other Middle East news - PBS",
         "[World] Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
         "[World] Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her murder",
         "[World] US 'concerned' by reported plans to extend BBC licence fee to streaming platforms",
@@ -40,17 +48,13 @@
         "[CNBC_Economy] India\u2019s central bank hikes rates by a sharper-than-expected 50 basis points as inflation risks rise",
         "[CNBC_Economy] The big November jobs report will be released Friday. Here's what to expect",
         "[CNBC_Economy] Trump says he received phone call from Warsh ahead of Fed meeting",
-        "[CNBC_Economy] Global economy to add 89 million net new jobs by 2032 \u2014 but worker skills gap looms",
-        "[Cointelegraph] Here\u2019s what happened in crypto today",
-        "[Cointelegraph] Satoshi-era Bitcoin awakenings hit 2.9K BTC amid \u2018cryptographic war mode\u2019",
-        "[Cointelegraph] Trump signs law making data centers pay their own grid costs",
-        "[Cointelegraph] Metaplanet expands to US and plunges 15%, Nvidia\u2019s Chinese chips: Asia Express"
+        "[CNBC_Economy] Global economy to add 89 million net new jobs by 2032 \u2014 but worker skills gap looms"
       ],
       "news_sentiment": 0.0,
       "notes": [
         "US10Y 5.08% (+0.23pp 5d)",
         "Dollar +1.1% 5d",
-        "Oil $84 (-7% 20d)",
+        "Oil $84 (-8% 20d)",
         "VIX 18.5",
         "Nasdaq +5.0% 5d",
         "Fear&Greed 6"
@@ -64,7 +68,7 @@
       ],
       "total": -1
     },
-    "fetched_utc": "2026-12-04T07:05:39.035915+00:00",
+    "fetched_utc": "2026-12-04T08:05:26.255495+00:00",
     "ok": true
   },
   "paused_until": "2026-12-01T05:05:33.212319+00:00"
