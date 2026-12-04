@@ -28,6 +28,7 @@
       "blackout": false,
       "blackout_reason": "",
       "catalysts": [
+        "Geopolitics-: strait of hormuz",
         "Macro-: rate hike"
       ],
       "errors": [
@@ -36,41 +37,42 @@
       "fear_greed": 6,
       "headlines": [
         "[Macro_CPI_PPI] Fed rate hike seen next week, with two on tap in 2027 - Reuters",
+        "[Macro_CPI_PPI] Fed holds interest rates steady as inflation hits 3-year high - ABC News - Breaking News, Latest News and Videos",
         "[Macro_CPI_PPI] Despite Lackluster Job Gains, Fed Remains Focused on Inflation - The New York Times",
-        "[Macro_CPI_PPI] The Federal Reserve Looks Certain to Hike Interest Rates Next Week, and Here's What It Means for the Stock Market (Hint: It's Not Good News) - The Motley Fool",
         "[Macro_CPI_PPI] Fed Interest-Rate Decision: A December Hike Is Expected. What Comes Next? - Barron's",
-        "[Geopolitics_Iran_US] Reports Suggest Fighting in Hormuz More Intense Than U.S. Has Disclosed - Time Magazine",
-        "[Geopolitics_Iran_US] Live Updates: Iran doubles down on demands to end war as Trump says new Israeli strikes would \"make sense\" - CBS News",
-        "[Geopolitics_Iran_US] Abdul El-Sayed Takes Aim at Trump, Urges End to Iran War After Tehran Reportedly Strikes 15 Vessels, US Loses 69 Drones: Here Are His 3 Day-One Demands - Yahoo",
-        "[Geopolitics_Iran_US] Iran war live: Iran insists on peaceful resolution to war, says Pezeshkian - Al Jazeera",
+        "[Geopolitics_Iran_US] Iran Is Hitting Ships and U.S. Drones as Hormuz Fighting Escalates - The New York Times",
+        "[Geopolitics_Iran_US] Internal Army report raises questions about U.S. preparedness at Iran war's start - NPR",
+        "[Geopolitics_Iran_US] Iran claims more tankers hitting sea mines in Strait of Hormuz despite U.S. military protection - CBS News",
+        "[Geopolitics_Iran_US] Iran Update, December 2, 2026 - Institute for the Study of War",
         "[World] Five killed in explosion at Russian nuclear centre, officials say",
         "[World] Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
         "[World] Ex-Trump adviser John Bolton jailed for mishandling classified material",
-        "[World] Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her brutal murder",
+        "[World] She spent millions on her ex-husband and his family - then they brutally killed her",
         "[CNBC_Economy] World economy\u2019s \u2018buffers wearing thin\u2019 as OECD warns AI sell-off could hamper global growth",
         "[CNBC_Economy] Jobs market hits the brakes with 'shocking' 6,000 drop in November, clouding the picture for the Fed",
         "[CNBC_Economy] India\u2019s central bank hikes rates by a sharper-than-expected 50 basis points as inflation risks rise",
         "[CNBC_Economy] The big November jobs report will be released Friday. Here's what to expect"
       ],
-      "news_sentiment": -0.48,
+      "news_sentiment": -1.0,
       "notes": [
         "US10Y 5.02% (+0.09pp 5d)",
         "Dollar +0.9% 5d",
         "Oil $83 (-8% 20d)",
-        "VIX 20.5",
-        "Nasdaq -0.1% 5d",
+        "VIX 21.7",
+        "Nasdaq +0.2% 5d",
         "Fear&Greed 6",
-        "News: Macro-: rate hike"
+        "News: Geopolitics-: strait of hormuz, Macro-: rate hike"
       ],
       "risk": -1,
       "story": [
         "dollar strengthening",
         "extreme retail fear (contrarian whale accumulation zone)",
+        "geopolitical tension elevated (US/Iran/conflict headlines)",
         "inflation/Fed headlines hawkish (CPI/PPI/rates pressure)"
       ],
       "total": -2
     },
-    "fetched_utc": "2026-12-04T20:05:28.526724+00:00",
+    "fetched_utc": "2026-12-04T21:05:32.491474+00:00",
     "ok": true
   },
   "paused_until": "2026-12-01T05:05:33.212319+00:00"
