@@ -40,10 +40,10 @@
         "[Macro_CPI_PPI] What does the weak jobs report mean for interest rates? Experts weigh in - ABC News - Breaking News, Latest News and Videos",
         "[Macro_CPI_PPI] Fed rate hike seen next week, with two on tap in 2027 - Yahoo Finance",
         "[Macro_CPI_PPI] Despite Lackluster Job Gains, Fed Remains Focused on Inflation - The New York Times",
+        "[Geopolitics_Iran_US] Iran Update, December 4, 2026 - Critical Threats",
         "[Geopolitics_Iran_US] Iran Is Hitting Ships and U.S. Drones as Hormuz Fighting Escalates - The New York Times",
         "[Geopolitics_Iran_US] Internal Army report raises questions about U.S. preparedness at Iran war's start - NPR",
         "[Geopolitics_Iran_US] Oil is still flowing from the Mideast. But the situation is fragile and vulnerable to escalation - AP News",
-        "[Geopolitics_Iran_US] Iran Update, December 2, 2026 - Institute for the Study of War",
         "[World] Five killed in explosion at Russian nuclear centre, officials say",
         "[World] Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
         "[World] Ex-Trump adviser John Bolton jailed for mishandling classified material",
@@ -71,7 +71,7 @@
       ],
       "total": -2
     },
-    "fetched_utc": "2026-12-05T03:48:22.216905+00:00",
+    "fetched_utc": "2026-12-05T05:05:28.064300+00:00",
     "ok": true
   },
   "paused_until": "2026-12-01T05:05:33.212319+00:00"
