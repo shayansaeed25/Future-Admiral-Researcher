@@ -28,6 +28,7 @@
       "blackout": false,
       "blackout_reason": "",
       "catalysts": [
+        "Geopolitics-: strait of hormuz",
         "Macro-: rate hike",
         "Macro-: rate hike"
       ],
@@ -40,20 +41,20 @@
         "[Macro_CPI_PPI] What does the weak jobs report mean for interest rates? Experts weigh in - ABC News - Breaking News, Latest News and Videos",
         "[Macro_CPI_PPI] Fed rate hike seen next week, with two on tap in 2027 - Yahoo Finance",
         "[Macro_CPI_PPI] Despite Lackluster Job Gains, Fed Remains Focused on Inflation - The New York Times",
-        "[Geopolitics_Iran_US] Iran Update, December 4, 2026 - Critical Threats",
         "[Geopolitics_Iran_US] Iran Is Hitting Ships and U.S. Drones as Hormuz Fighting Escalates - The New York Times",
-        "[Geopolitics_Iran_US] Internal Army report raises questions about U.S. preparedness at Iran war's start - NPR",
         "[Geopolitics_Iran_US] Oil is still flowing from the Mideast. But the situation is fragile and vulnerable to escalation - AP News",
-        "[World] Five killed in explosion at Russian nuclear centre, officials say",
-        "[World] Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+        "[Geopolitics_Iran_US] Why a Democratic Congress Will Struggle to End the War with Iran - Manara Magazine",
+        "[Geopolitics_Iran_US] Iran Update, December 4, 2026 - Institute for the Study of War",
+        "[World] Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
+        "[World] The biggest revelations of Jensen Huang's week in Washington",
+        "[World] Pilot rescued after US fighter jet downed in Strait of Hormuz",
         "[World] Ex-Trump adviser John Bolton jailed for mishandling classified material",
-        "[World] She spent millions on her ex-husband and his family - then they brutally killed her",
         "[CNBC_Economy] World economy\u2019s \u2018buffers wearing thin\u2019 as OECD warns AI sell-off could hamper global growth",
         "[CNBC_Economy] Jobs market hits the brakes with 'shocking' 6,000 drop in November, clouding the picture for the Fed",
         "[CNBC_Economy] India\u2019s central bank hikes rates by a sharper-than-expected 50 basis points as inflation risks rise",
         "[CNBC_Economy] The big November jobs report will be released Friday. Here's what to expect"
       ],
-      "news_sentiment": -0.96,
+      "news_sentiment": -1.0,
       "notes": [
         "US10Y 5.02% (+0.09pp 5d)",
         "Dollar +0.9% 5d",
@@ -61,17 +62,18 @@
         "VIX 21.7",
         "Nasdaq +0.2% 5d",
         "Fear&Greed 9",
-        "News: Macro-: rate hike, Macro-: rate hike"
+        "News: Geopolitics-: strait of hormuz, Macro-: rate hike"
       ],
       "risk": -1,
       "story": [
         "dollar strengthening",
         "extreme retail fear (contrarian whale accumulation zone)",
+        "geopolitical tension elevated (US/Iran/conflict headlines)",
         "inflation/Fed headlines hawkish (CPI/PPI/rates pressure)"
       ],
       "total": -2
     },
-    "fetched_utc": "2026-12-05T05:05:28.064300+00:00",
+    "fetched_utc": "2026-12-05T06:05:27.245761+00:00",
     "ok": true
   },
   "paused_until": "2026-12-01T05:05:33.212319+00:00"
