@@ -37,13 +37,13 @@
       "fear_greed": 9,
       "headlines": [
         "[Macro_CPI_PPI] Fed rate hike seen next week, with two on tap in 2027 - Reuters",
-        "[Macro_CPI_PPI] Fed holds interest rates steady as inflation hits 3-year high - ABC News - Breaking News, Latest News and Videos",
+        "[Macro_CPI_PPI] What does the weak jobs report mean for interest rates? Experts weigh in - ABC News - Breaking News, Latest News and Videos",
         "[Macro_CPI_PPI] Fed rate hike seen next week, with two on tap in 2027 - Yahoo Finance",
         "[Macro_CPI_PPI] Despite Lackluster Job Gains, Fed Remains Focused on Inflation - The New York Times",
-        "[Geopolitics_Iran_US] Iran Is Hitting Ships and U.S. Drones as Hormuz Fighting Escalates - The New York Times",
-        "[Geopolitics_Iran_US] Fears grow that Iran war is expanding after Syrian officers killed in Saudi Arabia - NPR",
-        "[Geopolitics_Iran_US] Iran Update, December 2, 2026 - Institute for the Study of War",
-        "[Geopolitics_Iran_US] Why a Democratic Congress Will Struggle to End the War with Iran - Manara Magazine",
+        "[Geopolitics_Iran_US] Reports Suggest Fighting in Hormuz More Intense Than U.S. Has Disclosed - Time Magazine",
+        "[Geopolitics_Iran_US] Trump says US \u2018waiting\u2019 on Iran, claims blockade cost Tehran more than $30 billion in oil revenue - The Jerusalem Post",
+        "[Geopolitics_Iran_US] Live Updates: Iran doubles down on demands to end war as Trump says new Israeli strikes would \"make sense\" - CBS News",
+        "[Geopolitics_Iran_US] Iran war updates: Iran insists on peaceful resolution to war - Al Jazeera",
         "[World] Five killed in explosion at Russian nuclear centre, officials say",
         "[World] Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
         "[World] Ex-Trump adviser John Bolton jailed for mishandling classified material",
@@ -71,7 +71,7 @@
       ],
       "total": -2
     },
-    "fetched_utc": "2026-12-05T02:05:31.180355+00:00",
+    "fetched_utc": "2026-12-05T03:05:39.627857+00:00",
     "ok": true
   },
   "paused_until": "2026-12-01T05:05:33.212319+00:00"
