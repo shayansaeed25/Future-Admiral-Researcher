@@ -2,7 +2,7 @@
   "cooldown": {
     "TRX-USDT": "2026-12-05T02:05:33.313449+00:00"
   },
-  "last_briefing_slot": "2026-12-05-2",
+  "last_briefing_slot": "2026-12-05-3",
   "last_feed_alert_utc": "",
   "last_heartbeat_date": "2026-12-05",
   "last_signal_candle_ts": {
@@ -38,17 +38,17 @@
       "fear_greed": 9,
       "headlines": [
         "[Macro_CPI_PPI] Fed rate hike seen next week, with two on tap in 2027 - Reuters",
-        "[Macro_CPI_PPI] What does the weak jobs report mean for interest rates? Experts weigh in - ABC News - Breaking News, Latest News and Videos",
+        "[Macro_CPI_PPI] Federal Reserve raises interest rates for the 1st time since 2023 - ABC News - Breaking News, Latest News and Videos",
         "[Macro_CPI_PPI] Fed rate hike seen next week, with two on tap in 2027 - Yahoo Finance",
         "[Macro_CPI_PPI] Will the Fed \u2018shock people\u2019 at its December 2026 meeting? Fed\u2019s Waller thinks a half-point hike may be needed - Chase Bank",
-        "[Geopolitics_Iran_US] Reports Suggest Fighting in Hormuz More Intense Than U.S. Has Disclosed - Time Magazine",
-        "[Geopolitics_Iran_US] Trump says US \u2018waiting\u2019 on Iran, claims blockade cost Tehran more than $30 billion in oil revenue - The Jerusalem Post",
-        "[Geopolitics_Iran_US] Live Updates: Iran doubles down on demands to end war as Trump says new Israeli strikes would \"make sense\" - CBS News",
-        "[Geopolitics_Iran_US] Iran war updates: Iran insists on peaceful resolution to war - Al Jazeera",
-        "[World] Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
-        "[World] Five killed and foreign hostages seized in militant attack on Pakistan mine",
-        "[World] US Ambassador to UN Mike Waltz named as new White House press secretary",
+        "[Geopolitics_Iran_US] Iran Update, December 4, 2026 - Institute for the Study of War",
+        "[Geopolitics_Iran_US] Why a Democratic Congress Will Struggle to End the War with Iran - Manara Magazine",
+        "[Geopolitics_Iran_US] Oil is still flowing from the Mideast. But the situation is fragile and vulnerable to escalation - AP News",
+        "[Geopolitics_Iran_US] US F-16 pilot in good condition after fighter downed near Iran, US military says - Reuters",
         "[World] Pilot rescued after US fighter jet downed in Strait of Hormuz",
+        "[World] Five killed and foreign hostages seized in militant attack on Pakistan mine",
+        "[World] From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
+        "[World] Highway tunnel fire in China kills 26, state media reports",
         "[CNBC_Economy] World economy\u2019s \u2018buffers wearing thin\u2019 as OECD warns AI sell-off could hamper global growth",
         "[CNBC_Economy] Jobs market hits the brakes with 'shocking' 6,000 drop in November, clouding the picture for the Fed",
         "[CNBC_Economy] India\u2019s central bank hikes rates by a sharper-than-expected 50 basis points as inflation risks rise",
@@ -73,7 +73,7 @@
       ],
       "total": -2
     },
-    "fetched_utc": "2026-12-05T11:05:26.448163+00:00",
+    "fetched_utc": "2026-12-05T12:05:36.623889+00:00",
     "ok": true
   },
   "paused_until": "2026-12-01T05:05:33.212319+00:00"
