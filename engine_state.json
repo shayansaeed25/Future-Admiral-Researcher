@@ -28,7 +28,7 @@
       "blackout": false,
       "blackout_reason": "",
       "catalysts": [
-        "Geopolitics+: peace talks",
+        "Geopolitics+: peace deal",
         "Geopolitics-: strait of hormuz",
         "Macro-: rate hike",
         "Macro-: rate hike"
@@ -40,13 +40,13 @@
       "headlines": [
         "[Macro_CPI_PPI] Fed holds interest rates steady as inflation hits 3-year high - ABC News - Breaking News, Latest News and Videos",
         "[Macro_CPI_PPI] Fed rate hike seen next week, with two on tap in 2027 - Reuters",
+        "[Macro_CPI_PPI] The Fed is expected to raise interest rates Dec. 9. Here\u2019s what you can do now. - The Washington Post",
         "[Macro_CPI_PPI] Fed rate hike seen next week, with two on tap in 2027 - Yahoo Finance",
-        "[Macro_CPI_PPI] Will the Fed \u2018shock people\u2019 at its December 2026 meeting? Fed\u2019s Waller thinks a half-point hike may be needed - Chase Bank",
-        "[Geopolitics_Iran_US] Iran says war with US remains volatile as leaders at Doha Forum voice frustration - AP News",
-        "[Geopolitics_Iran_US] Reports Suggest Fighting in Hormuz More Intense Than U.S. Has Disclosed - Time Magazine",
-        "[Geopolitics_Iran_US] Iran asks UK national security adviser to help reopen peace talks with Trump - report - The Jerusalem Post",
+        "[Geopolitics_Iran_US] Iranian president says Iran is ready for dialogue with US - Reuters",
+        "[Geopolitics_Iran_US] Iran says war with U.S. remains volatile as leaders at Doha Forum voice frustration - PBS",
+        "[Geopolitics_Iran_US] Iran asks Britain to help strike peace deal with Trump as war drags on: report - The Independent",
         "[Geopolitics_Iran_US] Iran war live: Araghchi says US achieved none of its goals in war with Iran - Al Jazeera",
-        "[World] Five killed and foreign hostages seized in militant attack on Pakistan mine",
+        "[World] Three foreigners among eight killed in militant attack on Pakistan mine",
         "[World] From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
         "[World] Pilot rescued after US fighter jet downed in Strait of Hormuz",
         "[World] Highway tunnel fire in China kills 26, state media reports",
@@ -63,7 +63,7 @@
         "VIX 21.7",
         "Nasdaq +0.2% 5d",
         "Fear&Greed 9",
-        "News: Geopolitics+: peace talks, Geopolitics-: strait of hormuz"
+        "News: Geopolitics+: peace deal, Geopolitics-: strait of hormuz"
       ],
       "risk": -1,
       "story": [
@@ -73,7 +73,7 @@
       ],
       "total": -2
     },
-    "fetched_utc": "2026-12-05T17:05:27.994766+00:00",
+    "fetched_utc": "2026-12-05T18:05:39.193733+00:00",
     "ok": true
   },
   "paused_until": "2026-12-01T05:05:33.212319+00:00"
