@@ -28,7 +28,6 @@
       "blackout": false,
       "blackout_reason": "",
       "catalysts": [
-        "Geopolitics+: peace deal",
         "Geopolitics-: strait of hormuz",
         "Macro-: rate hike",
         "Macro-: rate hike"
@@ -40,11 +39,11 @@
       "headlines": [
         "[Macro_CPI_PPI] Fed holds interest rates steady as inflation hits 3-year high - ABC News - Breaking News, Latest News and Videos",
         "[Macro_CPI_PPI] Fed rate hike seen next week, with two on tap in 2027 - Reuters",
-        "[Macro_CPI_PPI] The Fed is expected to raise interest rates Dec. 9. Here\u2019s what you can do now. - The Washington Post",
+        "[Macro_CPI_PPI] How rising interest rates in 2026 have shaped the fiscal outlook - The Budget Lab",
         "[Macro_CPI_PPI] Fed rate hike seen next week, with two on tap in 2027 - Yahoo Finance",
-        "[Geopolitics_Iran_US] Iranian president says Iran is ready for dialogue with US - Reuters",
         "[Geopolitics_Iran_US] Iran says war with U.S. remains volatile as leaders at Doha Forum voice frustration - PBS",
-        "[Geopolitics_Iran_US] Iran asks Britain to help strike peace deal with Trump as war drags on: report - The Independent",
+        "[Geopolitics_Iran_US] Iranian president says Iran is ready for dialogue with US - Reuters",
+        "[Geopolitics_Iran_US] Iran's top negotiator invokes Prophet's battles to vow grip on Hormuz - Iran International",
         "[Geopolitics_Iran_US] Iran war live: Araghchi says US achieved none of its goals in war with Iran - Al Jazeera",
         "[World] Three foreigners among eight killed in militant attack on Pakistan mine",
         "[World] From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
@@ -55,7 +54,7 @@
         "[CNBC_Economy] Jobs market hits the brakes with 'shocking' 6,000 drop in November, clouding the picture for the Fed",
         "[CNBC_Economy] India\u2019s central bank hikes rates by a sharper-than-expected 50 basis points as inflation risks rise"
       ],
-      "news_sentiment": -0.51,
+      "news_sentiment": -1.0,
       "notes": [
         "US10Y 5.02% (+0.09pp 5d)",
         "Dollar +0.9% 5d",
@@ -63,17 +62,18 @@
         "VIX 21.7",
         "Nasdaq +0.2% 5d",
         "Fear&Greed 9",
-        "News: Geopolitics+: peace deal, Geopolitics-: strait of hormuz"
+        "News: Geopolitics-: strait of hormuz, Macro-: rate hike"
       ],
       "risk": -1,
       "story": [
         "dollar strengthening",
         "extreme retail fear (contrarian whale accumulation zone)",
+        "geopolitical tension elevated (US/Iran/conflict headlines)",
         "inflation/Fed headlines hawkish (CPI/PPI/rates pressure)"
       ],
       "total": -2
     },
-    "fetched_utc": "2026-12-05T18:05:39.193733+00:00",
+    "fetched_utc": "2026-12-05T19:05:26.676056+00:00",
     "ok": true
   },
   "paused_until": "2026-12-01T05:05:33.212319+00:00"
