@@ -41,8 +41,8 @@
         "[Macro_CPI_PPI] Federal Reserve raises interest rates for the 1st time since 2023 - ABC News - Breaking News, Latest News and Videos",
         "[Macro_CPI_PPI] Fed rate hike seen next week, with two on tap in 2027 - Reuters",
         "[Macro_CPI_PPI] Trump lashes out at Federal Reserve over interest rate hike expected this week - The Washington Post",
-        "[Geopolitics_Iran_US] Iran says war with U.S. remains volatile as leaders at Doha Forum voice frustration - PBS",
         "[Geopolitics_Iran_US] Iran says U.S. has signaled interest in Hormuz plan despite Trump\u2019s rhetoric - MS NOW",
+        "[Geopolitics_Iran_US] Iran says war with U.S. remains volatile as leaders at Doha Forum voice frustration - PBS",
         "[Geopolitics_Iran_US] Iran asks Britain to help strike peace deal with Trump as war drags on: report - The Independent",
         "[Geopolitics_Iran_US] Iran\u2019s Araghchi says US war goals have failed, urges negotiated solution - Al Jazeera",
         "[World] Crowds gather on Bondi Beach to mark anniversary of mass shooting",
@@ -57,7 +57,7 @@
       "news_sentiment": 0.0,
       "notes": [
         "US10Y 5.02% (+0.09pp 5d)",
-        "Dollar +0.9% 5d",
+        "Dollar +0.5% 5d",
         "Oil $83 (-8% 20d)",
         "VIX 21.7",
         "Nasdaq +0.2% 5d",
@@ -66,14 +66,13 @@
       ],
       "risk": 0,
       "story": [
-        "dollar strengthening",
         "extreme retail fear (contrarian whale accumulation zone)",
         "geopolitical de-escalation / talks progress",
         "inflation/Fed headlines hawkish (CPI/PPI/rates pressure)"
       ],
-      "total": -1
+      "total": 0
     },
-    "fetched_utc": "2026-12-06T22:05:36.201377+00:00",
+    "fetched_utc": "2026-12-06T23:05:27.044531+00:00",
     "ok": true
   },
   "paused_until": "2026-12-01T05:05:33.212319+00:00"
