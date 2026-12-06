@@ -36,13 +36,13 @@
       ],
       "fear_greed": 8,
       "headlines": [
-        "[Macro_CPI_PPI] Fed rate hike seen next week, with two on tap in 2027 - Reuters",
         "[Macro_CPI_PPI] US Federal Reserve expected to raise rates by 25 basis points to combat inflation - TRT World",
+        "[Macro_CPI_PPI] Fed rate hike seen next week, with two on tap in 2027 - Reuters",
         "[Macro_CPI_PPI] Fed holds interest rates steady as inflation hits 3-year high - ABC News - Breaking News, Latest News and Videos",
         "[Macro_CPI_PPI] How rising interest rates in 2026 have shaped the fiscal outlook - The Budget Lab",
-        "[Geopolitics_Iran_US] Iran says war with U.S. remains volatile as leaders at Doha Forum voice frustration - PBS",
+        "[Geopolitics_Iran_US] Iran says war with US remains volatile as leaders at Doha Forum voice frustration - AP News",
+        "[Geopolitics_Iran_US] Live Updates: Trump is exercising \"strategic patience,\" Iran's oil revenue will run out by end of year, CIA says - CBS News",
         "[Geopolitics_Iran_US] Iran asks Britain to help strike peace deal with Trump as war drags on: report - The Independent",
-        "[Geopolitics_Iran_US] Doha Forum 2026: Iran says US failed to achieve its war aims - Euronews.com",
         "[Geopolitics_Iran_US] Iran\u2019s Araghchi says US war goals have failed, urges negotiated solution - Al Jazeera",
         "[World] Crowds gather on Bondi Beach to mark anniversary of mass shooting",
         "[World] Hamas military chief killed in overnight Gaza strike",
@@ -72,7 +72,7 @@
       ],
       "total": -1
     },
-    "fetched_utc": "2026-12-06T13:05:29.052787+00:00",
+    "fetched_utc": "2026-12-06T14:05:27.121073+00:00",
     "ok": true
   },
   "paused_until": "2026-12-01T05:05:33.212319+00:00"
