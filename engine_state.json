@@ -46,8 +46,8 @@
         "[Geopolitics_Iran_US] Iran ready to restart diplomacy if US agrees to Tehran's demands - The Jerusalem Post",
         "[Geopolitics_Iran_US] Iran\u2019s Araghchi says US war goals have failed, urges negotiated solution - Al Jazeera",
         "[World] Crowds gather on Bondi Beach to mark anniversary of mass shooting",
+        "[World] Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
         "[World] Hamas military chief killed in overnight Gaza strike",
-        "[World] US military executes Fort Hood attacker by firing squad",
         "[World] Surfer dies in shark attack in eastern Australia",
         "[CNBC_Economy] AI is changing the labor market \u2014 even if it\u2019s not killing jobs",
         "[CNBC_Economy] World economy\u2019s \u2018buffers wearing thin\u2019 as OECD warns AI sell-off could hamper global growth",
@@ -73,7 +73,7 @@
       ],
       "total": 0
     },
-    "fetched_utc": "2026-12-06T16:05:29.567801+00:00",
+    "fetched_utc": "2026-12-06T17:05:31.196799+00:00",
     "ok": true
   },
   "paused_until": "2026-12-01T05:05:33.212319+00:00"
