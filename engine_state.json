@@ -29,7 +29,6 @@
       "blackout_reason": "",
       "catalysts": [
         "Geopolitics+: peace deal",
-        "Geopolitics+: diplomacy",
         "Macro-: rate hike"
       ],
       "errors": [
@@ -39,22 +38,22 @@
       "headlines": [
         "[Macro_CPI_PPI] Fed rate hike seen next week, with two on tap in 2027 - Reuters",
         "[Macro_CPI_PPI] Fed expected to raise rates again this week, putting Warsh at odds with Trump - The Detroit News",
-        "[Macro_CPI_PPI] US Federal Reserve expected to raise rates by 25 basis points to combat inflation - TRT World",
         "[Macro_CPI_PPI] Fed holds interest rates steady as inflation hits 3-year high - ABC News - Breaking News, Latest News and Videos",
+        "[Macro_CPI_PPI] Trump Pressures Federal Reserve Again: Blasts Interest Rates as 'Too High,' Demands Sharp Cuts - BigGo Finance",
         "[Geopolitics_Iran_US] Iran says war with U.S. remains volatile as leaders at Doha Forum voice frustration - PBS",
         "[Geopolitics_Iran_US] Iran asks Britain to help strike peace deal with Trump as war drags on: report - The Independent",
-        "[Geopolitics_Iran_US] Iran ready to restart diplomacy if US agrees to Tehran's demands - The Jerusalem Post",
+        "[Geopolitics_Iran_US] Iran's top negotiator invokes Prophet's battles to vow grip on Hormuz - Iran International",
         "[Geopolitics_Iran_US] Iran\u2019s Araghchi says US war goals have failed, urges negotiated solution - Al Jazeera",
         "[World] Crowds gather on Bondi Beach to mark anniversary of mass shooting",
         "[World] Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
+        "[World] New Yorkers march to honour immigrant chef killed in subway attack",
         "[World] Hamas military chief killed in overnight Gaza strike",
-        "[World] Surfer dies in shark attack in eastern Australia",
         "[CNBC_Economy] AI is changing the labor market \u2014 even if it\u2019s not killing jobs",
         "[CNBC_Economy] World economy\u2019s \u2018buffers wearing thin\u2019 as OECD warns AI sell-off could hamper global growth",
         "[CNBC_Economy] Jobs market hits the brakes with 'shocking' 6,000 drop in November, clouding the picture for the Fed",
         "[CNBC_Economy] India\u2019s central bank hikes rates by a sharper-than-expected 50 basis points as inflation risks rise"
       ],
-      "news_sentiment": 0.333,
+      "news_sentiment": 0.0,
       "notes": [
         "US10Y 5.02% (+0.09pp 5d)",
         "Dollar +0.9% 5d",
@@ -62,7 +61,7 @@
         "VIX 21.7",
         "Nasdaq +0.2% 5d",
         "Fear&Greed 8",
-        "News: Geopolitics+: peace deal, Geopolitics+: diplomacy"
+        "News: Geopolitics+: peace deal, Macro-: rate hike"
       ],
       "risk": 0,
       "story": [
@@ -71,9 +70,9 @@
         "geopolitical de-escalation / talks progress",
         "inflation/Fed headlines hawkish (CPI/PPI/rates pressure)"
       ],
-      "total": 0
+      "total": -1
     },
-    "fetched_utc": "2026-12-06T17:05:31.196799+00:00",
+    "fetched_utc": "2026-12-06T18:05:29.331381+00:00",
     "ok": true
   },
   "paused_until": "2026-12-01T05:05:33.212319+00:00"
