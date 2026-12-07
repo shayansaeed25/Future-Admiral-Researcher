@@ -38,9 +38,9 @@
       "fear_greed": 6,
       "headlines": [
         "[Macro_CPI_PPI] Trump calls for \u2018giant\u2019 rate cut ahead of Federal Reserve meeting - Al Jazeera",
+        "[Macro_CPI_PPI] Trump blames Fed for \u2018dead\u2019 housing market, demands immediate major rate cut - The Hill",
+        "[Macro_CPI_PPI] Wall Street is worried the Fed is about to wreck the economy because it's relying on old data - Fortune",
         "[Macro_CPI_PPI] Trump demands \u2018giant\u2019 Fed rate cut, days before an expected hike - NBC News",
-        "[Macro_CPI_PPI] Federal Reserve raises interest rates for the 1st time since 2023 - ABC News - Breaking News, Latest News and Videos",
-        "[Macro_CPI_PPI] Fed rate hike seen next week, with two on tap in 2027 - Reuters",
         "[Geopolitics_Iran_US] Iran says U.S. has signaled interest in Hormuz plan despite Trump\u2019s rhetoric - MS NOW",
         "[Geopolitics_Iran_US] Iran says war with U.S. remains volatile as leaders at Doha Forum voice frustration - PBS",
         "[Geopolitics_Iran_US] Iran asks Britain to help strike peace deal with Trump as war drags on: report - The Independent",
@@ -54,11 +54,11 @@
         "[CNBC_Economy] World economy\u2019s \u2018buffers wearing thin\u2019 as OECD warns AI sell-off could hamper global growth",
         "[CNBC_Economy] Jobs market hits the brakes with 'shocking' 6,000 drop in November, clouding the picture for the Fed"
       ],
-      "news_sentiment": 0.5,
+      "news_sentiment": 1.0,
       "notes": [
         "US10Y 5.02% (+0.09pp 5d)",
         "Dollar +0.6% 5d",
-        "Oil $84 (-8% 20d)",
+        "Oil $84 (-7% 20d)",
         "VIX 21.7",
         "Nasdaq +0.2% 5d",
         "Fear&Greed 6",
@@ -72,7 +72,7 @@
       ],
       "total": 1
     },
-    "fetched_utc": "2026-12-07T02:03:28.337047+00:00",
+    "fetched_utc": "2026-12-07T03:05:30.732003+00:00",
     "ok": true
   },
   "paused_until": "2026-12-01T05:05:33.212319+00:00"
