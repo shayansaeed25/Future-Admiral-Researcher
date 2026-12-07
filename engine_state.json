@@ -2,7 +2,7 @@
   "cooldown": {
     "TRX-USDT": "2026-12-05T02:05:33.313449+00:00"
   },
-  "last_briefing_slot": "2026-12-07-2",
+  "last_briefing_slot": "2026-12-07-3",
   "last_feed_alert_utc": "",
   "last_heartbeat_date": "2026-12-07",
   "last_signal_candle_ts": {
@@ -46,10 +46,10 @@
         "[Geopolitics_Iran_US] Iran says war with U.S. remains volatile as leaders at Doha Forum voice frustration - PBS",
         "[Geopolitics_Iran_US] Iran ready to restart diplomacy if US agrees to Tehran's demands - The Jerusalem Post",
         "[Geopolitics_Iran_US] Iran\u2019s Araghchi says US war goals have failed, urges negotiated solution - Al Jazeera",
-        "[World] Eisenkot says he has formed a government to replace Netanyahu as Israeli PM",
+        "[World] Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM",
         "[World] Zelensky warns UK that Russia 'hates you'",
         "[World] Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
-        "[World] New 23-hour-a-day Wall Street trading kicks off in Asia",
+        "[World] OpenAI boss says US government wants closer ties with AI firms over security risks",
         "[CNBC_Economy] China\u2019s $3 trillion succession-planning test for Beijing\u2019s \u2018common prosperity\u2019",
         "[CNBC_Economy] AI is changing the labor market \u2014 even if it\u2019s not killing jobs",
         "[CNBC_Economy] World economy\u2019s \u2018buffers wearing thin\u2019 as OECD warns AI sell-off could hamper global growth",
@@ -58,9 +58,9 @@
       "news_sentiment": 0.6,
       "notes": [
         "US10Y 5.02% (+0.09pp 5d)",
-        "Dollar +0.3% 5d",
-        "Oil $84 (-8% 20d)",
-        "VIX 22.1",
+        "Dollar +0.2% 5d",
+        "Oil $83 (-8% 20d)",
+        "VIX 21.8",
         "Nasdaq +0.2% 5d",
         "Fear&Greed 6",
         "News: Geopolitics+: peace talks, Geopolitics+: diplomacy"
@@ -73,7 +73,7 @@
       ],
       "total": 1
     },
-    "fetched_utc": "2026-12-07T11:05:32.605826+00:00",
+    "fetched_utc": "2026-12-07T12:05:29.896188+00:00",
     "ok": true
   },
   "paused_until": "2026-12-01T05:05:33.212319+00:00"
