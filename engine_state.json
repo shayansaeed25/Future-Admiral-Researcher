@@ -27,53 +27,41 @@
     "data": {
       "blackout": false,
       "blackout_reason": "",
-      "catalysts": [
-        "Geopolitics+: peace talks",
-        "Geopolitics+: diplomacy",
-        "Macro+: rate cut",
-        "Macro-: rate hike"
-      ],
+      "catalysts": [],
       "errors": [
         "FREDcsv T10YIE: ReadTimeout HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed "
       ],
       "fear_greed": 6,
       "headlines": [
-        "[Macro_CPI_PPI] As the Fed Prepares to Raise Rates Again, Debate Deepens Over 2027 Pace - The New York Times",
-        "[Macro_CPI_PPI] Trump calls for \u2018giant\u2019 rate cut ahead of Federal Reserve meeting - Al Jazeera",
-        "[Macro_CPI_PPI] Trump lashes out at Federal Reserve over interest rate hike expected this week - The Washington Post",
-        "[Macro_CPI_PPI] How will Fed rate hikes impact markets? - UBS",
-        "[Geopolitics_Iran_US] Iran live updates: Ball in America's court, Araghchi says amid stalled peace talks - ABC News - Breaking News, Latest News and Videos",
-        "[Geopolitics_Iran_US] Iran says war with U.S. remains volatile as leaders at Doha Forum voice frustration - PBS",
-        "[Geopolitics_Iran_US] Iran ready to restart diplomacy if US agrees to Tehran's demands - The Jerusalem Post",
-        "[Geopolitics_Iran_US] Iran\u2019s Araghchi says US war goals have failed, urges negotiated solution - Al Jazeera",
         "[World] Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM",
+        "[World] Eisenkot's plan could make him Israel's next PM - but it's a gamble",
         "[World] Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
         "[World] OpenAI boss says US government wants closer ties with AI firms over security risks",
-        "[World] Search for MH370 plane which vanished 12 years ago resumes as families cling to hope",
         "[CNBC_Economy] China\u2019s $3 trillion succession-planning test for Beijing\u2019s \u2018common prosperity\u2019",
         "[CNBC_Economy] AI is changing the labor market \u2014 even if it\u2019s not killing jobs",
         "[CNBC_Economy] World economy\u2019s \u2018buffers wearing thin\u2019 as OECD warns AI sell-off could hamper global growth",
-        "[CNBC_Economy] Jobs market hits the brakes with 'shocking' 6,000 drop in November, clouding the picture for the Fed"
+        "[CNBC_Economy] Jobs market hits the brakes with 'shocking' 6,000 drop in November, clouding the picture for the Fed",
+        "[Cointelegraph] Here\u2019s what happened in crypto today",
+        "[Cointelegraph] UK to extend digital securities sandbox to 2032 under Project Athena",
+        "[Cointelegraph] Strategy buys 500 Bitcoin despite $24B in unrealized losses",
+        "[Cointelegraph] Bitcoin\u2019s AI security risks are harder to predict than quantum threats"
       ],
-      "news_sentiment": 0.2,
+      "news_sentiment": 0.0,
       "notes": [
-        "US10Y 5.01% (+0.09pp 5d)",
-        "Dollar +0.2% 5d",
-        "Oil $84 (-8% 20d)",
-        "VIX 22.8",
-        "Nasdaq +0.2% 5d",
-        "Fear&Greed 6",
-        "News: Geopolitics+: peace talks, Geopolitics+: diplomacy"
+        "US10Y 5.02% (+0.10pp 5d)",
+        "Dollar +0.3% 5d",
+        "Oil $83 (-8% 20d)",
+        "VIX 22.7",
+        "Nasdaq -2.4% 5d",
+        "Fear&Greed 6"
       ],
       "risk": 0,
       "story": [
-        "extreme retail fear (contrarian whale accumulation zone)",
-        "geopolitical de-escalation / talks progress",
-        "inflation/Fed headlines hawkish (CPI/PPI/rates pressure)"
+        "extreme retail fear (contrarian whale accumulation zone)"
       ],
       "total": 0
     },
-    "fetched_utc": "2026-12-07T14:05:32.777764+00:00",
+    "fetched_utc": "2026-12-07T15:05:38.449338+00:00",
     "ok": true
   },
   "paused_until": "2026-12-01T05:05:33.212319+00:00"
