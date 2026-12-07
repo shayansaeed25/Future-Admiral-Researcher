@@ -28,9 +28,10 @@
       "blackout": false,
       "blackout_reason": "",
       "catalysts": [
-        "Geopolitics+: peace deal",
+        "Geopolitics+: peace talks",
+        "Geopolitics+: diplomacy",
         "Macro+: rate cut",
-        "Macro+: rate cut"
+        "Macro-: rate hike"
       ],
       "errors": [
         "FREDcsv T10YIE: ReadTimeout HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed "
@@ -38,12 +39,12 @@
       "fear_greed": 6,
       "headlines": [
         "[Macro_CPI_PPI] Trump calls for \u2018giant\u2019 rate cut ahead of Federal Reserve meeting - Al Jazeera",
-        "[Macro_CPI_PPI] Trump blames Fed for \u2018dead\u2019 housing market, demands immediate major rate cut - The Hill",
         "[Macro_CPI_PPI] How will Fed rate hikes impact markets? - UBS",
-        "[Macro_CPI_PPI] Trump demands \u2018giant\u2019 Fed rate cut, days before an expected hike - NBC News",
-        "[Geopolitics_Iran_US] Iran says U.S. has signaled interest in Hormuz plan despite Trump\u2019s rhetoric - MS NOW",
+        "[Macro_CPI_PPI] Trump blames Fed for \u2018dead\u2019 housing market, demands immediate major rate cut - The Hill",
+        "[Macro_CPI_PPI] Federal Reserve raises interest rates for the 1st time since 2023 - ABC News - Breaking News, Latest News and Videos",
+        "[Geopolitics_Iran_US] Iran live updates: Ball in America's court, Araghchi says amid stalled peace talks - ABC News - Breaking News, Latest News and Videos",
         "[Geopolitics_Iran_US] Iran says war with U.S. remains volatile as leaders at Doha Forum voice frustration - PBS",
-        "[Geopolitics_Iran_US] Iran asks Britain to help strike peace deal with Trump as war drags on: report - The Independent",
+        "[Geopolitics_Iran_US] Iran ready to restart diplomacy if US agrees to Tehran's demands - The Jerusalem Post",
         "[Geopolitics_Iran_US] Iran\u2019s Araghchi says US war goals have failed, urges negotiated solution - Al Jazeera",
         "[World] Eisenkot says he has formed a government to replace Netanyahu as Israeli PM",
         "[World] Zelensky warns UK that Russia 'hates you'",
@@ -57,12 +58,12 @@
       "news_sentiment": 0.6,
       "notes": [
         "US10Y 5.02% (+0.09pp 5d)",
-        "Dollar +0.4% 5d",
+        "Dollar +0.3% 5d",
         "Oil $84 (-8% 20d)",
-        "VIX 21.6",
+        "VIX 22.1",
         "Nasdaq +0.2% 5d",
         "Fear&Greed 6",
-        "News: Geopolitics+: peace deal, Macro+: rate cut"
+        "News: Geopolitics+: peace talks, Geopolitics+: diplomacy"
       ],
       "risk": 0,
       "story": [
@@ -72,7 +73,7 @@
       ],
       "total": 1
     },
-    "fetched_utc": "2026-12-07T10:05:27.937709+00:00",
+    "fetched_utc": "2026-12-07T11:05:32.605826+00:00",
     "ok": true
   },
   "paused_until": "2026-12-01T05:05:33.212319+00:00"
