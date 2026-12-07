@@ -41,10 +41,10 @@
         "[Macro_CPI_PPI] How will Fed rate hikes impact markets? - UBS",
         "[Macro_CPI_PPI] Trump blames Fed for \u2018dead\u2019 housing market, demands immediate major rate cut - The Hill",
         "[Macro_CPI_PPI] Federal Reserve raises interest rates for the 1st time since 2023 - ABC News - Breaking News, Latest News and Videos",
+        "[Geopolitics_Iran_US] Iran says war with US remains volatile as leaders at Doha Forum voice frustration - AP News",
         "[Geopolitics_Iran_US] Iran says U.S. has signaled interest in Hormuz plan despite Trump\u2019s rhetoric - MS NOW",
-        "[Geopolitics_Iran_US] Iran says war with U.S. remains volatile as leaders at Doha Forum voice frustration - PBS",
         "[Geopolitics_Iran_US] Iran asks Britain to help strike peace deal with Trump as war drags on: report - The Independent",
-        "[Geopolitics_Iran_US] Iran war live: FM Araghchi to visit Iraq for talks with senior officials - Al Jazeera",
+        "[Geopolitics_Iran_US] Iran\u2019s Araghchi says US war goals have failed, urges negotiated solution - Al Jazeera",
         "[World] Eisenkot says he has formed a government to replace Netanyahu as Israeli PM",
         "[World] Zelensky warns UK that Russia 'hates you'",
         "[World] Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
@@ -57,9 +57,9 @@
       "news_sentiment": 0.5,
       "notes": [
         "US10Y 5.02% (+0.09pp 5d)",
-        "Dollar +0.5% 5d",
-        "Oil $84 (-7% 20d)",
-        "VIX 21.7",
+        "Dollar +0.3% 5d",
+        "Oil $85 (-7% 20d)",
+        "VIX 22.0",
         "Nasdaq +0.2% 5d",
         "Fear&Greed 6",
         "News: Geopolitics+: peace deal, Macro+: rate cut"
@@ -72,7 +72,7 @@
       ],
       "total": 1
     },
-    "fetched_utc": "2026-12-07T08:05:32.165409+00:00",
+    "fetched_utc": "2026-12-07T09:05:27.240788+00:00",
     "ok": true
   },
   "paused_until": "2026-12-01T05:05:33.212319+00:00"
