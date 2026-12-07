@@ -2,7 +2,7 @@
   "cooldown": {
     "TRX-USDT": "2026-12-05T02:05:33.313449+00:00"
   },
-  "last_briefing_slot": "2026-12-07-4",
+  "last_briefing_slot": "2026-12-07-5",
   "last_feed_alert_utc": "",
   "last_heartbeat_date": "2026-12-07",
   "last_signal_candle_ts": {
@@ -57,22 +57,22 @@
       "news_sentiment": 1.0,
       "notes": [
         "US10Y 5.01% (+0.09pp 5d)",
-        "Dollar +0.2% 5d",
-        "Oil $82 (-10% 20d)",
-        "VIX 23.7",
+        "Dollar +0.3% 5d",
+        "Oil $81 (-10% 20d)",
+        "VIX 24.0",
         "Nasdaq -2.9% 5d",
         "Fear&Greed 6",
         "News: Geopolitics+: peace talks, Geopolitics+: diplomacy"
       ],
-      "risk": 0,
+      "risk": 1,
       "story": [
         "extreme retail fear (contrarian whale accumulation zone)",
         "geopolitical de-escalation / talks progress",
         "inflation/Fed headlines supportive (cooling CPI/PPI or easing)"
       ],
-      "total": 1
+      "total": 2
     },
-    "fetched_utc": "2026-12-07T19:05:31.796264+00:00",
+    "fetched_utc": "2026-12-07T20:05:30.997125+00:00",
     "ok": true
   },
   "paused_until": "2026-12-01T05:05:33.212319+00:00"
