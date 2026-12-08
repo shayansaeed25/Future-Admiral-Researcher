@@ -37,15 +37,15 @@
       "headlines": [
         "[Macro_CPI_PPI] The Fed is expected to raise interest rates on Wednesday. How many more hikes could follow in 2027? - CBS News",
         "[Macro_CPI_PPI] The Fed Is Set to Raise Rates. The Bigger Question Is by How Much More. - WSJ",
-        "[Macro_CPI_PPI] The Fed's looming interest rate increase is the easy part. What comes next will be harder - CNBC",
         "[Macro_CPI_PPI] Fed interest rate hike anticipated with inflation remaining stubbornly persistent - AP News",
+        "[Macro_CPI_PPI] Federal Reserve likely to raise rates to keep up inflation fight - The Hill",
+        "[Geopolitics_Iran_US] Top US commander asks what \u2018victory\u2019 in Iran looks like, underscoring confusion over Trump\u2019s strategy - CNN",
         "[Geopolitics_Iran_US] Iran says war with US remains volatile as leaders at Doha Forum voice frustration - AP News",
-        "[Geopolitics_Iran_US] US-Iran war not over, experts say, as Hormuz attacks continue - The Jerusalem Post",
-        "[Geopolitics_Iran_US] Iran says U.S. has signaled interest in Hormuz plan despite Trump\u2019s rhetoric - MS NOW",
+        "[Geopolitics_Iran_US] Is the US-Iran war over? Iran is retaliating in Hormuz, expert says - The Jerusalem Post",
         "[Geopolitics_Iran_US] Iran war live: US unveils new sanctions against Tehran - Al Jazeera",
         "[World] World on borrowed time with AI safety, Microsoft warns",
         "[World] Far right takes power in German state for first time since World War Two",
-        "[World] Executive linked to Megaspeed charged with conspiring to divert Nvidia chips to China",
+        "[World] Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
         "[World] Batman and Daredevil comic book author Frank Miller dies at 69",
         "[CNBC_Economy] Fed survey: After a December hike, inflation worries point to another one by spring",
         "[CNBC_Economy] Peterson: Why this could be the last boring Fed meeting",
@@ -57,7 +57,7 @@
         "US10Y 4.98% (-0.07pp 5d)",
         "Dollar +0.0% 5d",
         "Oil $82 (-6% 20d)",
-        "VIX 22.0",
+        "VIX 21.8",
         "Nasdaq -3.2% 5d",
         "Fear&Greed 7",
         "News: Macro-: rate hike"
@@ -70,7 +70,7 @@
       ],
       "total": -2
     },
-    "fetched_utc": "2026-12-08T18:05:38.849734+00:00",
+    "fetched_utc": "2026-12-08T19:05:35.804962+00:00",
     "ok": true
   },
   "paused_until": "2026-12-01T05:05:33.212319+00:00"
