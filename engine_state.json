@@ -27,46 +27,50 @@
     "data": {
       "blackout": false,
       "blackout_reason": "",
-      "catalysts": [],
+      "catalysts": [
+        "Macro-: rate hike"
+      ],
       "errors": [
         "FREDcsv T10YIE: ReadTimeout HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed "
       ],
       "fear_greed": 7,
       "headlines": [
+        "[Macro_CPI_PPI] The Fed is expected to raise interest rates on Wednesday. How many more hikes could follow in 2027? - CBS News",
         "[Macro_CPI_PPI] The Fed Is Set to Raise Rates. The Bigger Question Is by How Much More. - WSJ",
-        "[Macro_CPI_PPI] The Federal Reserve could be the stock market's next big problem - Yahoo Finance",
         "[Macro_CPI_PPI] The Fed's looming interest rate increase is the easy part. What comes next will be harder - CNBC",
-        "[Macro_CPI_PPI] Gold edges up as traders brace for Fed's final rate decision of the year - Reuters",
-        "[Geopolitics_Iran_US] Top US commander asks what \u2018victory\u2019 in Iran looks like, underscoring confusion over Trump\u2019s strategy - CNN",
+        "[Macro_CPI_PPI] Fed interest rate hike anticipated with inflation remaining stubbornly persistent - AP News",
         "[Geopolitics_Iran_US] Iran says war with US remains volatile as leaders at Doha Forum voice frustration - AP News",
+        "[Geopolitics_Iran_US] US-Iran war not over, experts say, as Hormuz attacks continue - The Jerusalem Post",
         "[Geopolitics_Iran_US] Iran says U.S. has signaled interest in Hormuz plan despite Trump\u2019s rhetoric - MS NOW",
         "[Geopolitics_Iran_US] Iran war live: US unveils new sanctions against Tehran - Al Jazeera",
+        "[World] World on borrowed time with AI safety, Microsoft warns",
         "[World] Far right takes power in German state for first time since World War Two",
-        "[World] Executive tied to Megaspeed charged with conspiring to divert Nvidia chips to China",
-        "[World] French right-winger Lisnard shakes up presidential race and challenges front-runners",
-        "[World] Batman and Daredevil comic book creator Frank Miller dies at 69",
+        "[World] Executive linked to Megaspeed charged with conspiring to divert Nvidia chips to China",
+        "[World] Batman and Daredevil comic book author Frank Miller dies at 69",
         "[CNBC_Economy] Fed survey: After a December hike, inflation worries point to another one by spring",
         "[CNBC_Economy] Peterson: Why this could be the last boring Fed meeting",
         "[CNBC_Economy] China\u2019s $3 trillion succession-planning test for Beijing\u2019s \u2018common prosperity\u2019",
         "[CNBC_Economy] AI is changing the labor market \u2014 even if it\u2019s not killing jobs"
       ],
-      "news_sentiment": 0.0,
+      "news_sentiment": -0.48,
       "notes": [
-        "US10Y 4.99% (-0.07pp 5d)",
-        "Dollar -0.0% 5d",
+        "US10Y 4.98% (-0.07pp 5d)",
+        "Dollar +0.0% 5d",
         "Oil $82 (-6% 20d)",
-        "VIX 22.7",
-        "Nasdaq -3.6% 5d",
-        "Fear&Greed 7"
+        "VIX 22.0",
+        "Nasdaq -3.2% 5d",
+        "Fear&Greed 7",
+        "News: Macro-: rate hike"
       ],
-      "risk": 0,
+      "risk": -1,
       "story": [
         "US tech stocks falling",
-        "extreme retail fear (contrarian whale accumulation zone)"
+        "extreme retail fear (contrarian whale accumulation zone)",
+        "inflation/Fed headlines hawkish (CPI/PPI/rates pressure)"
       ],
-      "total": -1
+      "total": -2
     },
-    "fetched_utc": "2026-12-08T17:05:32.645820+00:00",
+    "fetched_utc": "2026-12-08T18:05:38.849734+00:00",
     "ok": true
   },
   "paused_until": "2026-12-01T05:05:33.212319+00:00"
