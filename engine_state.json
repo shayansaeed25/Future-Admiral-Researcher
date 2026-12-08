@@ -33,9 +33,9 @@
       ],
       "fear_greed": 7,
       "headlines": [
+        "[Macro_CPI_PPI] The Fed Is Set to Raise Rates. The Bigger Question Is by How Much More. - WSJ",
         "[Macro_CPI_PPI] The Fed's looming interest rate increase is the easy part. What comes next will be harder - CNBC",
         "[Macro_CPI_PPI] Interested in interest rates: UCLA students win Federal Reserve economics contest - Daily Bruin",
-        "[Macro_CPI_PPI] Gold steady ahead of Fed rate call, US inflation data - Reuters",
         "[Macro_CPI_PPI] Federal Reserve raises interest rates for the 1st time since 2023 - ABC News - Breaking News, Latest News and Videos",
         "[Geopolitics_Iran_US] Top US commander asks what \u2018victory\u2019 in Iran looks like, underscoring confusion over Trump\u2019s strategy - CNN",
         "[Geopolitics_Iran_US] US military halted major Iran operation as doubts grow over Trump's war strategy and what is victory - Ynetnews",
@@ -52,20 +52,21 @@
       ],
       "news_sentiment": 0.0,
       "notes": [
-        "US10Y 5.00% (-0.06pp 5d)",
+        "US10Y 5.01% (-0.05pp 5d)",
         "Dollar +0.1% 5d",
-        "Oil $82 (-5% 20d)",
-        "VIX 22.6",
-        "Nasdaq -2.7% 5d",
+        "Oil $82 (-6% 20d)",
+        "VIX 21.8",
+        "Nasdaq -3.6% 5d",
         "Fear&Greed 7"
       ],
       "risk": 0,
       "story": [
+        "US tech stocks falling",
         "extreme retail fear (contrarian whale accumulation zone)"
       ],
-      "total": 0
+      "total": -1
     },
-    "fetched_utc": "2026-12-08T14:05:39.678178+00:00",
+    "fetched_utc": "2026-12-08T15:05:42.917565+00:00",
     "ok": true
   },
   "paused_until": "2026-12-01T05:05:33.212319+00:00"
