@@ -27,10 +27,7 @@
     "data": {
       "blackout": false,
       "blackout_reason": "",
-      "catalysts": [
-        "Geopolitics+: peace talks",
-        "Macro+: rate cut"
-      ],
+      "catalysts": [],
       "errors": [
         "FREDcsv T10YIE: ReadTimeout HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed "
       ],
@@ -38,13 +35,13 @@
       "headlines": [
         "[Macro_CPI_PPI] The Fed's looming interest rate increase is the easy part. What comes next will be harder - CNBC",
         "[Macro_CPI_PPI] Will the Fed Raise Interest Rates This Week? - Investopedia",
+        "[Macro_CPI_PPI] Gold steady ahead of Fed rate call, US inflation data - Reuters",
         "[Macro_CPI_PPI] Federal Reserve raises interest rates for the 1st time since 2023 - ABC News - Breaking News, Latest News and Videos",
-        "[Macro_CPI_PPI] Trump calls for \u2018giant\u2019 rate cut ahead of Federal Reserve meeting - Al Jazeera",
+        "[Geopolitics_Iran_US] Iran Update, December 7, 2026 - Institute for the Study of War",
         "[Geopolitics_Iran_US] Top US commander asks what \u2018victory\u2019 in Iran looks like, underscoring confusion over Trump\u2019s strategy - CNN",
-        "[Geopolitics_Iran_US] Iran live updates: Ball in America's court, Araghchi says amid stalled peace talks - ABC News - Breaking News, Latest News and Videos",
-        "[Geopolitics_Iran_US] Iran says U.S. has signaled interest in Hormuz plan despite Trump\u2019s rhetoric - MS NOW",
-        "[Geopolitics_Iran_US] Iran war live: Qatari vessel hit in Hormuz; air strikes hit Yemeni ports - Al Jazeera",
-        "[World] Germany facing watershed as far-right AfD nears real power for first time",
+        "[Geopolitics_Iran_US] US military halted major Iran operation as doubts grow over Trump's war strategy and what is victory - Ynetnews",
+        "[Geopolitics_Iran_US] Middle East countries unhappy with U.S. role in Iran - People's World",
+        "[World] German far-right AfD close to power as eastern state MPs hold pivotal vote",
         "[World] Two years after Assad, optimism gives way to realism in Syria",
         "[World] Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
         "[World] 'Not good' - Nvidia's top lawyer details finding out about Jensen Huang's affair with alleged spy",
@@ -53,25 +50,22 @@
         "[CNBC_Economy] World economy\u2019s \u2018buffers wearing thin\u2019 as OECD warns AI sell-off could hamper global growth",
         "[CNBC_Economy] Jobs market hits the brakes with 'shocking' 6,000 drop in November, clouding the picture for the Fed"
       ],
-      "news_sentiment": 0.96,
+      "news_sentiment": 0.0,
       "notes": [
         "US10Y 5.00% (+0.08pp 5d)",
         "Dollar +0.1% 5d",
         "Oil $82 (-6% 20d)",
-        "VIX 22.3",
+        "VIX 22.1",
         "Nasdaq -2.7% 5d",
-        "Fear&Greed 7",
-        "News: Geopolitics+: peace talks, Macro+: rate cut"
+        "Fear&Greed 7"
       ],
       "risk": 0,
       "story": [
-        "extreme retail fear (contrarian whale accumulation zone)",
-        "geopolitical de-escalation / talks progress",
-        "inflation/Fed headlines supportive (cooling CPI/PPI or easing)"
+        "extreme retail fear (contrarian whale accumulation zone)"
       ],
-      "total": 1
+      "total": 0
     },
-    "fetched_utc": "2026-12-08T09:05:27.537037+00:00",
+    "fetched_utc": "2026-12-08T10:05:24.931987+00:00",
     "ok": true
   },
   "paused_until": "2026-12-01T05:05:33.212319+00:00"
