@@ -28,8 +28,7 @@
       "blackout": false,
       "blackout_reason": "",
       "catalysts": [
-        "Geopolitics+: peace talks",
-        "Geopolitics+: diplomacy"
+        "Geopolitics+: peace talks"
       ],
       "errors": [
         "FREDcsv T10YIE: ReadTimeout HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed "
@@ -41,9 +40,9 @@
         "[Macro_CPI_PPI] As the Fed Prepares to Raise Rates Again, Debate Deepens Over 2027 Pace - The New York Times",
         "[Macro_CPI_PPI] Fact-checking Trump's claims that there 'is no real inflation' - PBS",
         "[Geopolitics_Iran_US] Iran says US must meet demands before return to negotiations - CNN",
-        "[Geopolitics_Iran_US] Iran says U.S. has signaled interest in Hormuz plan despite Trump\u2019s rhetoric - MS NOW",
         "[Geopolitics_Iran_US] Iran live updates: Ball in America's court, Araghchi says amid stalled peace talks - ABC News - Breaking News, Latest News and Videos",
-        "[Geopolitics_Iran_US] Iran ready to restart diplomacy if US agrees to Tehran's demands - The Jerusalem Post",
+        "[Geopolitics_Iran_US] Iran says U.S. has signaled interest in Hormuz plan despite Trump\u2019s rhetoric - MS NOW",
+        "[Geopolitics_Iran_US] Iran says war with U.S. remains volatile as leaders at Doha Forum voice frustration - PBS",
         "[World] Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM",
         "[World] Eisenkot's plan could make him Israel's next PM - but it's a gamble",
         "[World] Nvidia shares fall further as Huang's affair delays financial filing",
@@ -53,24 +52,24 @@
         "[CNBC_Economy] World economy\u2019s \u2018buffers wearing thin\u2019 as OECD warns AI sell-off could hamper global growth",
         "[CNBC_Economy] Jobs market hits the brakes with 'shocking' 6,000 drop in November, clouding the picture for the Fed"
       ],
-      "news_sentiment": 0.96,
+      "news_sentiment": 0.48,
       "notes": [
         "US10Y 5.00% (+0.08pp 5d)",
-        "Dollar +0.0% 5d",
-        "Oil $81 (-6% 20d)",
+        "Dollar +0.2% 5d",
+        "Oil $82 (-10% 20d)",
         "VIX 23.3",
         "Nasdaq -2.7% 5d",
         "Fear&Greed 7",
-        "News: Geopolitics+: peace talks, Geopolitics+: diplomacy"
+        "News: Geopolitics+: peace talks"
       ],
-      "risk": 0,
+      "risk": 1,
       "story": [
         "extreme retail fear (contrarian whale accumulation zone)",
         "geopolitical de-escalation / talks progress"
       ],
-      "total": 1
+      "total": 2
     },
-    "fetched_utc": "2026-12-08T04:05:28.008508+00:00",
+    "fetched_utc": "2026-12-08T05:05:35.303052+00:00",
     "ok": true
   },
   "paused_until": "2026-12-01T05:05:33.212319+00:00"
