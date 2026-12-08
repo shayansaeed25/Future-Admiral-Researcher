@@ -34,17 +34,17 @@
       "fear_greed": 7,
       "headlines": [
         "[Macro_CPI_PPI] The Fed Is Set to Raise Rates. The Bigger Question Is by How Much More. - WSJ",
+        "[Macro_CPI_PPI] The Federal Reserve could be the stock market's next big problem - Yahoo Finance",
         "[Macro_CPI_PPI] The Fed's looming interest rate increase is the easy part. What comes next will be harder - CNBC",
-        "[Macro_CPI_PPI] Interested in interest rates: UCLA students win Federal Reserve economics contest - Daily Bruin",
         "[Macro_CPI_PPI] Gold edges up as traders brace for Fed's final rate decision of the year - Reuters",
         "[Geopolitics_Iran_US] Top US commander asks what \u2018victory\u2019 in Iran looks like, underscoring confusion over Trump\u2019s strategy - CNN",
-        "[Geopolitics_Iran_US] Iran says U.S. has signaled interest in Hormuz plan despite Trump\u2019s rhetoric - MS NOW",
         "[Geopolitics_Iran_US] Iran says war with US remains volatile as leaders at Doha Forum voice frustration - AP News",
+        "[Geopolitics_Iran_US] Iran says U.S. has signaled interest in Hormuz plan despite Trump\u2019s rhetoric - MS NOW",
         "[Geopolitics_Iran_US] Iran war live: US unveils new sanctions against Tehran - Al Jazeera",
         "[World] Far right takes power in German state for first time since World War Two",
-        "[World] Two years after Assad, optimism gives way to realism in Syria",
-        "[World] Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
+        "[World] Executive tied to Megaspeed charged with conspiring to divert Nvidia chips to China",
         "[World] French right-winger Lisnard shakes up presidential race and challenges front-runners",
+        "[World] Batman and Daredevil comic book creator Frank Miller dies at 69",
         "[CNBC_Economy] Fed survey: After a December hike, inflation worries point to another one by spring",
         "[CNBC_Economy] Peterson: Why this could be the last boring Fed meeting",
         "[CNBC_Economy] China\u2019s $3 trillion succession-planning test for Beijing\u2019s \u2018common prosperity\u2019",
@@ -52,11 +52,11 @@
       ],
       "news_sentiment": 0.0,
       "notes": [
-        "US10Y 4.98% (-0.07pp 5d)",
-        "Dollar +0.0% 5d",
+        "US10Y 4.99% (-0.07pp 5d)",
+        "Dollar -0.0% 5d",
         "Oil $82 (-6% 20d)",
-        "VIX 23.2",
-        "Nasdaq -4.0% 5d",
+        "VIX 22.7",
+        "Nasdaq -3.6% 5d",
         "Fear&Greed 7"
       ],
       "risk": 0,
@@ -66,7 +66,7 @@
       ],
       "total": -1
     },
-    "fetched_utc": "2026-12-08T16:05:34.673465+00:00",
+    "fetched_utc": "2026-12-08T17:05:32.645820+00:00",
     "ok": true
   },
   "paused_until": "2026-12-01T05:05:33.212319+00:00"
