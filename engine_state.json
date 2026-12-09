@@ -2,9 +2,9 @@
   "cooldown": {
     "TRX-USDT": "2026-12-05T02:05:33.313449+00:00"
   },
-  "last_briefing_slot": "2026-12-09-0",
+  "last_briefing_slot": "2026-12-09-1",
   "last_feed_alert_utc": "",
-  "last_heartbeat_date": "2026-12-08",
+  "last_heartbeat_date": "2026-12-09",
   "last_signal_candle_ts": {
     "ADA-USDT": 1796036400000,
     "APT-USDT": 1794988800000,
@@ -27,9 +27,7 @@
     "data": {
       "blackout": false,
       "blackout_reason": "",
-      "catalysts": [
-        "Geopolitics+: diplomacy"
-      ],
+      "catalysts": [],
       "errors": [
         "FREDcsv T10YIE: ReadTimeout HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed "
       ],
@@ -40,9 +38,9 @@
         "[Macro_CPI_PPI] WATCH LIVE: Fed chair Warsh holds news conference after latest interest rate decision - PBS",
         "[Macro_CPI_PPI] Federal Reserve likely to raise rates to keep up inflation fight - The Hill",
         "[Geopolitics_Iran_US] Top US commander asks what \u2018victory\u2019 in Iran looks like, underscoring confusion over Trump\u2019s strategy - CNN",
-        "[Geopolitics_Iran_US] Iran's Supreme Leader Has Not Authorized Nuclear Talks With US, Says Atomic Energy Chief - Radio Free Europe/Radio Liberty",
-        "[Geopolitics_Iran_US] Iran negotiator says he ordered US warship strike amid Vance talks: 'Target immediately' - Fox News",
-        "[Geopolitics_Iran_US] Iran reaffirms nuclear red lines amid calls for diplomacy - Al Jazeera",
+        "[Geopolitics_Iran_US] Iran Update, December 5, 2026 - Institute for the Study of War",
+        "[Geopolitics_Iran_US] US Navy reports 14 members died by suicide since war against Iran began - Middle East Eye",
+        "[Geopolitics_Iran_US] WATCH: Bessent and Clayton announce new sanctions against 'illicit shipping facilitators' helping Iran - PBS",
         "[World] World on borrowed time with AI safety, Microsoft warns",
         "[World] Far right takes power in German state for first time since World War Two",
         "[World] Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
@@ -52,25 +50,23 @@
         "[CNBC_Economy] Fed survey: After a December hike, inflation worries point to another one by spring",
         "[CNBC_Economy] Peterson: Why this could be the last boring Fed meeting"
       ],
-      "news_sentiment": 0.48,
+      "news_sentiment": 0.0,
       "notes": [
         "US10Y 5.00% (-0.05pp 5d)",
         "Dollar -0.1% 5d",
-        "Oil $82 (-5% 20d)",
+        "Oil $82 (-4% 20d)",
         "VIX 21.8",
         "Nasdaq -3.1% 5d",
-        "Fear&Greed 5",
-        "News: Geopolitics+: diplomacy"
+        "Fear&Greed 5"
       ],
       "risk": 0,
       "story": [
         "US tech stocks falling",
-        "extreme retail fear (contrarian whale accumulation zone)",
-        "geopolitical de-escalation / talks progress"
+        "extreme retail fear (contrarian whale accumulation zone)"
       ],
-      "total": 0
+      "total": -1
     },
-    "fetched_utc": "2026-12-09T03:05:34.998343+00:00",
+    "fetched_utc": "2026-12-09T04:05:44.797203+00:00",
     "ok": true
   },
   "paused_until": "2026-12-01T05:05:33.212319+00:00"
