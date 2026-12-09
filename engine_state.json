@@ -37,14 +37,14 @@
       ],
       "fear_greed": 5,
       "headlines": [
-        "[Macro_CPI_PPI] Trump aide Natalie Harp emailed Fed board members to demand interest-rate cuts - CNBC",
         "[Macro_CPI_PPI] Trump Wrote Directly to Fed Officials to Push for Lower Rates - The New York Times",
+        "[Macro_CPI_PPI] Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts - CNBC",
         "[Macro_CPI_PPI] Fed interest rate hike anticipated with inflation remaining stubbornly persistent - AP News",
         "[Macro_CPI_PPI] US Fed expected to raise rates in battle against sustained inflation - AFP.com",
         "[Geopolitics_Iran_US] Top US commander asks what \u2018victory\u2019 in Iran looks like, underscoring confusion over Trump\u2019s strategy - CNN",
         "[Geopolitics_Iran_US] Iran Update, December 8, 2026 - Institute for the Study of War",
-        "[Geopolitics_Iran_US] Gulf allies are angry with Donald Trump and Democrats alike - The Economist",
-        "[Geopolitics_Iran_US] US Navy reports 14 members died by suicide since war against Iran began - Middle East Eye",
+        "[Geopolitics_Iran_US] There\u2019s Still No Endgame for the War in Iran - The New Yorker",
+        "[Geopolitics_Iran_US] Iran shuts government to conserve fuel as war strains energy supplies - South China Morning Post",
         "[World] Iran in public shutdown over flu outbreak and gas shortages",
         "[World] Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
         "[World] Flights cancelled across Japan after outage hits travel software firm Amadeus",
@@ -57,9 +57,9 @@
       "news_sentiment": 0.0,
       "notes": [
         "US10Y 5.00% (-0.05pp 5d)",
-        "Dollar -0.1% 5d",
+        "Dollar -0.2% 5d",
         "Oil $82 (-4% 20d)",
-        "VIX 22.8",
+        "VIX 22.2",
         "Nasdaq -3.1% 5d",
         "Fear&Greed 5",
         "News: Macro+: rate cut, Macro-: rate hike"
@@ -71,7 +71,7 @@
       ],
       "total": -1
     },
-    "fetched_utc": "2026-12-09T12:05:35.701580+00:00",
+    "fetched_utc": "2026-12-09T13:05:33.490693+00:00",
     "ok": true
   },
   "paused_until": "2026-12-09T15:05:33.470482+00:00"
