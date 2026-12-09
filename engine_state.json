@@ -40,8 +40,8 @@
         "[Macro_CPI_PPI] Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts - CNBC",
         "[Macro_CPI_PPI] Federal Reserve lifts key interest rate, signals more hikes to come, despite Trump\u2019s pressure - AP News",
         "[Macro_CPI_PPI] What is happening with US interest rates and the economy? - BBC",
-        "[Geopolitics_Iran_US] Iran Update, December 8, 2026 - Institute for the Study of War",
         "[Geopolitics_Iran_US] Top US commander asks what \u2018victory\u2019 in Iran looks like, underscoring confusion over Trump\u2019s strategy - CNN",
+        "[Geopolitics_Iran_US] Iran Update, December 8, 2026 - Institute for the Study of War",
         "[Geopolitics_Iran_US] There\u2019s Still No Endgame for the War in Iran - The New Yorker",
         "[Geopolitics_Iran_US] At Doha Forum, officials cite desire to end Iran war. But US is absent. - The Christian Science Monitor",
         "[World] Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party",
@@ -55,23 +55,22 @@
       ],
       "news_sentiment": 0.48,
       "notes": [
-        "US10Y 4.93% (-0.14pp 5d)",
+        "US10Y 4.94% (-0.14pp 5d)",
         "Dollar -0.2% 5d",
         "Oil $82 (-5% 20d)",
-        "VIX 22.3",
-        "Nasdaq -3.1% 5d",
+        "VIX 21.4",
+        "Nasdaq -2.5% 5d",
         "Fear&Greed 5",
         "News: Macro+: rate cut"
       ],
       "risk": 0,
       "story": [
-        "US tech stocks falling",
         "extreme retail fear (contrarian whale accumulation zone)",
         "inflation/Fed headlines supportive (cooling CPI/PPI or easing)"
       ],
-      "total": 0
+      "total": 1
     },
-    "fetched_utc": "2026-12-09T20:05:38.591172+00:00",
+    "fetched_utc": "2026-12-09T21:05:30.811530+00:00",
     "ok": true
   },
   "paused_until": "2026-12-09T15:05:33.470482+00:00"
