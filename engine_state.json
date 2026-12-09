@@ -40,26 +40,26 @@
         "[Macro_CPI_PPI] Trump Wrote Directly to Fed Officials to Push for Lower Rates - The New York Times",
         "[Macro_CPI_PPI] Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts - CNBC",
         "[Macro_CPI_PPI] Fed interest rate hike anticipated with inflation remaining stubbornly persistent - AP News",
-        "[Macro_CPI_PPI] US Fed expected to raise rates in battle against sustained inflation - AFP.com",
+        "[Macro_CPI_PPI] The Fed is expected to raise interest rates on Wednesday. How many more hikes could follow in 2027? - CBS News",
         "[Geopolitics_Iran_US] Top US commander asks what \u2018victory\u2019 in Iran looks like, underscoring confusion over Trump\u2019s strategy - CNN",
-        "[Geopolitics_Iran_US] Iran Update, December 8, 2026 - Institute for the Study of War",
         "[Geopolitics_Iran_US] There\u2019s Still No Endgame for the War in Iran - The New Yorker",
-        "[Geopolitics_Iran_US] Iran shuts government to conserve fuel as war strains energy supplies - South China Morning Post",
+        "[Geopolitics_Iran_US] Iran's Supreme Leader Has Not Authorized Nuclear Talks With US, Says Atomic Energy Chief - Radio Free Europe/Radio Liberty",
+        "[Geopolitics_Iran_US] Iran war live: Khamenei warns of US attempts to sow discord among Iranians - Al Jazeera",
         "[World] Iran in public shutdown over flu outbreak and gas shortages",
         "[World] Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
         "[World] Flights cancelled across Japan after outage hits travel software firm Amadeus",
         "[World] Anthropic tries to block Claude AI from being used to crack security systems",
+        "[CNBC_Economy] Liesman: Fed's Warsh is set to defy Trump on rates\u2026again",
         "[CNBC_Economy] Trump demands lowest rates \u2018of any Country\u2019 ahead of Fed policy verdict",
         "[CNBC_Economy] Jensen Huang spotlight hides bigger shift in U.S.-China tech race",
-        "[CNBC_Economy] Fed survey: After a December hike, inflation worries point to another one by spring",
-        "[CNBC_Economy] Peterson: Why this could be the last boring Fed meeting"
+        "[CNBC_Economy] Fed survey: After a December hike, inflation worries point to another one by spring"
       ],
       "news_sentiment": 0.0,
       "notes": [
-        "US10Y 5.00% (-0.05pp 5d)",
+        "US10Y 4.98% (-0.10pp 5d)",
         "Dollar -0.2% 5d",
-        "Oil $82 (-4% 20d)",
-        "VIX 22.2",
+        "Oil $83 (-4% 20d)",
+        "VIX 21.8",
         "Nasdaq -3.1% 5d",
         "Fear&Greed 5",
         "News: Macro+: rate cut, Macro-: rate hike"
@@ -71,7 +71,7 @@
       ],
       "total": -1
     },
-    "fetched_utc": "2026-12-09T13:05:33.490693+00:00",
+    "fetched_utc": "2026-12-09T14:05:29.960074+00:00",
     "ok": true
   },
   "paused_until": "2026-12-09T15:05:33.470482+00:00"
