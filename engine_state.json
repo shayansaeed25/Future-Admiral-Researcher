@@ -1,6 +1,6 @@
 {
   "cooldown": {
-    "TRX-USDT": "2026-12-05T02:05:33.313449+00:00"
+    "TRX-USDT": "2026-12-09T21:05:33.470482+00:00"
   },
   "last_briefing_slot": "2026-12-09-2",
   "last_feed_alert_utc": "",
@@ -22,7 +22,7 @@
     "UNI-USDT": 1796731200000,
     "XRP-USDT": 1794751200000
   },
-  "loss_streak": 1,
+  "loss_streak": 0,
   "macro_cache": {
     "data": {
       "blackout": false,
@@ -36,17 +36,17 @@
       "fear_greed": 5,
       "headlines": [
         "[Macro_CPI_PPI] Trump aide Natalie Harp emailed Fed board members to demand interest-rate cuts - CNBC",
+        "[Macro_CPI_PPI] US Fed expected to raise rates in battle against sustained inflation - AFP.com",
         "[Macro_CPI_PPI] The Federal Reserve is poised to hike interest rates for the second time this year - NBC News",
         "[Macro_CPI_PPI] The Fed is expected to raise interest rates on Wednesday. How many more hikes could follow in 2027? - CBS News",
-        "[Macro_CPI_PPI] Federal Reserve likely to raise rates to keep up inflation fight - The Hill",
+        "[Geopolitics_Iran_US] Iran Update, December 8, 2026 - Institute for the Study of War",
         "[Geopolitics_Iran_US] Top US commander asks what \u2018victory\u2019 in Iran looks like, underscoring confusion over Trump\u2019s strategy - CNN",
-        "[Geopolitics_Iran_US] Iran Update, December 5, 2026 - Institute for the Study of War",
         "[Geopolitics_Iran_US] US Navy reports 14 members died by suicide since war against Iran began - Middle East Eye",
         "[Geopolitics_Iran_US] Gulf allies are angry with Donald Trump and Democrats alike - The Economist",
+        "[World] Iran in public shutdown over flu outbreak and gas shortages",
+        "[World] Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
         "[World] World on borrowed time with AI safety, Microsoft warns",
         "[World] Nurses, rescuers and a librarian: Tracing the dozens killed in a Russian attack in Ukraine",
-        "[World] Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
-        "[World] Far right takes power in German state for first time since World War Two",
         "[CNBC_Economy] Trump demands lowest rates \u2018of any Country\u2019 ahead of Fed policy verdict",
         "[CNBC_Economy] Jensen Huang spotlight hides bigger shift in U.S.-China tech race",
         "[CNBC_Economy] Fed survey: After a December hike, inflation worries point to another one by spring",
@@ -55,9 +55,9 @@
       "news_sentiment": 0.48,
       "notes": [
         "US10Y 5.00% (-0.05pp 5d)",
-        "Dollar -0.0% 5d",
-        "Oil $83 (-4% 20d)",
-        "VIX 21.8",
+        "Dollar -0.1% 5d",
+        "Oil $82 (-4% 20d)",
+        "VIX 22.7",
         "Nasdaq -3.1% 5d",
         "Fear&Greed 5",
         "News: Macro+: rate cut"
@@ -70,8 +70,8 @@
       ],
       "total": 0
     },
-    "fetched_utc": "2026-12-09T07:55:15.764661+00:00",
+    "fetched_utc": "2026-12-09T09:05:39.598414+00:00",
     "ok": true
   },
-  "paused_until": "2026-12-01T05:05:33.212319+00:00"
+  "paused_until": "2026-12-09T15:05:33.470482+00:00"
 }
