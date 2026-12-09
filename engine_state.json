@@ -26,8 +26,8 @@
   "loss_streak": 0,
   "macro_cache": {
     "data": {
-      "blackout": true,
-      "blackout_reason": "FOMC decision 2026-12-09 19:00 UTC",
+      "blackout": false,
+      "blackout_reason": "",
       "catalysts": [
         "Macro+: rate cut"
       ],
@@ -36,29 +36,29 @@
       ],
       "fear_greed": 5,
       "headlines": [
-        "[Macro_CPI_PPI] Trump Wrote Directly to Fed Officials to Push for Lower Rates - The New York Times",
         "[Macro_CPI_PPI] Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts - CNBC",
+        "[Macro_CPI_PPI] Trump Wrote Directly to Fed Officials to Push for Lower Rates - The New York Times",
         "[Macro_CPI_PPI] Federal Reserve lifts key interest rate, signals more hikes to come, despite Trump\u2019s pressure - AP News",
-        "[Macro_CPI_PPI] What is happening with US interest rates and the economy? - BBC",
+        "[Macro_CPI_PPI] US Federal Reserve raises interest rates in final meeting of the year - Al Jazeera",
         "[Geopolitics_Iran_US] Top US commander asks what \u2018victory\u2019 in Iran looks like, underscoring confusion over Trump\u2019s strategy - CNN",
         "[Geopolitics_Iran_US] Iran Update, December 8, 2026 - Institute for the Study of War",
         "[Geopolitics_Iran_US] There\u2019s Still No Endgame for the War in Iran - The New Yorker",
         "[Geopolitics_Iran_US] At Doha Forum, officials cite desire to end Iran war. But US is absent. - The Christian Science Monitor",
         "[World] Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party",
         "[World] Rubio calls Ukraine's Zelensky 'ungrateful' for questioning Trump's support",
+        "[World] Federal Reserve hikes US interest rate and signals further rises likely in 2027",
         "[World] Iran in public shutdown over flu outbreak and gas shortages",
-        "[World] Diana's iconic 'revenge dress' sells for $5.8m at New York auction",
+        "[CNBC_Economy] The closely watched CPI inflation report will be released Thursday. Here's what to expect",
         "[CNBC_Economy] Here is what changed in the new Fed statement",
         "[CNBC_Economy] Liesman: Amid renewed pressure, Warsh is set to defy Trump on rates\u2026again",
-        "[CNBC_Economy] Trump demands lowest rates \u2018of any Country\u2019 ahead of Fed policy verdict",
-        "[CNBC_Economy] Jensen Huang spotlight hides bigger shift in U.S.-China tech race"
+        "[CNBC_Economy] Trump demands lowest rates \u2018of any Country\u2019 ahead of Fed policy verdict"
       ],
       "news_sentiment": 0.48,
       "notes": [
         "US10Y 4.94% (-0.14pp 5d)",
         "Dollar -0.2% 5d",
-        "Oil $82 (-5% 20d)",
-        "VIX 21.4",
+        "Oil $82 (-4% 20d)",
+        "VIX 20.7",
         "Nasdaq -2.5% 5d",
         "Fear&Greed 5",
         "News: Macro+: rate cut"
@@ -70,7 +70,7 @@
       ],
       "total": 1
     },
-    "fetched_utc": "2026-12-09T21:05:30.811530+00:00",
+    "fetched_utc": "2026-12-09T22:05:32.428521+00:00",
     "ok": true
   },
   "paused_until": "2026-12-09T15:05:33.470482+00:00"
