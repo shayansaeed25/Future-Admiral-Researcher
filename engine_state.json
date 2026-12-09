@@ -3,7 +3,7 @@
     "TRX-USDT": "2026-12-09T21:05:33.470482+00:00",
     "UNI-USDT": "2026-12-09T15:05:27.969858+00:00"
   },
-  "last_briefing_slot": "2026-12-09-4",
+  "last_briefing_slot": "2026-12-09-5",
   "last_feed_alert_utc": "",
   "last_heartbeat_date": "2026-12-09",
   "last_signal_candle_ts": {
@@ -29,8 +29,7 @@
       "blackout": true,
       "blackout_reason": "FOMC decision 2026-12-09 19:00 UTC",
       "catalysts": [
-        "Macro+: rate cut",
-        "Macro-: rate hike"
+        "Macro+: rate cut"
       ],
       "errors": [
         "FREDcsv T10YIE: ReadTimeout HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed "
@@ -39,39 +38,40 @@
       "headlines": [
         "[Macro_CPI_PPI] Trump Wrote Directly to Fed Officials to Push for Lower Rates - The New York Times",
         "[Macro_CPI_PPI] Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts - CNBC",
+        "[Macro_CPI_PPI] Federal Reserve lifts key interest rate, signals more hikes to come, despite Trump\u2019s pressure - AP News",
         "[Macro_CPI_PPI] What is happening with US interest rates and the economy? - BBC",
-        "[Macro_CPI_PPI] Fed interest rate hike anticipated with inflation remaining stubbornly persistent - AP News",
-        "[Geopolitics_Iran_US] Top US commander asks what \u2018victory\u2019 in Iran looks like, underscoring confusion over Trump\u2019s strategy - CNN",
         "[Geopolitics_Iran_US] Iran Update, December 8, 2026 - Institute for the Study of War",
+        "[Geopolitics_Iran_US] Top US commander asks what \u2018victory\u2019 in Iran looks like, underscoring confusion over Trump\u2019s strategy - CNN",
         "[Geopolitics_Iran_US] There\u2019s Still No Endgame for the War in Iran - The New Yorker",
-        "[Geopolitics_Iran_US] Iran shuts government offices and businesses to save fuel as war strains energy supplies - The Guardian",
+        "[Geopolitics_Iran_US] At Doha Forum, officials cite desire to end Iran war. But US is absent. - The Christian Science Monitor",
         "[World] Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party",
+        "[World] Rubio calls Ukraine's Zelensky 'ungrateful' for questioning Trump's support",
         "[World] Iran in public shutdown over flu outbreak and gas shortages",
         "[World] Diana's iconic 'revenge dress' sells for $5.8m at New York auction",
-        "[World] Germany's Merz heavily criticised as far-right AfD takes charge in eastern state",
+        "[CNBC_Economy] Here is what changed in the new Fed statement",
         "[CNBC_Economy] Liesman: Amid renewed pressure, Warsh is set to defy Trump on rates\u2026again",
         "[CNBC_Economy] Trump demands lowest rates \u2018of any Country\u2019 ahead of Fed policy verdict",
-        "[CNBC_Economy] Jensen Huang spotlight hides bigger shift in U.S.-China tech race",
-        "[CNBC_Economy] Fed survey: After a December hike, inflation worries point to another one by spring"
+        "[CNBC_Economy] Jensen Huang spotlight hides bigger shift in U.S.-China tech race"
       ],
-      "news_sentiment": 0.0,
+      "news_sentiment": 0.48,
       "notes": [
-        "US10Y 4.97% (-0.10pp 5d)",
-        "Dollar -0.1% 5d",
-        "Oil $82 (-4% 20d)",
-        "VIX 21.4",
-        "Nasdaq -3.2% 5d",
+        "US10Y 4.93% (-0.14pp 5d)",
+        "Dollar -0.2% 5d",
+        "Oil $82 (-5% 20d)",
+        "VIX 22.3",
+        "Nasdaq -3.1% 5d",
         "Fear&Greed 5",
-        "News: Macro+: rate cut, Macro-: rate hike"
+        "News: Macro+: rate cut"
       ],
       "risk": 0,
       "story": [
         "US tech stocks falling",
-        "extreme retail fear (contrarian whale accumulation zone)"
+        "extreme retail fear (contrarian whale accumulation zone)",
+        "inflation/Fed headlines supportive (cooling CPI/PPI or easing)"
       ],
-      "total": -1
+      "total": 0
     },
-    "fetched_utc": "2026-12-09T19:05:30.534321+00:00",
+    "fetched_utc": "2026-12-09T20:05:38.591172+00:00",
     "ok": true
   },
   "paused_until": "2026-12-09T15:05:33.470482+00:00"
