@@ -44,9 +44,9 @@
         "[Geopolitics_Iran_US] US Navy reports 14 members died by suicide since war against Iran began - Middle East Eye",
         "[Geopolitics_Iran_US] Gulf allies are angry with Donald Trump and Democrats alike - The Economist",
         "[World] World on borrowed time with AI safety, Microsoft warns",
+        "[World] Nurses, rescuers and a librarian: Tracing the dozens killed in a Russian attack in Ukraine",
+        "[World] Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
         "[World] Far right takes power in German state for first time since World War Two",
-        "[World] Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
-        "[World] Batman and Daredevil comic book author Frank Miller dies at 69",
         "[CNBC_Economy] Trump demands lowest rates \u2018of any Country\u2019 ahead of Fed policy verdict",
         "[CNBC_Economy] Jensen Huang spotlight hides bigger shift in U.S.-China tech race",
         "[CNBC_Economy] Fed survey: After a December hike, inflation worries point to another one by spring",
@@ -55,8 +55,8 @@
       "news_sentiment": 0.48,
       "notes": [
         "US10Y 5.00% (-0.05pp 5d)",
-        "Dollar +0.0% 5d",
-        "Oil $82 (-5% 20d)",
+        "Dollar -0.0% 5d",
+        "Oil $83 (-4% 20d)",
         "VIX 21.8",
         "Nasdaq -3.1% 5d",
         "Fear&Greed 5",
@@ -70,7 +70,7 @@
       ],
       "total": 0
     },
-    "fetched_utc": "2026-12-09T07:05:35.757404+00:00",
+    "fetched_utc": "2026-12-09T07:55:15.764661+00:00",
     "ok": true
   },
   "paused_until": "2026-12-01T05:05:33.212319+00:00"
