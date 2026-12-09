@@ -1,7 +1,6 @@
 {
   "cooldown": {
-    "TRX-USDT": "2026-12-09T21:05:33.470482+00:00",
-    "UNI-USDT": "2026-12-09T15:05:27.969858+00:00"
+    "ARB-USDT": "2026-12-10T03:05:28.747904+00:00"
   },
   "last_briefing_slot": "2026-12-09-5",
   "last_feed_alert_utc": "",
@@ -29,15 +28,16 @@
       "blackout": false,
       "blackout_reason": "",
       "catalysts": [
-        "Macro+: rate cut"
+        "Macro+: rate cut",
+        "Macro-: hawkish"
       ],
       "errors": [
         "FREDcsv T10YIE: ReadTimeout HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed "
       ],
       "fear_greed": 5,
       "headlines": [
-        "[Macro_CPI_PPI] Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts - CNBC",
         "[Macro_CPI_PPI] Trump Wrote Directly to Fed Officials to Push for Lower Rates - The New York Times",
+        "[Macro_CPI_PPI] Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts - CNBC",
         "[Macro_CPI_PPI] Federal Reserve lifts key interest rate, signals more hikes to come, despite Trump\u2019s pressure - AP News",
         "[Macro_CPI_PPI] US Federal Reserve raises interest rates in final meeting of the year - Al Jazeera",
         "[Geopolitics_Iran_US] Top US commander asks what \u2018victory\u2019 in Iran looks like, underscoring confusion over Trump\u2019s strategy - CNN",
@@ -53,7 +53,7 @@
         "[CNBC_Economy] Liesman: Amid renewed pressure, Warsh is set to defy Trump on rates\u2026again",
         "[CNBC_Economy] Trump demands lowest rates \u2018of any Country\u2019 ahead of Fed policy verdict"
       ],
-      "news_sentiment": 0.48,
+      "news_sentiment": 0.0,
       "notes": [
         "US10Y 4.94% (-0.14pp 5d)",
         "Dollar -0.2% 5d",
@@ -61,16 +61,15 @@
         "VIX 20.7",
         "Nasdaq -2.5% 5d",
         "Fear&Greed 5",
-        "News: Macro+: rate cut"
+        "News: Macro+: rate cut, Macro-: hawkish"
       ],
       "risk": 0,
       "story": [
-        "extreme retail fear (contrarian whale accumulation zone)",
-        "inflation/Fed headlines supportive (cooling CPI/PPI or easing)"
+        "extreme retail fear (contrarian whale accumulation zone)"
       ],
-      "total": 1
+      "total": 0
     },
-    "fetched_utc": "2026-12-09T22:05:32.428521+00:00",
+    "fetched_utc": "2026-12-09T23:05:30.953826+00:00",
     "ok": true
   },
   "paused_until": "2026-12-09T15:05:33.470482+00:00"
