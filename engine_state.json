@@ -28,8 +28,6 @@
       "blackout": false,
       "blackout_reason": "",
       "catalysts": [
-        "Geopolitics+: diplomacy",
-        "Macro+: rate cut",
         "Macro-: hawkish"
       ],
       "errors": [
@@ -40,11 +38,11 @@
         "[Macro_CPI_PPI] Trump Wrote Directly to Fed Officials to Push for Lower Rates - The New York Times",
         "[Macro_CPI_PPI] Federal Reserve lifts key interest rate, signals more hikes to come, despite Trump\u2019s pressure - AP News",
         "[Macro_CPI_PPI] US Federal Reserve raises interest rates in final meeting of the year - Al Jazeera",
-        "[Macro_CPI_PPI] Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts - CNBC",
-        "[Geopolitics_Iran_US] There\u2019s Still No Endgame for the War in Iran - The New Yorker",
-        "[Geopolitics_Iran_US] At Doha Forum, officials cite desire to end Iran war. But US is absent. - The Christian Science Monitor",
-        "[Geopolitics_Iran_US] The U.S. military admits something big is missing in Trump\u2019s war with Iran - Yahoo",
-        "[Geopolitics_Iran_US] Iran reaffirms nuclear red lines amid calls for diplomacy - Al Jazeera",
+        "[Macro_CPI_PPI] What is happening with US interest rates and the economy? - BBC",
+        "[Geopolitics_Iran_US] Top Commander Pushed for More Planning in Secret Message Before War - The New York Times",
+        "[Geopolitics_Iran_US] Top US commander asks what \u2018victory\u2019 in Iran looks like, underscoring confusion over Trump\u2019s strategy - CNN",
+        "[Geopolitics_Iran_US] Iran Update, December 8, 2026 - Institute for the Study of War",
+        "[Geopolitics_Iran_US] Three Good Reasons Why the War in Iran Might End Soon - Slate",
         "[World] Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party",
         "[World] Rubio calls Ukraine's Zelensky 'ungrateful' for questioning Trump's support",
         "[World] Federal Reserve hikes US interest rate and signals further rises likely in 2027",
@@ -54,24 +52,24 @@
         "[CNBC_Economy] Here is what changed in the new Fed statement",
         "[CNBC_Economy] Liesman: Amid renewed pressure, Warsh is set to defy Trump on rates\u2026again"
       ],
-      "news_sentiment": 0.333,
+      "news_sentiment": -0.48,
       "notes": [
         "US10Y 4.94% (-0.14pp 5d)",
-        "Dollar -0.2% 5d",
+        "Dollar -0.3% 5d",
         "Oil $82 (-6% 20d)",
         "VIX 20.7",
         "Nasdaq -2.5% 5d",
         "Fear&Greed 5",
-        "News: Geopolitics+: diplomacy, Macro+: rate cut"
+        "News: Macro-: hawkish"
       ],
       "risk": 0,
       "story": [
         "extreme retail fear (contrarian whale accumulation zone)",
-        "geopolitical de-escalation / talks progress"
+        "inflation/Fed headlines hawkish (CPI/PPI/rates pressure)"
       ],
-      "total": 1
+      "total": -1
     },
-    "fetched_utc": "2026-12-10T02:05:34.312857+00:00",
+    "fetched_utc": "2026-12-10T03:05:25.802289+00:00",
     "ok": true
   },
   "paused_until": "2026-12-09T15:05:33.470482+00:00"
