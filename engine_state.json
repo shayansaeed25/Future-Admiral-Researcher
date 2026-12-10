@@ -27,18 +27,16 @@
     "data": {
       "blackout": false,
       "blackout_reason": "",
-      "catalysts": [
-        "Macro+: rate cut"
-      ],
+      "catalysts": [],
       "errors": [
         "FREDcsv T10YIE: ReadTimeout HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed "
       ],
       "fear_greed": 5,
       "headlines": [
-        "[Macro_CPI_PPI] US home sales slump deepened in November as sales ground to slowest pace in more than 16 years - AP News",
         "[Macro_CPI_PPI] Trump Wrote Directly to Fed Officials to Push for Lower Rates - The New York Times",
+        "[Macro_CPI_PPI] US home sales slump deepened in November as sales ground to slowest pace in more than 16 years - AP News",
         "[Macro_CPI_PPI] Why is the US Fed raising interest rates and will it curb inflation? - Al Jazeera",
-        "[Macro_CPI_PPI] Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts - CNBC",
+        "[Macro_CPI_PPI] What is happening with US interest rates and the economy? - BBC",
         "[Geopolitics_Iran_US] Top Commander Pushed for More Planning in Secret Message Before War - The New York Times",
         "[Geopolitics_Iran_US] Top US commander asks what \u2018victory\u2019 in Iran looks like, underscoring confusion over Trump\u2019s strategy - CNN",
         "[Geopolitics_Iran_US] At Doha Forum, officials cite desire to end Iran war. But US is absent. - The Christian Science Monitor",
@@ -52,26 +50,24 @@
         "[CNBC_Economy] Lost entry-level jobs from AI could cost U.S. economy $11 billion per year, report says",
         "[CNBC_Economy] Peterson: Kevin Warsh isn't riding to Wall Street's rescue \u2014 or doing Trump any favors"
       ],
-      "news_sentiment": 0.48,
+      "news_sentiment": 0.0,
       "notes": [
-        "US10Y 4.91% (-0.16pp 5d)",
-        "Dollar +0.3% 5d",
-        "Oil $82 (-6% 20d)",
-        "VIX 24.3",
-        "Nasdaq -4.6% 5d",
-        "Fear&Greed 5",
-        "News: Macro+: rate cut"
+        "US10Y 4.92% (-0.16pp 5d)",
+        "Dollar +0.4% 5d",
+        "Oil $82 (-5% 20d)",
+        "VIX 24.9",
+        "Nasdaq -5.4% 5d",
+        "Fear&Greed 5"
       ],
       "risk": 0,
       "story": [
         "yields falling -> easier money",
         "US tech stocks falling",
-        "extreme retail fear (contrarian whale accumulation zone)",
-        "inflation/Fed headlines supportive (cooling CPI/PPI or easing)"
+        "extreme retail fear (contrarian whale accumulation zone)"
       ],
-      "total": 1
+      "total": 0
     },
-    "fetched_utc": "2026-12-10T17:05:33.146879+00:00",
+    "fetched_utc": "2026-12-10T18:05:31.579772+00:00",
     "ok": true
   },
   "paused_until": "2026-12-09T15:05:33.470482+00:00"
