@@ -37,8 +37,8 @@
         "[Macro_CPI_PPI] Federal Reserve lifts key interest rate, signals more hikes to come, despite Trump\u2019s pressure - AP News",
         "[Macro_CPI_PPI] US Federal Reserve raises interest rates in final meeting of the year - Al Jazeera",
         "[Macro_CPI_PPI] What is happening with US interest rates and the economy? - BBC",
-        "[Geopolitics_Iran_US] Top US commander asks what \u2018victory\u2019 in Iran looks like, underscoring confusion over Trump\u2019s strategy - CNN",
         "[Geopolitics_Iran_US] Top Commander Pushed for More Planning in Secret Message Before War - The New York Times",
+        "[Geopolitics_Iran_US] Top US commander asks what \u2018victory\u2019 in Iran looks like, underscoring confusion over Trump\u2019s strategy - CNN",
         "[Geopolitics_Iran_US] U.S. cannot bring troops back home as Iran must not have a nuclear weapon, Trump says - CNBC",
         "[Geopolitics_Iran_US] Will the U.S. military ever really leave the Middle East? - WBUR",
         "[World] Israeli parliament expected to approve new government with Eisenkot replacing Netanyahu as PM",
@@ -53,9 +53,9 @@
       "news_sentiment": 0.0,
       "notes": [
         "US10Y 4.94% (-0.14pp 5d)",
-        "Dollar -0.3% 5d",
+        "Dollar -0.1% 5d",
         "Oil $82 (-5% 20d)",
-        "VIX 20.7",
+        "VIX 22.0",
         "Nasdaq -2.5% 5d",
         "Fear&Greed 5"
       ],
@@ -65,7 +65,7 @@
       ],
       "total": 0
     },
-    "fetched_utc": "2026-12-10T08:05:30.280820+00:00",
+    "fetched_utc": "2026-12-10T09:05:27.005212+00:00",
     "ok": true
   },
   "paused_until": "2026-12-09T15:05:33.470482+00:00"
