@@ -33,14 +33,14 @@
       ],
       "fear_greed": 5,
       "headlines": [
-        "[Macro_CPI_PPI] Trump Wrote Directly to Fed Officials to Push for Lower Rates - The New York Times",
-        "[Macro_CPI_PPI] US home sales slump deepened in November as sales ground to slowest pace in more than 16 years - AP News",
         "[Macro_CPI_PPI] Why is the US Fed raising interest rates and will it curb inflation? - Al Jazeera",
-        "[Macro_CPI_PPI] What is happening with US interest rates and the economy? - BBC",
-        "[Geopolitics_Iran_US] Top Commander Pushed for More Planning in Secret Message Before War - The New York Times",
-        "[Geopolitics_Iran_US] Top US commander asks what \u2018victory\u2019 in Iran looks like, underscoring confusion over Trump\u2019s strategy - CNN",
+        "[Macro_CPI_PPI] US home sales slump deepened in November as sales ground to slowest pace in more than 16 years - AP News",
+        "[Macro_CPI_PPI] Trump Wrote Directly to Fed Officials to Push for Lower Rates - The New York Times",
+        "[Macro_CPI_PPI] U.S. consumer prices dip in November, but annual rate still 3.7% - CNBC",
+        "[Geopolitics_Iran_US] Before Iran War, Top Commander Pushed for More Planning in Secret Message - The New York Times",
         "[Geopolitics_Iran_US] At Doha Forum, officials cite desire to end Iran war. But US is absent. - The Christian Science Monitor",
         "[Geopolitics_Iran_US] Iran Update, December 8, 2026 - Institute for the Study of War",
+        "[Geopolitics_Iran_US] Top US commander asks what \u2018victory\u2019 in Iran looks like, underscoring confusion over Trump\u2019s strategy - CNN",
         "[World] Ukrainian strike on Russian city of Taganrog kills 14, authorities say",
         "[World] AI firms want Australia to change copyright laws - artists are crying foul",
         "[World] Canada has been quietly building its first ever foreign spy service, Carney says",
@@ -53,10 +53,10 @@
       "news_sentiment": 0.0,
       "notes": [
         "US10Y 4.93% (-0.15pp 5d)",
-        "Dollar +0.6% 5d",
-        "Oil $82 (-6% 20d)",
-        "VIX 25.5",
-        "Nasdaq -5.6% 5d",
+        "Dollar +0.7% 5d",
+        "Oil $81 (-6% 20d)",
+        "VIX 25.9",
+        "Nasdaq -5.8% 5d",
         "Fear&Greed 5"
       ],
       "risk": -1,
@@ -67,7 +67,7 @@
       ],
       "total": -2
     },
-    "fetched_utc": "2026-12-10T20:05:31.221401+00:00",
+    "fetched_utc": "2026-12-10T21:05:30.941210+00:00",
     "ok": true
   },
   "paused_until": "2026-12-09T15:05:33.470482+00:00"
