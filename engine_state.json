@@ -2,7 +2,7 @@
   "cooldown": {
     "ARB-USDT": "2026-12-10T03:05:28.747904+00:00"
   },
-  "last_briefing_slot": "2026-12-10-2",
+  "last_briefing_slot": "2026-12-10-3",
   "last_feed_alert_utc": "",
   "last_heartbeat_date": "2026-12-10",
   "last_signal_candle_ts": {
@@ -27,7 +27,9 @@
     "data": {
       "blackout": false,
       "blackout_reason": "",
-      "catalysts": [],
+      "catalysts": [
+        "Macro-: hawkish"
+      ],
       "errors": [
         "FREDcsv T10YIE: ReadTimeout HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed "
       ],
@@ -37,35 +39,37 @@
         "[Macro_CPI_PPI] Federal Reserve lifts key interest rate, signals more hikes to come, despite Trump\u2019s pressure - AP News",
         "[Macro_CPI_PPI] US Federal Reserve raises interest rates in final meeting of the year - Al Jazeera",
         "[Macro_CPI_PPI] What is happening with US interest rates and the economy? - BBC",
-        "[Geopolitics_Iran_US] The U.S.\u2019s Economic War Is Driving a Medical Care Crisis in Iran - The New York Times",
+        "[Geopolitics_Iran_US] Before Iran War, Top Commander Pushed for More Planning in Secret Message - The New York Times",
         "[Geopolitics_Iran_US] Top US commander asks what \u2018victory\u2019 in Iran looks like, underscoring confusion over Trump\u2019s strategy - CNN",
         "[Geopolitics_Iran_US] Iran Update, December 9, 2026 - Institute for the Study of War",
         "[Geopolitics_Iran_US] At Doha Forum, officials cite desire to end Iran war. But US is absent. - The Christian Science Monitor",
         "[World] Israeli parliament expected to approve new government with Eisenkot replacing Netanyahu as PM",
-        "[World] Why this super El Ni\u00f1o is raising new questions about our changing climate",
+        "[World] FBI Director Kash Patel made unannounced Russia visit, US confirms",
         "[World] Subject of 'real-life Truman Show' says TV hoax left him angry and embarrassed",
-        "[World] Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
+        "[World] New York City Mayor Mamdani apologised for response to subway attack, community leaders say",
         "[CNBC_Economy] Peterson: Kevin Warsh isn't riding to Wall Street's rescue \u2014 or doing Trump any favors",
         "[CNBC_Economy] The closely watched CPI inflation report will be released Thursday. Here's what to expect",
         "[CNBC_Economy] Here is what changed in the new Fed statement",
         "[CNBC_Economy] Liesman: Amid renewed pressure, Warsh is set to defy Trump on rates\u2026again"
       ],
-      "news_sentiment": 0.0,
+      "news_sentiment": -0.48,
       "notes": [
         "US10Y 4.94% (-0.14pp 5d)",
         "Dollar -0.2% 5d",
         "Oil $82 (-5% 20d)",
-        "VIX 21.2",
+        "VIX 21.5",
         "Nasdaq -2.5% 5d",
-        "Fear&Greed 5"
+        "Fear&Greed 5",
+        "News: Macro-: hawkish"
       ],
       "risk": 0,
       "story": [
-        "extreme retail fear (contrarian whale accumulation zone)"
+        "extreme retail fear (contrarian whale accumulation zone)",
+        "inflation/Fed headlines hawkish (CPI/PPI/rates pressure)"
       ],
-      "total": 0
+      "total": -1
     },
-    "fetched_utc": "2026-12-10T11:33:04.082157+00:00",
+    "fetched_utc": "2026-12-10T12:05:27.960885+00:00",
     "ok": true
   },
   "paused_until": "2026-12-09T15:05:33.470482+00:00"
