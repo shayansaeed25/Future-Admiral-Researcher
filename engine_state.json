@@ -2,7 +2,7 @@
   "cooldown": {
     "ARB-USDT": "2026-12-10T03:05:28.747904+00:00"
   },
-  "last_briefing_slot": "2026-12-09-5",
+  "last_briefing_slot": "2026-12-10-0",
   "last_feed_alert_utc": "",
   "last_heartbeat_date": "2026-12-09",
   "last_signal_candle_ts": {
@@ -36,22 +36,22 @@
       ],
       "fear_greed": 5,
       "headlines": [
-        "[Macro_CPI_PPI] Trump Wrote Directly to Fed Officials to Push for Lower Rates - The New York Times",
         "[Macro_CPI_PPI] Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts - CNBC",
+        "[Macro_CPI_PPI] Trump Wrote Directly to Fed Officials to Push for Lower Rates - The New York Times",
         "[Macro_CPI_PPI] Federal Reserve lifts key interest rate, signals more hikes to come, despite Trump\u2019s pressure - AP News",
         "[Macro_CPI_PPI] US Federal Reserve raises interest rates in final meeting of the year - Al Jazeera",
-        "[Geopolitics_Iran_US] Top US commander asks what \u2018victory\u2019 in Iran looks like, underscoring confusion over Trump\u2019s strategy - CNN",
-        "[Geopolitics_Iran_US] Iran Update, December 8, 2026 - Institute for the Study of War",
+        "[Geopolitics_Iran_US] Iran war live: Tehran warns Eisenkot to avoid \u2018failure\u2019 of Trump, Netanyahu - Al Jazeera",
         "[Geopolitics_Iran_US] There\u2019s Still No Endgame for the War in Iran - The New Yorker",
         "[Geopolitics_Iran_US] At Doha Forum, officials cite desire to end Iran war. But US is absent. - The Christian Science Monitor",
+        "[Geopolitics_Iran_US] Iran's Supreme Leader Has Not Authorized Nuclear Talks With US, Says Atomic Energy Chief - Radio Free Europe/Radio Liberty",
         "[World] Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party",
         "[World] Rubio calls Ukraine's Zelensky 'ungrateful' for questioning Trump's support",
         "[World] Federal Reserve hikes US interest rate and signals further rises likely in 2027",
         "[World] Iran in public shutdown over flu outbreak and gas shortages",
+        "[CNBC_Economy] Peterson: Kevin Warsh isn't riding to Wall Street's rescue \u2014 or doing Trump any favors",
         "[CNBC_Economy] The closely watched CPI inflation report will be released Thursday. Here's what to expect",
         "[CNBC_Economy] Here is what changed in the new Fed statement",
-        "[CNBC_Economy] Liesman: Amid renewed pressure, Warsh is set to defy Trump on rates\u2026again",
-        "[CNBC_Economy] Trump demands lowest rates \u2018of any Country\u2019 ahead of Fed policy verdict"
+        "[CNBC_Economy] Liesman: Amid renewed pressure, Warsh is set to defy Trump on rates\u2026again"
       ],
       "news_sentiment": 0.0,
       "notes": [
@@ -69,7 +69,7 @@
       ],
       "total": 0
     },
-    "fetched_utc": "2026-12-09T23:05:30.953826+00:00",
+    "fetched_utc": "2026-12-10T00:05:28.852679+00:00",
     "ok": true
   },
   "paused_until": "2026-12-09T15:05:33.470482+00:00"
