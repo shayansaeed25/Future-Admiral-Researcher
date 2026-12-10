@@ -33,18 +33,18 @@
       ],
       "fear_greed": 5,
       "headlines": [
-        "[Macro_CPI_PPI] Trump Wrote Directly to Fed Officials to Push for Lower Rates - The New York Times",
+        "[Macro_CPI_PPI] US home sales slump deepened in November as sales ground to slowest pace in more than 16 years - AP News",
         "[Macro_CPI_PPI] Why is the US Fed raising interest rates and will it curb inflation? - Al Jazeera",
-        "[Macro_CPI_PPI] Federal Reserve lifts key interest rate, signals more hikes to come, despite Trump\u2019s pressure - AP News",
+        "[Macro_CPI_PPI] Trump Wrote Directly to Fed Officials to Push for Lower Rates - The New York Times",
         "[Macro_CPI_PPI] What is happening with US interest rates and the economy? - BBC",
         "[Geopolitics_Iran_US] Before Iran War, Top Commander Pushed for More Planning in Secret Message - The New York Times",
         "[Geopolitics_Iran_US] Top US commander asks what \u2018victory\u2019 in Iran looks like, underscoring confusion over Trump\u2019s strategy - CNN",
-        "[Geopolitics_Iran_US] Iran Update, December 9, 2026 - Institute for the Study of War",
+        "[Geopolitics_Iran_US] U.S. cannot bring troops back home as Iran must not have a nuclear weapon, Trump says - CNBC",
         "[Geopolitics_Iran_US] At Doha Forum, officials cite desire to end Iran war. But US is absent. - The Christian Science Monitor",
-        "[World] Israeli parliament expected to approve new government with Eisenkot replacing Netanyahu as PM",
         "[World] FBI Director Kash Patel made unannounced Russia visit, US confirms",
         "[World] Subject of 'real-life Truman Show' says TV hoax left him angry and embarrassed",
         "[World] New York City Mayor Mamdani apologised for response to subway attack, community leaders say",
+        "[World] Data of 1.7 million passengers stolen in Singapore Changi airport hack",
         "[CNBC_Economy] U.S. consumer prices dip in November, but annual rate still 3.7%",
         "[CNBC_Economy] Retail sales growth hits 18-month low, but holiday spending is on, CNBC/NRF monitor shows",
         "[CNBC_Economy] Lost entry-level jobs from AI could cost U.S. economy $11 billion per year, report says",
@@ -52,20 +52,21 @@
       ],
       "news_sentiment": 0.0,
       "notes": [
-        "US10Y 4.94% (-0.14pp 5d)",
-        "Dollar -0.0% 5d",
+        "US10Y 4.98% (-0.10pp 5d)",
+        "Dollar +0.3% 5d",
         "Oil $83 (-4% 20d)",
-        "VIX 21.9",
-        "Nasdaq -2.5% 5d",
+        "VIX 20.5",
+        "Nasdaq -3.2% 5d",
         "Fear&Greed 5"
       ],
       "risk": 0,
       "story": [
+        "US tech stocks falling",
         "extreme retail fear (contrarian whale accumulation zone)"
       ],
-      "total": 0
+      "total": -1
     },
-    "fetched_utc": "2026-12-10T14:05:32.992062+00:00",
+    "fetched_utc": "2026-12-10T15:05:32.991692+00:00",
     "ok": true
   },
   "paused_until": "2026-12-09T15:05:33.470482+00:00"
