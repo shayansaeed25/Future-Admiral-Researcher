@@ -2,7 +2,7 @@
   "cooldown": {
     "LTC-USDT": "2026-12-11T16:06:06.010966+00:00"
   },
-  "last_briefing_slot": "2026-12-11-2",
+  "last_briefing_slot": "2026-12-11-3",
   "last_feed_alert_utc": "",
   "last_heartbeat_date": "2026-12-11",
   "last_signal_candle_ts": {
@@ -28,18 +28,17 @@
       "blackout": false,
       "blackout_reason": "",
       "catalysts": [
-        "Geopolitics+: diplomacy",
-        "Macro+: rate cut"
+        "Geopolitics+: diplomacy"
       ],
       "errors": [
         "FREDcsv T10YIE: ReadTimeout HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed "
       ],
       "fear_greed": 5,
       "headlines": [
-        "[Macro_CPI_PPI] CPI Report Live Updates: Inflation Edges Down - The New York Times",
         "[Macro_CPI_PPI] US home sales slump deepened in November as sales ground to slowest pace in more than 16 years - AP News",
-        "[Macro_CPI_PPI] Why is the US Fed raising interest rates and will it curb inflation? - Al Jazeera",
-        "[Macro_CPI_PPI] Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts - CNBC",
+        "[Macro_CPI_PPI] Fed Raises Rates Again and Plans for More - The New York Times",
+        "[Macro_CPI_PPI] What is happening with US interest rates and the economy? - BBC",
+        "[Macro_CPI_PPI] Trump pressuring the Federal Reserve to lower interest rates ahead of its meeting - PBS",
         "[Geopolitics_Iran_US] Top Commander Pushed for More Planning in Secret Message Before War - The New York Times",
         "[Geopolitics_Iran_US] Iran Update, December 10, 2026 - Institute for the Study of War",
         "[Geopolitics_Iran_US] Actually, we can just leave the Iran war - Defense Priorities",
@@ -53,27 +52,26 @@
         "[CNBC_Economy] Retail sales growth hits 18-month low, but holiday spending is on, CNBC/NRF monitor shows",
         "[CNBC_Economy] Lost entry-level jobs from AI could cost U.S. economy $11 billion per year, report says"
       ],
-      "news_sentiment": 0.96,
+      "news_sentiment": 0.48,
       "notes": [
         "US10Y 4.93% (-0.15pp 5d)",
         "Dollar +0.2% 5d",
         "Oil $77 (-13% 20d)",
-        "VIX 25.8",
+        "VIX 25.2",
         "Nasdaq -5.8% 5d",
         "Fear&Greed 5",
-        "News: Geopolitics+: diplomacy, Macro+: rate cut"
+        "News: Geopolitics+: diplomacy"
       ],
       "risk": 0,
       "story": [
         "fear gauge (VIX) elevated",
         "US tech stocks falling",
         "extreme retail fear (contrarian whale accumulation zone)",
-        "geopolitical de-escalation / talks progress",
-        "inflation/Fed headlines supportive (cooling CPI/PPI or easing)"
+        "geopolitical de-escalation / talks progress"
       ],
       "total": 0
     },
-    "fetched_utc": "2026-12-11T11:05:35.849807+00:00",
+    "fetched_utc": "2026-12-11T12:05:35.204140+00:00",
     "ok": true
   },
   "paused_until": "2026-12-09T15:05:33.470482+00:00"
