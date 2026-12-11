@@ -33,29 +33,29 @@
       ],
       "fear_greed": 5,
       "headlines": [
-        "[Macro_CPI_PPI] US home sales slump deepened in November as sales ground to slowest pace in more than 16 years - AP News",
-        "[Macro_CPI_PPI] Fed Raises Rates Again and Plans for More - The New York Times",
         "[Macro_CPI_PPI] What is happening with US interest rates and the economy? - BBC",
+        "[Macro_CPI_PPI] Fed Raises Rates Again and Plans for More - The New York Times",
         "[Macro_CPI_PPI] Trump pressuring the Federal Reserve to lower interest rates ahead of its meeting - PBS",
+        "[Macro_CPI_PPI] Why is the US Fed raising interest rates and will it curb inflation? - Al Jazeera",
         "[Geopolitics_Iran_US] Top Commander Pushed for More Planning in Secret Message Before War - The New York Times",
         "[Geopolitics_Iran_US] Iran Update, December 10, 2026 - Institute for the Study of War",
-        "[Geopolitics_Iran_US] US House approves resolution directing Trump to withdraw forces from hostilities with Iran - Anadolu Ajans\u0131",
+        "[Geopolitics_Iran_US] Top US commander asks what \u2018victory\u2019 in Iran looks like, underscoring confusion over Trump\u2019s strategy - CNN",
         "[Geopolitics_Iran_US] Actually, we can just leave the Iran war - Defense Priorities",
-        "[World] Car bomb kills Ukrainian general in centre of Kyiv",
+        "[World] Car bomb kills three senior Ukrainian military figures in centre of Kyiv",
         "[World] Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
         "[World] Eritreans flee to the mountains as military call-up intensifies",
         "[World] Cyclone lashes Maldives after triggering floods in Sri Lanka",
+        "[CNBC_Economy] Government stock-trading ban tops voters\u2019 priorities as corruption concerns grip U.S.: CNBC survey",
         "[CNBC_Economy] U.S. budget deficit jumped in November, now up 28% from a year ago on debt financing burden",
         "[CNBC_Economy] U.S. consumer prices dip in November, but annual rate still 3.7%",
-        "[CNBC_Economy] Retail sales growth hits 18-month low, but holiday spending is on, CNBC/NRF monitor shows",
-        "[CNBC_Economy] Lost entry-level jobs from AI could cost U.S. economy $11 billion per year, report says"
+        "[CNBC_Economy] Retail sales growth hits 18-month low, but holiday spending is on, CNBC/NRF monitor shows"
       ],
       "news_sentiment": 0.0,
       "notes": [
-        "US10Y 4.93% (-0.15pp 5d)",
-        "Dollar +0.2% 5d",
-        "Oil $78 (-12% 20d)",
-        "VIX 25.8",
+        "US10Y 4.89% (-0.13pp 5d)",
+        "Dollar +0.4% 5d",
+        "Oil $78 (-13% 20d)",
+        "VIX 26.1",
         "Nasdaq -5.8% 5d",
         "Fear&Greed 5"
       ],
@@ -67,7 +67,7 @@
       ],
       "total": -1
     },
-    "fetched_utc": "2026-12-11T13:05:44.838564+00:00",
+    "fetched_utc": "2026-12-11T14:05:43.310219+00:00",
     "ok": true
   },
   "paused_until": "2026-12-09T15:05:33.470482+00:00"
