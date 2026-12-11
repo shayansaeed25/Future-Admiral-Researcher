@@ -27,20 +27,22 @@
     "data": {
       "blackout": false,
       "blackout_reason": "",
-      "catalysts": [],
+      "catalysts": [
+        "Macro+: rate cut"
+      ],
       "errors": [
         "FREDcsv T10YIE: ReadTimeout HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed "
       ],
       "fear_greed": 5,
       "headlines": [
+        "[Macro_CPI_PPI] Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts - CNBC",
+        "[Macro_CPI_PPI] CPI Report Live Updates: Inflation Edges Down - The New York Times",
         "[Macro_CPI_PPI] What is happening with US interest rates and the economy? - BBC",
-        "[Macro_CPI_PPI] Fed Raises Rates Again and Plans for More - The New York Times",
         "[Macro_CPI_PPI] Trump pressuring the Federal Reserve to lower interest rates ahead of its meeting - PBS",
-        "[Macro_CPI_PPI] Why is the US Fed raising interest rates and will it curb inflation? - Al Jazeera",
         "[Geopolitics_Iran_US] Top Commander Pushed for More Planning in Secret Message Before War - The New York Times",
         "[Geopolitics_Iran_US] Iran Update, December 10, 2026 - Institute for the Study of War",
-        "[Geopolitics_Iran_US] Top US commander asks what \u2018victory\u2019 in Iran looks like, underscoring confusion over Trump\u2019s strategy - CNN",
         "[Geopolitics_Iran_US] Actually, we can just leave the Iran war - Defense Priorities",
+        "[Geopolitics_Iran_US] US House approves resolution directing Trump to withdraw forces from hostilities with Iran - Anadolu Ajans\u0131",
         "[World] Car bomb kills three senior Ukrainian military figures in centre of Kyiv",
         "[World] Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
         "[World] Eritreans flee to the mountains as military call-up intensifies",
@@ -50,24 +52,26 @@
         "[CNBC_Economy] U.S. consumer prices dip in November, but annual rate still 3.7%",
         "[CNBC_Economy] Retail sales growth hits 18-month low, but holiday spending is on, CNBC/NRF monitor shows"
       ],
-      "news_sentiment": 0.0,
+      "news_sentiment": 0.48,
       "notes": [
-        "US10Y 4.89% (-0.13pp 5d)",
-        "Dollar +0.4% 5d",
-        "Oil $78 (-13% 20d)",
-        "VIX 26.1",
-        "Nasdaq -5.8% 5d",
-        "Fear&Greed 5"
+        "US10Y 4.88% (-0.14pp 5d)",
+        "Dollar +0.5% 5d",
+        "Oil $76 (-14% 20d)",
+        "VIX 25.7",
+        "Nasdaq -3.4% 5d",
+        "Fear&Greed 5",
+        "News: Macro+: rate cut"
       ],
       "risk": 0,
       "story": [
         "fear gauge (VIX) elevated",
         "US tech stocks falling",
-        "extreme retail fear (contrarian whale accumulation zone)"
+        "extreme retail fear (contrarian whale accumulation zone)",
+        "inflation/Fed headlines supportive (cooling CPI/PPI or easing)"
       ],
-      "total": -1
+      "total": 0
     },
-    "fetched_utc": "2026-12-11T14:05:43.310219+00:00",
+    "fetched_utc": "2026-12-11T15:05:36.836486+00:00",
     "ok": true
   },
   "paused_until": "2026-12-09T15:05:33.470482+00:00"
