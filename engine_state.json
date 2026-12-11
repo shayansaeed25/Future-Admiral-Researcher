@@ -28,6 +28,7 @@
       "blackout": false,
       "blackout_reason": "",
       "catalysts": [
+        "Geopolitics+: diplomacy",
         "Macro+: rate cut"
       ],
       "errors": [
@@ -39,10 +40,10 @@
         "[Macro_CPI_PPI] What is happening with US interest rates and the economy? - BBC",
         "[Macro_CPI_PPI] Trump pressuring the Federal Reserve to lower interest rates ahead of its meeting - PBS",
         "[Macro_CPI_PPI] Why is the US Fed raising interest rates and will it curb inflation? - Al Jazeera",
-        "[Geopolitics_Iran_US] Before Iran War, Top Commander Pushed for More Planning in Secret Message - The New York Times",
+        "[Geopolitics_Iran_US] Top Commander Pushed for More Planning in Secret Message Before War - The New York Times",
         "[Geopolitics_Iran_US] Iran Update, December 10, 2026 - Institute for the Study of War",
         "[Geopolitics_Iran_US] $1 trillion US defense bill urges clarity on Iran war costs, blocks Dept. of War rebrand - The Times of Israel",
-        "[Geopolitics_Iran_US] Top US commander asks what \u2018victory\u2019 in Iran looks like, underscoring confusion over Trump\u2019s strategy - CNN",
+        "[Geopolitics_Iran_US] Israel's new leader offers Trump openings on Gaza and Iran diplomacy - Reuters",
         "[World] Car bomb kills three senior Ukrainian military figures in centre of Kyiv",
         "[World] Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
         "[World] Eritreans flee to the mountains as military call-up intensifies",
@@ -52,25 +53,25 @@
         "[CNBC_Economy] U.S. consumer prices dip in November, but annual rate still 3.7%",
         "[CNBC_Economy] Retail sales growth hits 18-month low, but holiday spending is on, CNBC/NRF monitor shows"
       ],
-      "news_sentiment": 0.48,
+      "news_sentiment": 0.96,
       "notes": [
-        "US10Y 4.87% (-0.15pp 5d)",
-        "Dollar +0.5% 5d",
+        "US10Y 4.88% (-0.14pp 5d)",
+        "Dollar +0.6% 5d",
         "Oil $77 (-13% 20d)",
-        "VIX 23.7",
-        "Nasdaq -2.4% 5d",
+        "VIX 23.2",
+        "Nasdaq -2.3% 5d",
         "Fear&Greed 5",
-        "News: Macro+: rate cut"
+        "News: Geopolitics+: diplomacy, Macro+: rate cut"
       ],
       "risk": 1,
       "story": [
-        "yields falling -> easier money",
         "extreme retail fear (contrarian whale accumulation zone)",
+        "geopolitical de-escalation / talks progress",
         "inflation/Fed headlines supportive (cooling CPI/PPI or easing)"
       ],
-      "total": 3
+      "total": 2
     },
-    "fetched_utc": "2026-12-11T17:05:53.981452+00:00",
+    "fetched_utc": "2026-12-11T18:05:38.208403+00:00",
     "ok": true
   },
   "paused_until": "2026-12-11T23:05:51.370828+00:00"
