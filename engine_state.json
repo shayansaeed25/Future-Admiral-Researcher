@@ -37,8 +37,8 @@
       "headlines": [
         "[Macro_CPI_PPI] Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts - CNBC",
         "[Macro_CPI_PPI] Why is the US Fed raising interest rates and will it curb inflation? - Al Jazeera",
-        "[Macro_CPI_PPI] US home sales slump deepened in November as sales ground to slowest pace in more than 16 years - AP News",
         "[Macro_CPI_PPI] CPI Report Live Updates: Inflation Edges Down - The New York Times",
+        "[Macro_CPI_PPI] US home sales slump deepened in November as sales ground to slowest pace in more than 16 years - AP News",
         "[Geopolitics_Iran_US] Before Iran War, Top Commander Pushed for More Planning in Secret Message - The New York Times",
         "[Geopolitics_Iran_US] Actually, we can just leave the Iran war - Defense Priorities",
         "[Geopolitics_Iran_US] At Doha Forum, officials cite desire to end Iran war. But US is absent. - The Christian Science Monitor",
@@ -71,7 +71,7 @@
       ],
       "total": -1
     },
-    "fetched_utc": "2026-12-11T00:05:32.686968+00:00",
+    "fetched_utc": "2026-12-11T01:05:34.035701+00:00",
     "ok": true
   },
   "paused_until": "2026-12-09T15:05:33.470482+00:00"
