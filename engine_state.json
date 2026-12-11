@@ -37,9 +37,9 @@
       "fear_greed": 5,
       "headlines": [
         "[Macro_CPI_PPI] CPI Report Live Updates: Inflation Edges Down - The New York Times",
+        "[Macro_CPI_PPI] US home sales slump deepened in November as sales ground to slowest pace in more than 16 years - AP News",
         "[Macro_CPI_PPI] Why is the US Fed raising interest rates and will it curb inflation? - Al Jazeera",
         "[Macro_CPI_PPI] Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts - CNBC",
-        "[Macro_CPI_PPI] What is happening with US interest rates and the economy? - BBC",
         "[Geopolitics_Iran_US] Top Commander Pushed for More Planning in Secret Message Before War - The New York Times",
         "[Geopolitics_Iran_US] Iran Update, December 10, 2026 - Institute for the Study of War",
         "[Geopolitics_Iran_US] Actually, we can just leave the Iran war - Defense Priorities",
@@ -57,8 +57,8 @@
       "notes": [
         "US10Y 4.93% (-0.15pp 5d)",
         "Dollar +0.2% 5d",
-        "Oil $78 (-12% 20d)",
-        "VIX 26.9",
+        "Oil $77 (-13% 20d)",
+        "VIX 25.8",
         "Nasdaq -5.8% 5d",
         "Fear&Greed 5",
         "News: Geopolitics+: diplomacy, Macro+: rate cut"
@@ -73,7 +73,7 @@
       ],
       "total": 0
     },
-    "fetched_utc": "2026-12-11T10:05:48.131096+00:00",
+    "fetched_utc": "2026-12-11T11:05:35.849807+00:00",
     "ok": true
   },
   "paused_until": "2026-12-09T15:05:33.470482+00:00"
