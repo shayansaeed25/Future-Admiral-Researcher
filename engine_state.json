@@ -2,7 +2,7 @@
   "cooldown": {
     "LTC-USDT": "2026-12-11T16:06:06.010966+00:00"
   },
-  "last_briefing_slot": "2026-12-11-3",
+  "last_briefing_slot": "2026-12-11-4",
   "last_feed_alert_utc": "",
   "last_heartbeat_date": "2026-12-11",
   "last_signal_candle_ts": {
@@ -37,12 +37,12 @@
       "headlines": [
         "[Macro_CPI_PPI] Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts - CNBC",
         "[Macro_CPI_PPI] CPI Report Live Updates: Inflation Edges Down - The New York Times",
-        "[Macro_CPI_PPI] What is happening with US interest rates and the economy? - BBC",
         "[Macro_CPI_PPI] Trump pressuring the Federal Reserve to lower interest rates ahead of its meeting - PBS",
+        "[Macro_CPI_PPI] Why is the US Fed raising interest rates and will it curb inflation? - Al Jazeera",
         "[Geopolitics_Iran_US] Top Commander Pushed for More Planning in Secret Message Before War - The New York Times",
         "[Geopolitics_Iran_US] Iran Update, December 10, 2026 - Institute for the Study of War",
+        "[Geopolitics_Iran_US] $1 trillion US defense bill urges clarity on Iran war costs, blocks Dept. of War rebrand - The Times of Israel",
         "[Geopolitics_Iran_US] Actually, we can just leave the Iran war - Defense Priorities",
-        "[Geopolitics_Iran_US] US House approves resolution directing Trump to withdraw forces from hostilities with Iran - Anadolu Ajans\u0131",
         "[World] Car bomb kills three senior Ukrainian military figures in centre of Kyiv",
         "[World] Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
         "[World] Eritreans flee to the mountains as military call-up intensifies",
@@ -54,24 +54,23 @@
       ],
       "news_sentiment": 0.48,
       "notes": [
-        "US10Y 4.88% (-0.14pp 5d)",
+        "US10Y 4.87% (-0.15pp 5d)",
         "Dollar +0.5% 5d",
-        "Oil $76 (-14% 20d)",
-        "VIX 25.7",
-        "Nasdaq -3.4% 5d",
+        "Oil $77 (-13% 20d)",
+        "VIX 24.1",
+        "Nasdaq -2.7% 5d",
         "Fear&Greed 5",
         "News: Macro+: rate cut"
       ],
-      "risk": 0,
+      "risk": 1,
       "story": [
-        "fear gauge (VIX) elevated",
-        "US tech stocks falling",
+        "yields falling -> easier money",
         "extreme retail fear (contrarian whale accumulation zone)",
         "inflation/Fed headlines supportive (cooling CPI/PPI or easing)"
       ],
-      "total": 0
+      "total": 3
     },
-    "fetched_utc": "2026-12-11T15:05:36.836486+00:00",
+    "fetched_utc": "2026-12-11T16:05:38.215421+00:00",
     "ok": true
   },
   "paused_until": "2026-12-09T15:05:33.470482+00:00"
