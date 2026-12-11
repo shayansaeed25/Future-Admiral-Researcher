@@ -28,6 +28,7 @@
       "blackout": false,
       "blackout_reason": "",
       "catalysts": [
+        "Geopolitics+: ceasefire",
         "Macro+: rate cut"
       ],
       "errors": [
@@ -39,20 +40,20 @@
         "[Macro_CPI_PPI] What is happening with US interest rates and the economy? - BBC",
         "[Macro_CPI_PPI] Why is the US Fed raising interest rates and will it curb inflation? - Al Jazeera",
         "[Macro_CPI_PPI] Trump pressuring the Federal Reserve to lower interest rates ahead of its meeting - PBS",
-        "[Geopolitics_Iran_US] Top Commander Pushed for More Planning in Secret Message Before War - The New York Times",
+        "[Geopolitics_Iran_US] Before Iran War, Top Commander Pushed for More Planning in Secret Message - The New York Times",
         "[Geopolitics_Iran_US] Iran Update, December 10, 2026 - Institute for the Study of War",
-        "[Geopolitics_Iran_US] $1 trillion US defense bill urges clarity on Iran war costs, blocks Dept. of War rebrand - The Times of Israel",
+        "[Geopolitics_Iran_US] Oil falls on US House vote to curb Iran war, Netanyahu departure - Reuters",
         "[Geopolitics_Iran_US] A wary dragon: Can China Mediate successfully between the US and Iran? - Clingendael",
         "[World] Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine",
+        "[World] Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
+        "[World] Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
         "[World] Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
-        "[World] Eritreans flee to the mountains as military call-up intensifies",
-        "[World] Cyclone lashes Maldives after triggering floods in Sri Lanka",
         "[CNBC_Economy] Government stock-trading ban tops voters\u2019 priorities as corruption concerns grip U.S.: CNBC survey",
         "[CNBC_Economy] U.S. budget deficit jumped in November, now up 28% from a year ago on debt financing burden",
         "[CNBC_Economy] U.S. consumer prices dip in November, but annual rate still 3.7%",
         "[CNBC_Economy] Retail sales growth hits 18-month low, but holiday spending is on, CNBC/NRF monitor shows"
       ],
-      "news_sentiment": 0.48,
+      "news_sentiment": 0.96,
       "notes": [
         "US10Y 4.88% (-0.14pp 5d)",
         "Dollar +0.6% 5d",
@@ -60,16 +61,17 @@
         "VIX 23.2",
         "Nasdaq -2.5% 5d",
         "Fear&Greed 5",
-        "News: Macro+: rate cut"
+        "News: Geopolitics+: ceasefire, Macro+: rate cut"
       ],
       "risk": 1,
       "story": [
         "extreme retail fear (contrarian whale accumulation zone)",
+        "geopolitical de-escalation / talks progress",
         "inflation/Fed headlines supportive (cooling CPI/PPI or easing)"
       ],
       "total": 2
     },
-    "fetched_utc": "2026-12-11T21:54:18.355260+00:00",
+    "fetched_utc": "2026-12-11T23:05:35.326048+00:00",
     "ok": true
   },
   "paused_until": "2026-12-11T23:05:51.370828+00:00"
