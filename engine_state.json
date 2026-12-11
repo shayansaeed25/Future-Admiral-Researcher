@@ -40,7 +40,7 @@
         "[Macro_CPI_PPI] Why is the US Fed raising interest rates and will it curb inflation? - Al Jazeera",
         "[Macro_CPI_PPI] Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts - CNBC",
         "[Macro_CPI_PPI] What is happening with US interest rates and the economy? - BBC",
-        "[Geopolitics_Iran_US] Top Commander Pushed for More Planning in Secret Message Before War - The New York Times",
+        "[Geopolitics_Iran_US] Before Iran War, Top Commander Pushed for More Planning in Secret Message - The New York Times",
         "[Geopolitics_Iran_US] Iran Update, December 10, 2026 - Institute for the Study of War",
         "[Geopolitics_Iran_US] Actually, we can just leave the Iran war - Defense Priorities",
         "[Geopolitics_Iran_US] Israel's new leader offers Trump openings on Gaza, Iran diplomacy - Reuters",
@@ -56,9 +56,9 @@
       "news_sentiment": 0.96,
       "notes": [
         "US10Y 4.93% (-0.15pp 5d)",
-        "Dollar +0.4% 5d",
-        "Oil $79 (-12% 20d)",
-        "VIX 26.2",
+        "Dollar +0.2% 5d",
+        "Oil $78 (-12% 20d)",
+        "VIX 27.2",
         "Nasdaq -5.8% 5d",
         "Fear&Greed 5",
         "News: Geopolitics+: diplomacy, Macro+: rate cut"
@@ -73,7 +73,7 @@
       ],
       "total": 0
     },
-    "fetched_utc": "2026-12-11T08:05:47.075477+00:00",
+    "fetched_utc": "2026-12-11T09:05:37.009625+00:00",
     "ok": true
   },
   "paused_until": "2026-12-09T15:05:33.470482+00:00"
