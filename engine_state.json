@@ -36,12 +36,12 @@
         "[Macro_CPI_PPI] Why is the US Fed raising interest rates and will it curb inflation? - Al Jazeera",
         "[Macro_CPI_PPI] CPI Report Live Updates: Inflation Edges Down - The New York Times",
         "[Macro_CPI_PPI] US home sales slump deepened in November as sales ground to slowest pace in more than 16 years - AP News",
-        "[Macro_CPI_PPI] Inflation Was 3.7% in November, Helped by Falling Gas Prices - WSJ",
+        "[Macro_CPI_PPI] What is happening with US interest rates and the economy? - BBC",
         "[Geopolitics_Iran_US] Top Commander Pushed for More Planning in Secret Message Before War - The New York Times",
         "[Geopolitics_Iran_US] Actually, we can just leave the Iran war - Defense Priorities",
         "[Geopolitics_Iran_US] At Doha Forum, officials cite desire to end Iran war. But US is absent. - The Christian Science Monitor",
         "[Geopolitics_Iran_US] US House backs resolution seeking to end Iran war - Middle East Eye",
-        "[World] Netanyahu ousted as Israel's PM after Gadi Eisenkot wins confidence vote",
+        "[World] Israeli PM Gadi Eisenkot chairs first cabinet meeting after ousting Netanyahu",
         "[World] Gadi Eisenkot is Israel's new PM \u2013 how could it change the country?",
         "[World] Buyer of Princess Diana's $5.8m 'revenge dress' revealed",
         "[World] Ukrainian strike on Russian city of Taganrog kills 14, authorities say",
@@ -66,9 +66,9 @@
         "US tech stocks falling",
         "extreme retail fear (contrarian whale accumulation zone)"
       ],
-      "total": -3
+      "total": -2
     },
-    "fetched_utc": "2026-12-11T04:06:08.630311+00:00",
+    "fetched_utc": "2026-12-11T04:44:36.378979+00:00",
     "ok": true
   },
   "paused_until": "2026-12-09T15:05:33.470482+00:00"
