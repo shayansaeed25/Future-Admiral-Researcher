@@ -39,14 +39,14 @@
         "[Macro_CPI_PPI] Why is the US Fed raising interest rates and will it curb inflation? - Al Jazeera",
         "[Macro_CPI_PPI] CPI Report Live Updates: Inflation Edges Down - The New York Times",
         "[Macro_CPI_PPI] US home sales slump deepened in November as sales ground to slowest pace in more than 16 years - AP News",
-        "[Geopolitics_Iran_US] Before Iran War, Top Commander Pushed for More Planning in Secret Message - The New York Times",
+        "[Geopolitics_Iran_US] Top Commander Pushed for More Planning in Secret Message Before War - The New York Times",
         "[Geopolitics_Iran_US] Actually, we can just leave the Iran war - Defense Priorities",
         "[Geopolitics_Iran_US] At Doha Forum, officials cite desire to end Iran war. But US is absent. - The Christian Science Monitor",
-        "[Geopolitics_Iran_US] US lawmakers seek to choke off Iran war ahead of funding deadline - Iran International",
+        "[Geopolitics_Iran_US] US House backs resolution seeking to end Iran war - Middle East Eye",
         "[World] Netanyahu ousted as Israel's PM after Gadi Eisenkot wins confidence vote",
+        "[World] Gadi Eisenkot is Israel's new PM \u2013 how could it change the country?",
         "[World] Buyer of Princess Diana's $5.8m 'revenge dress' revealed",
         "[World] Ukrainian strike on Russian city of Taganrog kills 14, authorities say",
-        "[World] AI firms want Australia to change copyright laws - artists are crying foul",
         "[CNBC_Economy] U.S. budget deficit jumped in November, now up 28% from a year ago on debt financing burden",
         "[CNBC_Economy] U.S. consumer prices dip in November, but annual rate still 3.7%",
         "[CNBC_Economy] Retail sales growth hits 18-month low, but holiday spending is on, CNBC/NRF monitor shows",
@@ -55,8 +55,8 @@
       "news_sentiment": 0.48,
       "notes": [
         "US10Y 4.93% (-0.15pp 5d)",
-        "Dollar +0.6% 5d",
-        "Oil $81 (-6% 20d)",
+        "Dollar +0.5% 5d",
+        "Oil $81 (-7% 20d)",
         "VIX 26.2",
         "Nasdaq -5.8% 5d",
         "Fear&Greed 5",
@@ -71,7 +71,7 @@
       ],
       "total": -1
     },
-    "fetched_utc": "2026-12-11T01:05:34.035701+00:00",
+    "fetched_utc": "2026-12-11T02:05:38.110548+00:00",
     "ok": true
   },
   "paused_until": "2026-12-09T15:05:33.470482+00:00"
