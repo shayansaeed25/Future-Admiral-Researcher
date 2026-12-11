@@ -27,48 +27,51 @@
     "data": {
       "blackout": false,
       "blackout_reason": "",
-      "catalysts": [],
+      "catalysts": [
+        "Macro+: rate cut"
+      ],
       "errors": [
         "FREDcsv T10YIE: ReadTimeout HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed "
       ],
       "fear_greed": 5,
       "headlines": [
-        "[Macro_CPI_PPI] Why is the US Fed raising interest rates and will it curb inflation? - Al Jazeera",
+        "[Macro_CPI_PPI] Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts - CNBC",
         "[Macro_CPI_PPI] CPI Report Live Updates: Inflation Edges Down - The New York Times",
+        "[Macro_CPI_PPI] Why is the US Fed raising interest rates and will it curb inflation? - Al Jazeera",
         "[Macro_CPI_PPI] US home sales slump deepened in November as sales ground to slowest pace in more than 16 years - AP News",
-        "[Macro_CPI_PPI] What is happening with US interest rates and the economy? - BBC",
         "[Geopolitics_Iran_US] Top Commander Pushed for More Planning in Secret Message Before War - The New York Times",
         "[Geopolitics_Iran_US] Actually, we can just leave the Iran war - Defense Priorities",
         "[Geopolitics_Iran_US] At Doha Forum, officials cite desire to end Iran war. But US is absent. - The Christian Science Monitor",
-        "[Geopolitics_Iran_US] US House backs resolution seeking to end Iran war - Middle East Eye",
+        "[Geopolitics_Iran_US] Iran Update, December 8, 2026 - Institute for the Study of War",
         "[World] Israeli PM Gadi Eisenkot chairs first cabinet meeting after ousting Netanyahu",
         "[World] Gadi Eisenkot is Israel's new PM \u2013 how could it change the country?",
-        "[World] Buyer of Princess Diana's $5.8m 'revenge dress' revealed",
-        "[World] Ukrainian strike on Russian city of Taganrog kills 14, authorities say",
+        "[World] Anthony Albanese reassures Australians after high profile cyber attacks",
+        "[World] Who is Time Person of The Year Dario Amodei?",
         "[CNBC_Economy] U.S. budget deficit jumped in November, now up 28% from a year ago on debt financing burden",
         "[CNBC_Economy] U.S. consumer prices dip in November, but annual rate still 3.7%",
         "[CNBC_Economy] Retail sales growth hits 18-month low, but holiday spending is on, CNBC/NRF monitor shows",
         "[CNBC_Economy] Lost entry-level jobs from AI could cost U.S. economy $11 billion per year, report says"
       ],
-      "news_sentiment": 0.0,
+      "news_sentiment": 0.48,
       "notes": [
         "US10Y 4.93% (-0.15pp 5d)",
         "Dollar +0.7% 5d",
-        "Oil $80 (-10% 20d)",
+        "Oil $79 (-11% 20d)",
         "VIX 26.2",
         "Nasdaq -5.8% 5d",
-        "Fear&Greed 5"
+        "Fear&Greed 5",
+        "News: Macro+: rate cut"
       ],
-      "risk": -1,
+      "risk": 0,
       "story": [
-        "dollar strengthening",
         "fear gauge (VIX) elevated",
         "US tech stocks falling",
-        "extreme retail fear (contrarian whale accumulation zone)"
+        "extreme retail fear (contrarian whale accumulation zone)",
+        "inflation/Fed headlines supportive (cooling CPI/PPI or easing)"
       ],
-      "total": -2
+      "total": 0
     },
-    "fetched_utc": "2026-12-11T04:44:36.378979+00:00",
+    "fetched_utc": "2026-12-11T06:05:40.647494+00:00",
     "ok": true
   },
   "paused_until": "2026-12-09T15:05:33.470482+00:00"
