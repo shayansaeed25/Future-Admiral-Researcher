@@ -1,10 +1,10 @@
 {
   "cooldown": {
-    "ARB-USDT": "2026-12-10T03:05:28.747904+00:00"
+    "LTC-USDT": "2026-12-11T16:06:06.010966+00:00"
   },
-  "last_briefing_slot": "2026-12-11-0",
+  "last_briefing_slot": "2026-12-11-1",
   "last_feed_alert_utc": "",
-  "last_heartbeat_date": "2026-12-10",
+  "last_heartbeat_date": "2026-12-11",
   "last_signal_candle_ts": {
     "ADA-USDT": 1796036400000,
     "APT-USDT": 1794988800000,
@@ -22,23 +22,21 @@
     "UNI-USDT": 1796731200000,
     "XRP-USDT": 1794751200000
   },
-  "loss_streak": 0,
+  "loss_streak": 1,
   "macro_cache": {
     "data": {
       "blackout": false,
       "blackout_reason": "",
-      "catalysts": [
-        "Macro+: rate cut"
-      ],
+      "catalysts": [],
       "errors": [
         "FREDcsv T10YIE: ReadTimeout HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed "
       ],
       "fear_greed": 5,
       "headlines": [
-        "[Macro_CPI_PPI] Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts - CNBC",
         "[Macro_CPI_PPI] Why is the US Fed raising interest rates and will it curb inflation? - Al Jazeera",
         "[Macro_CPI_PPI] CPI Report Live Updates: Inflation Edges Down - The New York Times",
         "[Macro_CPI_PPI] US home sales slump deepened in November as sales ground to slowest pace in more than 16 years - AP News",
+        "[Macro_CPI_PPI] Inflation Was 3.7% in November, Helped by Falling Gas Prices - WSJ",
         "[Geopolitics_Iran_US] Top Commander Pushed for More Planning in Secret Message Before War - The New York Times",
         "[Geopolitics_Iran_US] Actually, we can just leave the Iran war - Defense Priorities",
         "[Geopolitics_Iran_US] At Doha Forum, officials cite desire to end Iran war. But US is absent. - The Christian Science Monitor",
@@ -52,26 +50,25 @@
         "[CNBC_Economy] Retail sales growth hits 18-month low, but holiday spending is on, CNBC/NRF monitor shows",
         "[CNBC_Economy] Lost entry-level jobs from AI could cost U.S. economy $11 billion per year, report says"
       ],
-      "news_sentiment": 0.48,
+      "news_sentiment": 0.0,
       "notes": [
         "US10Y 4.93% (-0.15pp 5d)",
         "Dollar +0.7% 5d",
         "Oil $80 (-10% 20d)",
         "VIX 26.2",
         "Nasdaq -5.8% 5d",
-        "Fear&Greed 5",
-        "News: Macro+: rate cut"
+        "Fear&Greed 5"
       ],
-      "risk": 0,
+      "risk": -1,
       "story": [
+        "dollar strengthening",
         "fear gauge (VIX) elevated",
         "US tech stocks falling",
-        "extreme retail fear (contrarian whale accumulation zone)",
-        "inflation/Fed headlines supportive (cooling CPI/PPI or easing)"
+        "extreme retail fear (contrarian whale accumulation zone)"
       ],
-      "total": -1
+      "total": -3
     },
-    "fetched_utc": "2026-12-11T03:05:48.348292+00:00",
+    "fetched_utc": "2026-12-11T04:06:08.630311+00:00",
     "ok": true
   },
   "paused_until": "2026-12-09T15:05:33.470482+00:00"
