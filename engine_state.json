@@ -2,7 +2,7 @@
   "cooldown": {
     "LTC-USDT": "2026-12-11T16:06:06.010966+00:00"
   },
-  "last_briefing_slot": "2026-12-11-1",
+  "last_briefing_slot": "2026-12-11-2",
   "last_feed_alert_utc": "",
   "last_heartbeat_date": "2026-12-11",
   "last_signal_candle_ts": {
@@ -10,9 +10,9 @@
     "APT-USDT": 1794988800000,
     "ARB-USDT": 1796734800000,
     "ATOM-USDT": 1795075200000,
-    "BCH-USDT": 1795143600000,
+    "BCH-USDT": 1796972400000,
     "BNB-USDT": 1796914800000,
-    "BTC-USDT": 1795838400000,
+    "BTC-USDT": 1796972400000,
     "DOT-USDT": 1795305600000,
     "ETH-USDT": 1795842000000,
     "LINK-USDT": 1794880800000,
@@ -28,6 +28,7 @@
       "blackout": false,
       "blackout_reason": "",
       "catalysts": [
+        "Geopolitics+: diplomacy",
         "Macro+: rate cut"
       ],
       "errors": [
@@ -40,9 +41,9 @@
         "[Macro_CPI_PPI] Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts - CNBC",
         "[Macro_CPI_PPI] What is happening with US interest rates and the economy? - BBC",
         "[Geopolitics_Iran_US] Top Commander Pushed for More Planning in Secret Message Before War - The New York Times",
-        "[Geopolitics_Iran_US] At Doha Forum, officials cite desire to end Iran war. But US is absent. - The Christian Science Monitor",
+        "[Geopolitics_Iran_US] Iran Update, December 10, 2026 - Institute for the Study of War",
         "[Geopolitics_Iran_US] Actually, we can just leave the Iran war - Defense Priorities",
-        "[Geopolitics_Iran_US] Iran Update, December 8, 2026 - Institute for the Study of War",
+        "[Geopolitics_Iran_US] Israel's new leader offers Trump openings on Gaza, Iran diplomacy - Reuters",
         "[World] Israeli PM Gadi Eisenkot chairs first cabinet meeting after ousting Netanyahu",
         "[World] Gadi Eisenkot is Israel's new PM \u2013 how could it change the country?",
         "[World] Anthony Albanese reassures Australians after high profile cyber attacks",
@@ -52,26 +53,27 @@
         "[CNBC_Economy] Retail sales growth hits 18-month low, but holiday spending is on, CNBC/NRF monitor shows",
         "[CNBC_Economy] Lost entry-level jobs from AI could cost U.S. economy $11 billion per year, report says"
       ],
-      "news_sentiment": 0.48,
+      "news_sentiment": 0.96,
       "notes": [
         "US10Y 4.93% (-0.15pp 5d)",
-        "Dollar +0.6% 5d",
-        "Oil $79 (-11% 20d)",
+        "Dollar +0.4% 5d",
+        "Oil $79 (-12% 20d)",
         "VIX 26.2",
         "Nasdaq -5.8% 5d",
         "Fear&Greed 5",
-        "News: Macro+: rate cut"
+        "News: Geopolitics+: diplomacy, Macro+: rate cut"
       ],
       "risk": 0,
       "story": [
         "fear gauge (VIX) elevated",
         "US tech stocks falling",
         "extreme retail fear (contrarian whale accumulation zone)",
+        "geopolitical de-escalation / talks progress",
         "inflation/Fed headlines supportive (cooling CPI/PPI or easing)"
       ],
       "total": 0
     },
-    "fetched_utc": "2026-12-11T07:05:37.085511+00:00",
+    "fetched_utc": "2026-12-11T08:05:47.075477+00:00",
     "ok": true
   },
   "paused_until": "2026-12-09T15:05:33.470482+00:00"
