@@ -37,17 +37,17 @@
       "fear_greed": 7,
       "headlines": [
         "[Macro_CPI_PPI] What is happening with US interest rates and the economy? - BBC",
-        "[Macro_CPI_PPI] Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts - CNBC",
         "[Macro_CPI_PPI] Why is the US Fed raising interest rates and will it curb inflation? - Al Jazeera",
         "[Macro_CPI_PPI] The Federal Reserve\u2019s Christopher Waller on where interest rates are headed in 2027 - Atlantic Council",
+        "[Macro_CPI_PPI] Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts - CNBC",
         "[Geopolitics_Iran_US] How the U.S. Economic War Broke Iran\u2019s Once-Praised Health System - The New York Times",
-        "[Geopolitics_Iran_US] Iran Update, December 10, 2026 - Institute for the Study of War",
         "[Geopolitics_Iran_US] Oil falls on US House vote to curb Iran war, Netanyahu departure - Reuters",
-        "[Geopolitics_Iran_US] A wary dragon: Can China Mediate successfully between the US and Iran? - Clingendael",
-        "[World] Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine",
+        "[Geopolitics_Iran_US] Iran Update, December 8, 2026 - Institute for the Study of War",
+        "[Geopolitics_Iran_US] China and the Iran War - China Leadership Monitor",
         "[World] Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
+        "[World] Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine",
+        "[World] One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
         "[World] Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
-        "[World] Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
         "[CNBC_Economy] Government stock-trading ban tops voters\u2019 priorities as corruption concerns grip U.S.: CNBC survey",
         "[CNBC_Economy] U.S. budget deficit jumped in November, now up 28% from a year ago on debt financing burden",
         "[CNBC_Economy] U.S. consumer prices dip in November, but annual rate still 3.7%",
@@ -71,7 +71,7 @@
       ],
       "total": 2
     },
-    "fetched_utc": "2026-12-12T00:05:35.617971+00:00",
+    "fetched_utc": "2026-12-12T01:05:32.900620+00:00",
     "ok": true
   },
   "paused_until": "2026-12-11T23:05:51.370828+00:00"
