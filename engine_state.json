@@ -33,10 +33,10 @@
       ],
       "fear_greed": 7,
       "headlines": [
-        "[Macro_CPI_PPI] What is happening with US interest rates and the economy? - BBC",
+        "[Macro_CPI_PPI] Trump pressuring the Federal Reserve to lower interest rates ahead of its meeting - PBS",
         "[Macro_CPI_PPI] Why is the US Fed raising interest rates and will it curb inflation? - Al Jazeera",
+        "[Macro_CPI_PPI] What is happening with US interest rates and the economy? - BBC",
         "[Macro_CPI_PPI] Federal Reserve raises rates again, with 2 more hikes expected in 2027 - ABC News - Breaking News, Latest News and Videos",
-        "[Macro_CPI_PPI] The Federal Reserve\u2019s Christopher Waller on where interest rates are headed in 2027 - Atlantic Council",
         "[Geopolitics_Iran_US] How the U.S. Economic War Broke Iran\u2019s Once-Praised Health System - The New York Times",
         "[Geopolitics_Iran_US] Iran Update, December 11, 2026 - Institute for the Study of War",
         "[Geopolitics_Iran_US] A wary dragon: Can China Mediate successfully between the US and Iran? - Clingendael",
@@ -65,7 +65,7 @@
       ],
       "total": 1
     },
-    "fetched_utc": "2026-12-12T11:50:18.970611+00:00",
+    "fetched_utc": "2026-12-12T13:05:30.146993+00:00",
     "ok": true
   },
   "paused_until": "2026-12-11T23:05:51.370828+00:00"
