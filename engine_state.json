@@ -2,7 +2,7 @@
   "cooldown": {
     "BCH-USDT": "2026-12-12T05:05:51.370828+00:00"
   },
-  "last_briefing_slot": "2026-12-11-5",
+  "last_briefing_slot": "2026-12-12-0",
   "last_feed_alert_utc": "",
   "last_heartbeat_date": "2026-12-11",
   "last_signal_candle_ts": {
@@ -34,13 +34,13 @@
       "errors": [
         "FREDcsv T10YIE: ReadTimeout HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed "
       ],
-      "fear_greed": 5,
+      "fear_greed": 7,
       "headlines": [
-        "[Macro_CPI_PPI] Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts - CNBC",
         "[Macro_CPI_PPI] What is happening with US interest rates and the economy? - BBC",
+        "[Macro_CPI_PPI] Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts - CNBC",
         "[Macro_CPI_PPI] Why is the US Fed raising interest rates and will it curb inflation? - Al Jazeera",
-        "[Macro_CPI_PPI] Trump pressuring the Federal Reserve to lower interest rates ahead of its meeting - PBS",
-        "[Geopolitics_Iran_US] Before Iran War, Top Commander Pushed for More Planning in Secret Message - The New York Times",
+        "[Macro_CPI_PPI] The Federal Reserve\u2019s Christopher Waller on where interest rates are headed in 2027 - Atlantic Council",
+        "[Geopolitics_Iran_US] How the U.S. Economic War Broke Iran\u2019s Once-Praised Health System - The New York Times",
         "[Geopolitics_Iran_US] Iran Update, December 10, 2026 - Institute for the Study of War",
         "[Geopolitics_Iran_US] Oil falls on US House vote to curb Iran war, Netanyahu departure - Reuters",
         "[Geopolitics_Iran_US] A wary dragon: Can China Mediate successfully between the US and Iran? - Clingendael",
@@ -60,7 +60,7 @@
         "Oil $77 (-13% 20d)",
         "VIX 23.2",
         "Nasdaq -2.5% 5d",
-        "Fear&Greed 5",
+        "Fear&Greed 7",
         "News: Geopolitics+: ceasefire, Macro+: rate cut"
       ],
       "risk": 1,
@@ -71,7 +71,7 @@
       ],
       "total": 2
     },
-    "fetched_utc": "2026-12-11T23:05:35.326048+00:00",
+    "fetched_utc": "2026-12-12T00:05:35.617971+00:00",
     "ok": true
   },
   "paused_until": "2026-12-11T23:05:51.370828+00:00"
