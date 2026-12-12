@@ -2,7 +2,7 @@
   "cooldown": {
     "BTC-USDT": "2026-12-12T22:05:31.937185+00:00"
   },
-  "last_briefing_slot": "2026-12-12-3",
+  "last_briefing_slot": "2026-12-12-4",
   "last_feed_alert_utc": "",
   "last_heartbeat_date": "2026-12-12",
   "last_signal_candle_ts": {
@@ -38,14 +38,14 @@
         "[Macro_CPI_PPI] Why is the US Fed raising interest rates and will it curb inflation? - Al Jazeera",
         "[Macro_CPI_PPI] Trump pressuring the Federal Reserve to lower interest rates ahead of its meeting - PBS",
         "[Macro_CPI_PPI] Federal Reserve raises rates again, with 2 more hikes expected in 2027 - ABC News - Breaking News, Latest News and Videos",
-        "[Geopolitics_Iran_US] Iran Update, December 11, 2026 - Institute for the Study of War",
         "[Geopolitics_Iran_US] Ex-Pentagon official urges US to arm Iranians, says Trump stopped war too soon - Iran International",
-        "[Geopolitics_Iran_US] Top Commander Pushed for More Planning in Secret Message Before War - The New York Times",
+        "[Geopolitics_Iran_US] Iran Update, December 11, 2026 - Institute for the Study of War",
+        "[Geopolitics_Iran_US] How the U.S. Economic War Broke Iran\u2019s Once-Praised Health System - The New York Times",
         "[Geopolitics_Iran_US] Oil falls on US House vote to curb Iran war, Netanyahu departure - Reuters",
-        "[World] 'It's a catastrophe': Moment blast rips through Serbia explosives factory",
-        "[World] One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
+        "[World] Serbia explosion survivor describes waking to screams as blasts rocked homes",
         "[World] Gaza doctors save baby delivered from mother killed in Israeli air strike",
-        "[World] Ryanair and Jet2 hit by data breach on 575,000 passengers",
+        "[World] Ex-Catalan president renews independence call after returning to Spain from exile",
+        "[World] One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
         "[CNBC_Economy] Government stock-trading ban tops voters\u2019 priorities as corruption concerns grip U.S.: CNBC survey",
         "[CNBC_Economy] U.S. budget deficit jumped in November, now up 28% from a year ago on debt financing burden",
         "[CNBC_Economy] U.S. consumer prices dip in November, but annual rate still 3.7%",
@@ -66,7 +66,7 @@
       ],
       "total": 1
     },
-    "fetched_utc": "2026-12-12T15:05:29.918866+00:00",
+    "fetched_utc": "2026-12-12T16:05:36.289117+00:00",
     "ok": true
   },
   "paused_until": "2026-12-11T23:05:51.370828+00:00"
