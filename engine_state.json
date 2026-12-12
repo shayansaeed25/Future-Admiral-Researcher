@@ -27,26 +27,23 @@
     "data": {
       "blackout": false,
       "blackout_reason": "",
-      "catalysts": [
-        "Geopolitics+: ceasefire",
-        "Macro-: rate hike"
-      ],
+      "catalysts": [],
       "errors": [
         "FREDcsv T10YIE: ReadTimeout HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed "
       ],
       "fear_greed": 7,
       "headlines": [
+        "[Macro_CPI_PPI] What is happening with US interest rates and the economy? - BBC",
         "[Macro_CPI_PPI] Why is the US Fed raising interest rates and will it curb inflation? - Al Jazeera",
-        "[Macro_CPI_PPI] Federal Reserve hikes US interest rate and signals further rises likely in 2027 - BBC",
+        "[Macro_CPI_PPI] Federal Reserve raises rates again, with 2 more hikes expected in 2027 - ABC News - Breaking News, Latest News and Videos",
         "[Macro_CPI_PPI] The Federal Reserve\u2019s Christopher Waller on where interest rates are headed in 2027 - Atlantic Council",
-        "[Macro_CPI_PPI] Here's how the Federal Reserve's latest rate hike could affect you - PBS",
         "[Geopolitics_Iran_US] How the U.S. Economic War Broke Iran\u2019s Once-Praised Health System - The New York Times",
         "[Geopolitics_Iran_US] Iran Update, December 11, 2026 - Institute for the Study of War",
         "[Geopolitics_Iran_US] A wary dragon: Can China Mediate successfully between the US and Iran? - Clingendael",
         "[Geopolitics_Iran_US] China and the Iran War - China Leadership Monitor",
-        "[World] Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
+        "[World] 'It's a catastrophe': Moment blast rips through Serbia explosives factory",
         "[World] One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
-        "[World] Senate passes funding bill to avert US government shutdown",
+        "[World] Gaza doctors save baby delivered from mother killed in Israeli air strike",
         "[World] Ryanair and Jet2 hit by data breach on 575,000 passengers",
         "[CNBC_Economy] Government stock-trading ban tops voters\u2019 priorities as corruption concerns grip U.S.: CNBC survey",
         "[CNBC_Economy] U.S. budget deficit jumped in November, now up 28% from a year ago on debt financing burden",
@@ -60,18 +57,15 @@
         "Oil $77 (-13% 20d)",
         "VIX 23.2",
         "Nasdaq -2.5% 5d",
-        "Fear&Greed 7",
-        "News: Geopolitics+: ceasefire, Macro-: rate hike"
+        "Fear&Greed 7"
       ],
       "risk": 0,
       "story": [
-        "extreme retail fear (contrarian whale accumulation zone)",
-        "geopolitical de-escalation / talks progress",
-        "inflation/Fed headlines hawkish (CPI/PPI/rates pressure)"
+        "extreme retail fear (contrarian whale accumulation zone)"
       ],
       "total": 1
     },
-    "fetched_utc": "2026-12-12T11:05:31.174597+00:00",
+    "fetched_utc": "2026-12-12T11:50:18.970611+00:00",
     "ok": true
   },
   "paused_until": "2026-12-11T23:05:51.370828+00:00"
