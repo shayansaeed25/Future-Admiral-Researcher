@@ -2,7 +2,7 @@
   "cooldown": {
     "BTC-USDT": "2026-12-12T22:05:31.937185+00:00"
   },
-  "last_briefing_slot": "2026-12-12-4",
+  "last_briefing_slot": "2026-12-12-5",
   "last_feed_alert_utc": "",
   "last_heartbeat_date": "2026-12-12",
   "last_signal_candle_ts": {
@@ -34,18 +34,18 @@
       ],
       "fear_greed": 7,
       "headlines": [
-        "[Macro_CPI_PPI] Why is the US Fed raising interest rates and will it curb inflation? - Al Jazeera",
         "[Macro_CPI_PPI] What is happening with US interest rates and the economy? - BBC",
+        "[Macro_CPI_PPI] Why is the US Fed raising interest rates and will it curb inflation? - Al Jazeera",
         "[Macro_CPI_PPI] Trump pressuring the Federal Reserve to lower interest rates ahead of its meeting - PBS",
         "[Macro_CPI_PPI] Federal Reserve raises rates again, with 2 more hikes expected in 2027 - ABC News - Breaking News, Latest News and Videos",
         "[Geopolitics_Iran_US] Iran Update, December 11, 2026 - Institute for the Study of War",
         "[Geopolitics_Iran_US] Ex-Pentagon official says Trump halted war too soon, urges arming Iranians - Iran International",
         "[Geopolitics_Iran_US] Top Commander Pushed for More Planning in Secret Message Before War - The New York Times",
         "[Geopolitics_Iran_US] A wary dragon: Can China Mediate successfully between the US and Iran? - Clingendael",
+        "[World] Blast at Serbia explosives factory kills 11 and injures more than 1,700",
         "[World] 'It's a catastrophe': Moment blast rips through Serbia explosives factory",
         "[World] Serbia explosion survivors describe waking to screams and blasts rocking homes",
         "[World] Belgium's prime minister resigns after failed budget negotiations",
-        "[World] Gaza doctors save baby delivered from mother killed in Israeli air strike",
         "[CNBC_Economy] Government stock-trading ban tops voters\u2019 priorities as corruption concerns grip U.S.: CNBC survey",
         "[CNBC_Economy] U.S. budget deficit jumped in November, now up 28% from a year ago on debt financing burden",
         "[CNBC_Economy] U.S. consumer prices dip in November, but annual rate still 3.7%",
@@ -66,7 +66,7 @@
       ],
       "total": 1
     },
-    "fetched_utc": "2026-12-12T19:05:34.985483+00:00",
+    "fetched_utc": "2026-12-12T20:05:33.843057+00:00",
     "ok": true
   },
   "paused_until": "2026-12-11T23:05:51.370828+00:00"
