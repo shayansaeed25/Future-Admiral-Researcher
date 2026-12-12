@@ -33,14 +33,14 @@
       ],
       "fear_greed": 7,
       "headlines": [
-        "[Macro_CPI_PPI] Trump pressuring the Federal Reserve to lower interest rates ahead of its meeting - PBS",
-        "[Macro_CPI_PPI] Why is the US Fed raising interest rates and will it curb inflation? - Al Jazeera",
         "[Macro_CPI_PPI] What is happening with US interest rates and the economy? - BBC",
+        "[Macro_CPI_PPI] Why is the US Fed raising interest rates and will it curb inflation? - Al Jazeera",
+        "[Macro_CPI_PPI] Trump pressuring the Federal Reserve to lower interest rates ahead of its meeting - PBS",
         "[Macro_CPI_PPI] Federal Reserve raises rates again, with 2 more hikes expected in 2027 - ABC News - Breaking News, Latest News and Videos",
         "[Geopolitics_Iran_US] How the U.S. Economic War Broke Iran\u2019s Once-Praised Health System - The New York Times",
         "[Geopolitics_Iran_US] Iran Update, December 11, 2026 - Institute for the Study of War",
+        "[Geopolitics_Iran_US] Ex-Pentagon official urges US to arm Iranians, says Trump stopped war too soon - Iran International",
         "[Geopolitics_Iran_US] A wary dragon: Can China Mediate successfully between the US and Iran? - Clingendael",
-        "[Geopolitics_Iran_US] China and the Iran War - China Leadership Monitor",
         "[World] 'It's a catastrophe': Moment blast rips through Serbia explosives factory",
         "[World] One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
         "[World] Gaza doctors save baby delivered from mother killed in Israeli air strike",
@@ -65,7 +65,7 @@
       ],
       "total": 1
     },
-    "fetched_utc": "2026-12-12T13:05:30.146993+00:00",
+    "fetched_utc": "2026-12-12T14:05:32.925361+00:00",
     "ok": true
   },
   "paused_until": "2026-12-11T23:05:51.370828+00:00"
