@@ -3,7 +3,7 @@
     "BNB-USDT": "2026-12-13T16:05:29.904674+00:00",
     "SOL-USDT": "2026-12-13T09:05:28.471082+00:00"
   },
-  "last_briefing_slot": "2026-12-13-4",
+  "last_briefing_slot": "2026-12-13-5",
   "last_feed_alert_utc": "",
   "last_heartbeat_date": "2026-12-13",
   "last_signal_candle_ts": {
@@ -38,13 +38,13 @@
       "fear_greed": 7,
       "headlines": [
         "[Macro_CPI_PPI] Why is the US Fed raising interest rates and will it curb inflation? - Al Jazeera",
-        "[Macro_CPI_PPI] What is happening with US interest rates and the economy? - BBC",
         "[Macro_CPI_PPI] Trump pressuring the Federal Reserve to lower interest rates ahead of its meeting - PBS",
-        "[Macro_CPI_PPI] Federal Reserve raises rates again, with 2 more hikes expected in 2027 - ABC News - Breaking News, Latest News and Videos",
+        "[Macro_CPI_PPI] US Fed raises interest rates despite extraordinary Trump pressure - AFP.com",
+        "[Macro_CPI_PPI] What is happening with US interest rates and the economy? - BBC",
         "[Geopolitics_Iran_US] Iran Update, December 12, 2026 - Institute for the Study of War",
         "[Geopolitics_Iran_US] 2026 Iran war | Oil, Explained, United States, Israel, Strait of Hormuz, Map, & Conflict - Britannica",
         "[Geopolitics_Iran_US] Top Commander Pushed for More Planning in Secret Message Before War - The New York Times",
-        "[Geopolitics_Iran_US] The New York Times. . Since Benjamin Netanyahu started his first term as Israel\u2019s prime minister in 1996, he has tried to persuade U.S. presidents to take military action against Iran. It wasn\u2019t until President Trump\u2019s second term that he was successful. Our chief Washington correspondent Peter Baker explains how Netanyahu\u2019s push for war with Iran has shaped Israel\u2019s relationship with the U.S. - Facebook",
+        "[Geopolitics_Iran_US] Trump in no rush for Iran deal or regime change - Iran International",
         "[World] Smoke rises from site of Serbia blast as cause remains unclear",
         "[World] What we know about the deadly Serbia factory blast",
         "[World] Republicans win last two House seats of midterms following Louisiana runoffs",
@@ -71,7 +71,7 @@
       ],
       "total": 0
     },
-    "fetched_utc": "2026-12-13T19:05:28.881955+00:00",
+    "fetched_utc": "2026-12-13T20:05:28.804638+00:00",
     "ok": true
   },
   "paused_until": "2026-12-13T10:05:29.904674+00:00"
