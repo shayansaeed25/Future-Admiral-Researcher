@@ -28,19 +28,21 @@
     "data": {
       "blackout": false,
       "blackout_reason": "",
-      "catalysts": [],
+      "catalysts": [
+        "Macro+: rate cut"
+      ],
       "errors": [
         "FREDcsv T10YIE: ReadTimeout HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed "
       ],
       "fear_greed": 7,
       "headlines": [
+        "[Macro_CPI_PPI] Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts - CNBC",
         "[Macro_CPI_PPI] Why is the US Fed raising interest rates and will it curb inflation? - Al Jazeera",
+        "[Macro_CPI_PPI] What is happening with US interest rates and the economy? - BBC",
         "[Macro_CPI_PPI] Trump pressuring the Federal Reserve to lower interest rates ahead of its meeting - PBS",
-        "[Macro_CPI_PPI] Federal Reserve hikes US interest rate and signals further rises likely in 2027 - BBC",
-        "[Macro_CPI_PPI] Federal Reserve raises rates again, with 2 more hikes expected in 2027 - ABC News - Breaking News, Latest News and Videos",
+        "[Geopolitics_Iran_US] The New York Times. . Since Benjamin Netanyahu started his first term as Israel\u2019s prime minister in 1996, he has tried to persuade U.S. presidents to take military action against Iran. It wasn\u2019t until President Trump\u2019s second term that he was successful. Our chief Washington correspondent Peter Baker explains how Netanyahu\u2019s push for war with Iran has shaped Israel\u2019s relationship with the U.S. - Facebook",
         "[Geopolitics_Iran_US] Iran Update, December 12, 2026 - Institute for the Study of War",
         "[Geopolitics_Iran_US] Top Commander Pushed for More Planning in Secret Message Before War - The New York Times",
-        "[Geopolitics_Iran_US] The New York Times. . Since Benjamin Netanyahu started his first term as Israel\u2019s prime minister in 1996, he has tried to persuade U.S. presidents to take military action against Iran. It wasn\u2019t until President Trump\u2019s second term that he was successful. Our chief Washington correspondent Peter Baker explains how Netanyahu\u2019s push for war with Iran has shaped Israel\u2019s relationship with the U.S. - Facebook",
         "[Geopolitics_Iran_US] Ex-Pentagon official says Trump halted war too soon, urges arming Iranians - Iran International",
         "[World] Blast at Serbia explosives factory kills 11 and injures more than 1,700",
         "[World] 'It's a catastrophe': Moment blast rips through Serbia explosives factory",
@@ -51,22 +53,24 @@
         "[CNBC_Economy] U.S. consumer prices dip in November, but annual rate still 3.7%",
         "[CNBC_Economy] Retail sales growth hits 18-month low, but holiday spending is on, CNBC/NRF monitor shows"
       ],
-      "news_sentiment": 0.0,
+      "news_sentiment": 0.48,
       "notes": [
         "US10Y 4.88% (-0.14pp 5d)",
         "Dollar +0.6% 5d",
         "Oil $77 (-13% 20d)",
         "VIX 23.2",
         "Nasdaq -2.5% 5d",
-        "Fear&Greed 7"
+        "Fear&Greed 7",
+        "News: Macro+: rate cut"
       ],
-      "risk": 0,
+      "risk": 1,
       "story": [
-        "extreme retail fear (contrarian whale accumulation zone)"
+        "extreme retail fear (contrarian whale accumulation zone)",
+        "inflation/Fed headlines supportive (cooling CPI/PPI or easing)"
       ],
-      "total": 1
+      "total": 2
     },
-    "fetched_utc": "2026-12-13T01:05:31.463132+00:00",
+    "fetched_utc": "2026-12-13T02:05:38.823918+00:00",
     "ok": true
   },
   "paused_until": "2026-12-11T23:05:51.370828+00:00"
