@@ -29,24 +29,22 @@
     "data": {
       "blackout": false,
       "blackout_reason": "",
-      "catalysts": [
-        "Macro+: rate cut"
-      ],
+      "catalysts": [],
       "errors": [
         "FREDcsv T10YIE: ReadTimeout HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed "
       ],
       "fear_greed": 7,
       "headlines": [
-        "[Macro_CPI_PPI] Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts - CNBC",
         "[Macro_CPI_PPI] Why is the US Fed raising interest rates and will it curb inflation? - Al Jazeera",
         "[Macro_CPI_PPI] Trump pressuring the Federal Reserve to lower interest rates ahead of its meeting - PBS",
+        "[Macro_CPI_PPI] US Fed raises interest rates despite extraordinary Trump pressure - AFP.com",
         "[Macro_CPI_PPI] Federal Reserve hikes US interest rate and signals further rises likely in 2027 - BBC",
         "[Geopolitics_Iran_US] Iran Update, December 12, 2026 - Institute for the Study of War",
         "[Geopolitics_Iran_US] The New York Times. . Since Benjamin Netanyahu started his first term as Israel\u2019s prime minister in 1996, he has tried to persuade U.S. presidents to take military action against Iran. It wasn\u2019t until President Trump\u2019s second term that he was successful. Our chief Washington correspondent Peter Baker explains how Netanyahu\u2019s push for war with Iran has shaped Israel\u2019s relationship with the U.S. - Facebook",
         "[Geopolitics_Iran_US] Top Commander Pushed for More Planning in Secret Message Before War - The New York Times",
         "[Geopolitics_Iran_US] Iran slams IAEA chief for describing US-Israel attacks on nuclear sites 'military success' - Middle East Eye",
-        "[World] Volunteers give mattresses and food to those displaced by Serbian blast",
-        "[World] Serbia explosion survivors describe waking to screams and blasts rocking homes",
+        "[World] Smoke rises from site of Serbia blast as cause remains unclear",
+        "[World] What we know about the deadly Serbia factory blast",
         "[World] Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US",
         "[World] 500 applications and no luck: A top student's battle to find a job in China",
         "[CNBC_Economy] Government stock-trading ban tops voters\u2019 priorities as corruption concerns grip U.S.: CNBC survey",
@@ -54,24 +52,22 @@
         "[CNBC_Economy] U.S. consumer prices dip in November, but annual rate still 3.7%",
         "[CNBC_Economy] Retail sales growth hits 18-month low, but holiday spending is on, CNBC/NRF monitor shows"
       ],
-      "news_sentiment": 0.48,
+      "news_sentiment": 0.0,
       "notes": [
         "US10Y 4.88% (-0.14pp 5d)",
         "Dollar +0.6% 5d",
         "Oil $77 (-13% 20d)",
         "VIX 23.2",
         "Nasdaq -2.5% 5d",
-        "Fear&Greed 7",
-        "News: Macro+: rate cut"
+        "Fear&Greed 7"
       ],
-      "risk": 1,
+      "risk": 0,
       "story": [
-        "extreme retail fear (contrarian whale accumulation zone)",
-        "inflation/Fed headlines supportive (cooling CPI/PPI or easing)"
+        "extreme retail fear (contrarian whale accumulation zone)"
       ],
-      "total": 2
+      "total": 1
     },
-    "fetched_utc": "2026-12-13T10:05:30.734914+00:00",
+    "fetched_utc": "2026-12-13T11:05:23.750443+00:00",
     "ok": true
   },
   "paused_until": "2026-12-13T10:05:29.904674+00:00"
