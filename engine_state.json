@@ -30,49 +30,49 @@
       "blackout": false,
       "blackout_reason": "",
       "catalysts": [
-        "Macro-: rate hike"
+        "Geopolitics-: strait of hormuz"
       ],
       "errors": [
         "FREDcsv T10YIE: ReadTimeout HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed "
       ],
       "fear_greed": 6,
       "headlines": [
-        "[Macro_CPI_PPI] Why is the US Fed raising interest rates and will it curb inflation? - Al Jazeera",
         "[Macro_CPI_PPI] Trump pressuring the Federal Reserve to lower interest rates ahead of its meeting - PBS",
-        "[Macro_CPI_PPI] What is happening with US interest rates and the economy? - BBC",
-        "[Macro_CPI_PPI] Gold falls as rising oil prices stoke rate hike fears - Reuters",
+        "[Macro_CPI_PPI] The Federal Reserve\u2019s Christopher Waller on where interest rates are headed in 2027 - Atlantic Council",
+        "[Macro_CPI_PPI] US Fed raises interest rates despite extraordinary Trump pressure - AFP.com",
+        "[Macro_CPI_PPI] US Federal Reserve raises interest rates in final meeting of the year - Al Jazeera",
         "[Geopolitics_Iran_US] Iran Update, December 13, 2026 - Institute for the Study of War",
         "[Geopolitics_Iran_US] US strengthens security at European bases amid expanding Iranian threats \u2013 WSJ - Iran International",
-        "[Geopolitics_Iran_US] Trump says he may veto defense spending bill if it restricts military action in Iran - Reuters",
-        "[Geopolitics_Iran_US] Exclusive | How a Bungled Attack on a U.K. Air Base Signaled a New Phase in Iran\u2019s Covert War - WSJ",
+        "[Geopolitics_Iran_US] Kuwait condemns \u2018dangerous escalation\u2019 after Iranian drones target base used by US - South China Morning Post",
+        "[Geopolitics_Iran_US] 2026 Iran war | Oil, Explained, United States, Israel, Strait of Hormuz, Map, & Conflict - Britannica",
         "[World] China earthquake kills 61 as rescuers search for survivors in freezing weather",
         "[World] Israel's new cabinet approves inquiry into 7 October 2023 attack",
-        "[World] Burnham will call out Putin if he joins G20 via video",
+        "[World] Burnham says he will call out Putin if he joins G20 via video",
         "[World] Race to find survivors as dozens feared trapped in India coal mine",
+        "[CNBC_Economy] India\u2019s retail inflation jumps to 6.17% in November, undershooting forecasts",
+        "[CNBC_Economy] Last-minute revelation in Lisa Cook hearing: There\u2019s no DOJ case against her",
         "[CNBC_Economy] Fed's Warsh may not be able to avoid the Cook case much longer",
-        "[CNBC_Economy] Government stock-trading ban tops voters\u2019 priorities as corruption concerns grip U.S.: CNBC survey",
-        "[CNBC_Economy] U.S. budget deficit jumped in November, now up 28% from a year ago on debt financing burden",
-        "[CNBC_Economy] U.S. consumer prices dip in November, but annual rate still 3.7%"
+        "[CNBC_Economy] Government stock-trading ban tops voters\u2019 priorities as corruption concerns grip U.S.: CNBC survey"
       ],
-      "news_sentiment": -0.48,
+      "news_sentiment": -0.52,
       "notes": [
         "US10Y 4.88% (-0.14pp 5d)",
         "Dollar +1.0% 5d",
         "Oil $78 (-12% 20d)",
-        "VIX 22.8",
+        "VIX 23.8",
         "Nasdaq -2.5% 5d",
         "Fear&Greed 6",
-        "News: Macro-: rate hike"
+        "News: Geopolitics-: strait of hormuz"
       ],
       "risk": 0,
       "story": [
         "dollar strengthening",
         "extreme retail fear (contrarian whale accumulation zone)",
-        "inflation/Fed headlines hawkish (CPI/PPI/rates pressure)"
+        "geopolitical tension elevated (US/Iran/conflict headlines)"
       ],
       "total": -1
     },
-    "fetched_utc": "2026-12-14T10:05:37.724196+00:00",
+    "fetched_utc": "2026-12-14T11:05:33.174112+00:00",
     "ok": true
   },
   "paused_until": "2026-12-13T10:05:29.904674+00:00"
