@@ -40,12 +40,12 @@
       "headlines": [
         "[Macro_CPI_PPI] Gold falls on dollar strength, higher energy prices stir hawkish Fed bets - Reuters",
         "[Macro_CPI_PPI] Federal Reserve hikes US interest rate and signals further rises likely in 2027 - BBC",
-        "[Macro_CPI_PPI] Trump pressuring the Federal Reserve to lower interest rates ahead of its meeting - PBS",
         "[Macro_CPI_PPI] US Federal Reserve raises interest rates in final meeting of the year - Al Jazeera",
-        "[Geopolitics_Iran_US] Top Commander Pushed for More Planning in Secret Message Before War - The New York Times",
+        "[Macro_CPI_PPI] Trump pressuring the Federal Reserve to lower interest rates ahead of its meeting - PBS",
+        "[Geopolitics_Iran_US] What\u2019s next for the U.S. in the Gulf? - Defense Priorities",
         "[Geopolitics_Iran_US] Collective Air Defense Is Key to US Credibility - Middle East Institute",
+        "[Geopolitics_Iran_US] Vatican shares Pope Leo\u2019s concerns about Middle East in call with Iran\u2019s president - NBC News",
         "[Geopolitics_Iran_US] Houthi drone intercepted near Riyadh civilian site, Saudi-led coalition says - France 24",
-        "[Geopolitics_Iran_US] Iran Update, December 12, 2026 - Institute for the Study of War",
         "[World] Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now'",
         "[World] China earthquake kills 61 as rescuers search for survivors in freezing weather",
         "[World] Israel's new cabinet approves inquiry into 7 October 2023 attack",
@@ -59,9 +59,9 @@
       "notes": [
         "US10Y 4.86% (-0.14pp 5d)",
         "Dollar +1.2% 5d",
-        "Oil $78 (-12% 20d)",
-        "VIX 23.6",
-        "Nasdaq -1.4% 5d",
+        "Oil $77 (-13% 20d)",
+        "VIX 24.2",
+        "Nasdaq -2.2% 5d",
         "Fear&Greed 6",
         "News: Geopolitics-: invasion, Macro-: hawkish"
       ],
@@ -74,7 +74,7 @@
       ],
       "total": -1
     },
-    "fetched_utc": "2026-12-14T20:05:30.815574+00:00",
+    "fetched_utc": "2026-12-14T21:05:29.395740+00:00",
     "ok": true
   },
   "paused_until": "2026-12-13T10:05:29.904674+00:00"
