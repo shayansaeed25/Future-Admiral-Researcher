@@ -30,7 +30,6 @@
       "blackout": false,
       "blackout_reason": "",
       "catalysts": [
-        "Geopolitics-: strait of hormuz",
         "Geopolitics-: strait of hormuz"
       ],
       "errors": [
@@ -44,18 +43,18 @@
         "[Macro_CPI_PPI] Fed raises interest rates for second time in 2026, signals two more in 2027 - U.S. Bank",
         "[Geopolitics_Iran_US] Iran Update, December 13, 2026 - Institute for the Study of War",
         "[Geopolitics_Iran_US] Exclusive | How a Bungled Attack on a U.K. Air Base Signaled a New Phase in Iran\u2019s Covert War - WSJ",
+        "[Geopolitics_Iran_US] US strengthens security at European bases amid expanding Iranian threats \u2013 WSJ - Iran International",
         "[Geopolitics_Iran_US] Iran says mines hit five tankers in Strait of Hormuz, US denies any ships hit - Reuters",
-        "[Geopolitics_Iran_US] 2026 Iran war | Oil, Explained, United States, Israel, Strait of Hormuz, Map, & Conflict - Britannica",
+        "[World] China earthquake kills 61 as rescuers search for survivors in freezing weather",
         "[World] Burnham will call out Putin if he joins G20 via video",
-        "[World] Israel's new foreign minister says suffering of Gazans is 'human tragedy'",
+        "[World] Trump to host new Israeli PM in Florida next week",
         "[World] Serbia explosion death toll rises to 14 as thousands still displaced",
-        "[World] Smoke rises from site of Serbia blast as cause remains unclear",
         "[CNBC_Economy] Fed's Warsh may not be able to avoid the Cook case much longer",
         "[CNBC_Economy] Government stock-trading ban tops voters\u2019 priorities as corruption concerns grip U.S.: CNBC survey",
         "[CNBC_Economy] U.S. budget deficit jumped in November, now up 28% from a year ago on debt financing burden",
         "[CNBC_Economy] U.S. consumer prices dip in November, but annual rate still 3.7%"
       ],
-      "news_sentiment": -1.0,
+      "news_sentiment": -0.52,
       "notes": [
         "US10Y 4.88% (-0.14pp 5d)",
         "Dollar +0.9% 5d",
@@ -63,7 +62,7 @@
         "VIX 23.2",
         "Nasdaq -2.5% 5d",
         "Fear&Greed 6",
-        "News: Geopolitics-: strait of hormuz, Geopolitics-: strait of hormuz"
+        "News: Geopolitics-: strait of hormuz"
       ],
       "risk": 0,
       "story": [
@@ -73,7 +72,7 @@
       ],
       "total": -1
     },
-    "fetched_utc": "2026-12-14T06:05:28.175135+00:00",
+    "fetched_utc": "2026-12-14T07:05:31.631294+00:00",
     "ok": true
   },
   "paused_until": "2026-12-13T10:05:29.904674+00:00"
