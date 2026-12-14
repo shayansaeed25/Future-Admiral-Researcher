@@ -30,6 +30,7 @@
       "blackout": false,
       "blackout_reason": "",
       "catalysts": [
+        "Geopolitics+: ceasefire",
         "Macro-: rate hike"
       ],
       "errors": [
@@ -38,41 +39,43 @@
       "fear_greed": 6,
       "headlines": [
         "[Macro_CPI_PPI] Gold falls as rising oil prices stoke rate hike fears - Reuters",
-        "[Macro_CPI_PPI] US Federal Reserve raises interest rates in final meeting of the year - Al Jazeera",
         "[Macro_CPI_PPI] Trump pressuring the Federal Reserve to lower interest rates ahead of its meeting - PBS",
+        "[Macro_CPI_PPI] US Federal Reserve raises interest rates in final meeting of the year - Al Jazeera",
         "[Macro_CPI_PPI] Federal Reserve hikes US interest rate and signals further rises likely in 2027 - BBC",
+        "[Geopolitics_Iran_US] Top Commander Pushed for More Planning in Secret Message Before War - The New York Times",
         "[Geopolitics_Iran_US] Exclusive | How a Bungled Attack on a U.K. Air Base Signaled a New Phase in Iran\u2019s Covert War - WSJ",
         "[Geopolitics_Iran_US] Iran Update, December 13, 2026 - Institute for the Study of War",
         "[Geopolitics_Iran_US] US strengthens security at European bases amid expanding Iranian threats \u2013 WSJ - Iran International",
-        "[Geopolitics_Iran_US] Top Commander Pushed for More Planning in Secret Message Before War - The New York Times",
         "[World] China earthquake kills 61 as rescuers search for survivors in freezing weather",
         "[World] Israel's new cabinet approves inquiry into 7 October 2023 attack",
         "[World] Burnham says he will call out Putin if he joins G20 via video",
-        "[World] Race to find survivors as dozens feared trapped in India coal mine",
+        "[World] Russia confirms Christmas and New Year ceasefires in Ukraine",
         "[CNBC_Economy] India\u2019s retail inflation jumps to 6.17% in November, undershooting forecasts",
         "[CNBC_Economy] Last-minute revelation in Lisa Cook hearing: There\u2019s no DOJ case against her",
         "[CNBC_Economy] Fed's Warsh may not be able to avoid the Cook case much longer",
         "[CNBC_Economy] Government stock-trading ban tops voters\u2019 priorities as corruption concerns grip U.S.: CNBC survey"
       ],
-      "news_sentiment": -0.48,
+      "news_sentiment": 0.0,
       "notes": [
-        "US10Y 4.89% (-0.11pp 5d)",
+        "US10Y 4.85% (-0.16pp 5d)",
         "Dollar +1.2% 5d",
         "Oil $78 (-12% 20d)",
-        "VIX 22.5",
-        "Nasdaq -0.2% 5d",
+        "VIX 24.0",
+        "Nasdaq -1.1% 5d",
         "Fear&Greed 6",
-        "News: Macro-: rate hike"
+        "News: Geopolitics+: ceasefire, Macro-: rate hike"
       ],
       "risk": 0,
       "story": [
+        "yields falling -> easier money",
         "dollar strengthening",
         "extreme retail fear (contrarian whale accumulation zone)",
+        "geopolitical de-escalation / talks progress",
         "inflation/Fed headlines hawkish (CPI/PPI/rates pressure)"
       ],
-      "total": -1
+      "total": 1
     },
-    "fetched_utc": "2026-12-14T16:05:42.817485+00:00",
+    "fetched_utc": "2026-12-14T17:05:32.149185+00:00",
     "ok": true
   },
   "paused_until": "2026-12-13T10:05:29.904674+00:00"
