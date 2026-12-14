@@ -38,14 +38,14 @@
       ],
       "fear_greed": 6,
       "headlines": [
-        "[Macro_CPI_PPI] Why is the US Fed raising interest rates and will it curb inflation? - Al Jazeera",
         "[Macro_CPI_PPI] What is happening with US interest rates and the economy? - BBC",
+        "[Macro_CPI_PPI] Why is the US Fed raising interest rates and will it curb inflation? - Al Jazeera",
         "[Macro_CPI_PPI] Trump pressuring the Federal Reserve to lower interest rates ahead of its meeting - PBS",
         "[Macro_CPI_PPI] Federal Reserve raises interest rates for the 1st time since 2023 - ABC News - Breaking News, Latest News and Videos",
         "[Geopolitics_Iran_US] Iran Update, December 13, 2026 - Institute for the Study of War",
-        "[Geopolitics_Iran_US] Top Commander Pushed for More Planning in Secret Message Before War - The New York Times",
         "[Geopolitics_Iran_US] Hormuz tensions mount as regional powers push for US-Iran de-escalation - Iran International",
         "[Geopolitics_Iran_US] 2026 Iran war | Oil, Explained, United States, Israel, Strait of Hormuz, Map, & Conflict - Britannica",
+        "[Geopolitics_Iran_US] Gold Star family demands answers on Iranian attack that hit strategic U.S. position - CBS News",
         "[World] Serbia explosion death toll rises to 14 as thousands still displaced",
         "[World] Smoke rises from site of Serbia blast as cause remains unclear",
         "[World] A year on from Bondi shooting, a divided Australia looks for hope",
@@ -58,7 +58,7 @@
       "news_sentiment": -0.04,
       "notes": [
         "US10Y 4.88% (-0.14pp 5d)",
-        "Dollar +0.8% 5d",
+        "Dollar +0.9% 5d",
         "Oil $78 (-12% 20d)",
         "VIX 23.2",
         "Nasdaq -2.5% 5d",
@@ -72,7 +72,7 @@
       ],
       "total": 0
     },
-    "fetched_utc": "2026-12-14T01:05:41.799092+00:00",
+    "fetched_utc": "2026-12-14T02:05:29.126948+00:00",
     "ok": true
   },
   "paused_until": "2026-12-13T10:05:29.904674+00:00"
