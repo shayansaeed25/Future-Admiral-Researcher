@@ -39,21 +39,21 @@
       "fear_greed": 6,
       "headlines": [
         "[Macro_CPI_PPI] Gold falls on dollar strength, higher energy prices stir hawkish Fed bets - Reuters",
+        "[Macro_CPI_PPI] Federal Reserve raises rates again, with 2 more hikes expected in 2027 - ABC News - Breaking News, Latest News and Videos",
         "[Macro_CPI_PPI] US Federal Reserve raises interest rates in final meeting of the year - Al Jazeera",
         "[Macro_CPI_PPI] Federal Reserve hikes US interest rate and signals further rises likely in 2027 - BBC",
-        "[Macro_CPI_PPI] Trump pressuring the Federal Reserve to lower interest rates ahead of its meeting - PBS",
-        "[Geopolitics_Iran_US] Washington Policy Weekly: Congress Fails to Restrict Iran War Funding, Strips US-Israel Military Integration Provisions from NDAA - Arab Center Washington DC",
         "[Geopolitics_Iran_US] What\u2019s next for the U.S. in the Gulf? - Defense Priorities",
+        "[Geopolitics_Iran_US] Washington Policy Weekly: Congress Fails to Restrict Iran War Funding, Strips US-Israel Military Integration Provisions from NDAA - Arab Center Washington DC",
         "[Geopolitics_Iran_US] Collective Air Defense Is Key to US Credibility - Middle East Institute",
-        "[Geopolitics_Iran_US] Vatican shares Pope Leo\u2019s concerns about Middle East in call with Iran\u2019s president - NBC News",
+        "[Geopolitics_Iran_US] Iran Update, December 13, 2026 - Institute for the Study of War",
         "[World] Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now'",
         "[World] China earthquake kills 61 as rescuers search for survivors in freezing weather",
         "[World] Israel's new cabinet approves inquiry into 7 October 2023 attack",
         "[World] In the absence of answers, rumours swirl over deadly Serbian explosion",
-        "[CNBC_Economy] India\u2019s retail inflation jumps to 6.17% in November, undershooting forecasts",
-        "[CNBC_Economy] Last-minute revelation in Lisa Cook hearing: There\u2019s no DOJ case against her",
-        "[CNBC_Economy] Fed's Warsh may not be able to avoid the Cook case much longer",
-        "[CNBC_Economy] Government stock-trading ban tops voters\u2019 priorities as corruption concerns grip U.S.: CNBC survey"
+        "[Cointelegraph] Here\u2019s what happened in crypto today",
+        "[Cointelegraph] Massachusetts top court upholds ban on Kalshi sports contracts",
+        "[Cointelegraph] US regulator kicks off stablecoin licensing under new federal rules",
+        "[Cointelegraph] US disrupts Akira ransomware network following $3M USDT seizure"
       ],
       "news_sentiment": -1.0,
       "notes": [
@@ -74,7 +74,7 @@
       ],
       "total": -1
     },
-    "fetched_utc": "2026-12-14T22:05:29.210369+00:00",
+    "fetched_utc": "2026-12-14T23:05:28.479525+00:00",
     "ok": true
   },
   "paused_until": "2026-12-13T10:05:29.904674+00:00"
