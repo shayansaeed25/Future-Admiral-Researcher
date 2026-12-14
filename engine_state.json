@@ -38,9 +38,9 @@
       ],
       "fear_greed": 6,
       "headlines": [
+        "[Macro_CPI_PPI] Why is the US Fed raising interest rates and will it curb inflation? - Al Jazeera",
         "[Macro_CPI_PPI] What is happening with US interest rates and the economy? - BBC",
         "[Macro_CPI_PPI] Trump pressuring the Federal Reserve to lower interest rates ahead of its meeting - PBS",
-        "[Macro_CPI_PPI] US Federal Reserve raises interest rates in final meeting of the year - Al Jazeera",
         "[Macro_CPI_PPI] Fed raises interest rates for second time in 2026, signals two more in 2027 - U.S. Bank",
         "[Geopolitics_Iran_US] Iran Update, December 13, 2026 - Institute for the Study of War",
         "[Geopolitics_Iran_US] Exclusive | How a Bungled Attack on a U.K. Air Base Signaled a New Phase in Iran\u2019s Covert War - WSJ",
@@ -58,8 +58,8 @@
       "news_sentiment": -1.0,
       "notes": [
         "US10Y 4.88% (-0.14pp 5d)",
-        "Dollar +0.6% 5d",
-        "Oil $77 (-13% 20d)",
+        "Dollar +0.9% 5d",
+        "Oil $78 (-12% 20d)",
         "VIX 23.2",
         "Nasdaq -2.5% 5d",
         "Fear&Greed 6",
@@ -67,12 +67,13 @@
       ],
       "risk": 0,
       "story": [
+        "dollar strengthening",
         "extreme retail fear (contrarian whale accumulation zone)",
         "geopolitical tension elevated (US/Iran/conflict headlines)"
       ],
-      "total": 0
+      "total": -1
     },
-    "fetched_utc": "2026-12-14T05:05:39.252884+00:00",
+    "fetched_utc": "2026-12-14T06:05:28.175135+00:00",
     "ok": true
   },
   "paused_until": "2026-12-13T10:05:29.904674+00:00"
