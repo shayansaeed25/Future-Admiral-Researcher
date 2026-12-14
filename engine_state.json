@@ -30,7 +30,7 @@
       "blackout": false,
       "blackout_reason": "",
       "catalysts": [
-        "Geopolitics+: ceasefire",
+        "Geopolitics-: invasion",
         "Macro-: hawkish"
       ],
       "errors": [
@@ -40,41 +40,41 @@
       "headlines": [
         "[Macro_CPI_PPI] Gold falls on dollar strength, higher energy prices stir hawkish Fed bets - Reuters",
         "[Macro_CPI_PPI] Federal Reserve hikes US interest rate and signals further rises likely in 2027 - BBC",
-        "[Macro_CPI_PPI] Trump pressuring the Federal Reserve to lower interest rates ahead of its meeting - PBS",
         "[Macro_CPI_PPI] US Federal Reserve raises interest rates in final meeting of the year - Al Jazeera",
-        "[Geopolitics_Iran_US] Top Commander Pushed for More Planning in Secret Message Before War - The New York Times",
-        "[Geopolitics_Iran_US] Exclusive | How a Bungled Attack on a U.K. Air Base Signaled a New Phase in Iran\u2019s Covert War - WSJ",
+        "[Macro_CPI_PPI] Trump pressuring the Federal Reserve to lower interest rates ahead of its meeting - PBS",
+        "[Geopolitics_Iran_US] Collective Air Defense Is Key to US Credibility - Middle East Institute",
         "[Geopolitics_Iran_US] Iran Update, December 13, 2026 - Institute for the Study of War",
-        "[Geopolitics_Iran_US] US strengthens security at European bases amid expanding Iranian threats \u2013 WSJ - Iran International",
+        "[Geopolitics_Iran_US] Houthi drone intercepted near Riyadh civilian site, Saudi-led coalition says - France 24",
+        "[Geopolitics_Iran_US] After Iran hits Kuwait, Trump warns will 'finish' the war - The New Arab",
+        "[World] Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now'",
         "[World] China earthquake kills 61 as rescuers search for survivors in freezing weather",
         "[World] Israel's new cabinet approves inquiry into 7 October 2023 attack",
         "[World] In the absence of answers, rumours swirl over deadly Serbian explosion",
-        "[World] Russia confirms Christmas and New Year ceasefires in Ukraine",
         "[CNBC_Economy] India\u2019s retail inflation jumps to 6.17% in November, undershooting forecasts",
         "[CNBC_Economy] Last-minute revelation in Lisa Cook hearing: There\u2019s no DOJ case against her",
         "[CNBC_Economy] Fed's Warsh may not be able to avoid the Cook case much longer",
         "[CNBC_Economy] Government stock-trading ban tops voters\u2019 priorities as corruption concerns grip U.S.: CNBC survey"
       ],
-      "news_sentiment": 0.0,
+      "news_sentiment": -1.0,
       "notes": [
         "US10Y 4.86% (-0.15pp 5d)",
         "Dollar +1.2% 5d",
         "Oil $78 (-12% 20d)",
-        "VIX 23.9",
-        "Nasdaq -1.7% 5d",
+        "VIX 23.4",
+        "Nasdaq -1.2% 5d",
         "Fear&Greed 6",
-        "News: Geopolitics+: ceasefire, Macro-: hawkish"
+        "News: Geopolitics-: invasion, Macro-: hawkish"
       ],
       "risk": 0,
       "story": [
         "dollar strengthening",
         "extreme retail fear (contrarian whale accumulation zone)",
-        "geopolitical de-escalation / talks progress",
+        "geopolitical tension elevated (US/Iran/conflict headlines)",
         "inflation/Fed headlines hawkish (CPI/PPI/rates pressure)"
       ],
-      "total": 0
+      "total": -1
     },
-    "fetched_utc": "2026-12-14T18:05:36.158581+00:00",
+    "fetched_utc": "2026-12-14T19:05:27.976530+00:00",
     "ok": true
   },
   "paused_until": "2026-12-13T10:05:29.904674+00:00"
