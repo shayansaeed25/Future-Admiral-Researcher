@@ -2,7 +2,7 @@
   "cooldown": {
     "BNB-USDT": "2026-12-16T07:05:35.336932+00:00"
   },
-  "last_briefing_slot": "2026-12-15-4",
+  "last_briefing_slot": "2026-12-15-5",
   "last_feed_alert_utc": "",
   "last_heartbeat_date": "2026-12-15",
   "last_signal_candle_ts": {
@@ -43,11 +43,11 @@
         "[Geopolitics_Iran_US] Iran Update, December 14, 2026 - Institute for the Study of War",
         "[Geopolitics_Iran_US] What\u2019s next for the U.S. in the Gulf? - Defense Priorities",
         "[Geopolitics_Iran_US] Cardinal Parolin expresses pope\u2019s concerns for Middle East in call with Iran president - OSV News",
-        "[Geopolitics_Iran_US] Washington Policy Weekly: Congress Fails to Restrict Iran War Funding, Strips US-Israel Military Integration Provisions from NDAA - Arab Center Washington DC",
-        "[World] Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
-        "[World] What's at stake as Trump and Xi meet for the fourth time this year?",
+        "[Geopolitics_Iran_US] How the U.S. Economic War Broke Iran\u2019s Once-Praised Health System - The New York Times",
         "[World] Russia and Ukraine begin largest prisoner exchange of the war",
         "[World] Trump agrees to answer questions under oath in BBC defamation lawsuit",
+        "[World] Oklahoma town reels after police force quits following violent traffic stop",
+        "[World] AfD premier plans office to organise 'remigration' from eastern German state",
         "[CNBC_Economy] The economy isn't doing Main Street many favors",
         "[CNBC_Economy] Wholesale prices fell 0.1% in November, but core excluding food and energy rose 0.4%",
         "[CNBC_Economy] China's economy shows continued weakness in November as key economic indicators disappoint",
@@ -55,26 +55,24 @@
       ],
       "news_sentiment": -0.48,
       "notes": [
-        "US10Y 4.83% (-0.18pp 5d)",
+        "US10Y 4.84% (-0.16pp 5d)",
         "Dollar +1.0% 5d",
-        "Oil $76 (-12% 20d)",
-        "VIX 25.1",
-        "Nasdaq -3.3% 5d",
+        "Oil $76 (-11% 20d)",
+        "VIX 24.5",
+        "Nasdaq -2.9% 5d",
         "Fear&Greed 5",
         "News: Macro-: rate hike"
       ],
-      "risk": -1,
+      "risk": 0,
       "story": [
         "yields falling -> easier money",
         "dollar strengthening",
-        "fear gauge (VIX) elevated",
-        "US tech stocks falling",
         "extreme retail fear (contrarian whale accumulation zone)",
         "inflation/Fed headlines hawkish (CPI/PPI/rates pressure)"
       ],
-      "total": -2
+      "total": 0
     },
-    "fetched_utc": "2026-12-15T19:05:39.511408+00:00",
+    "fetched_utc": "2026-12-15T20:05:29.794692+00:00",
     "ok": true
   },
   "paused_until": "2026-12-13T10:05:29.904674+00:00"
