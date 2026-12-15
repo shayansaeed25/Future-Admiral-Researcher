@@ -45,19 +45,19 @@
         "[Geopolitics_Iran_US] Collective Air Defense Is Key to US Credibility - Middle East Institute",
         "[World] Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
         "[World] What's at stake as Trump and Xi meet for the fourth time this year?",
+        "[World] Russia and Ukraine to swap 3,000 prisoners in largest exchange of war",
         "[World] Hope and anguish as Indian miners remain trapped since Sunday",
-        "[World] Venezuela pardons more than 1,000 people detained over political protests",
+        "[CNBC_Economy] Wholesale prices fell 0.1% in November, but core excluding food and energy rose 0.4%",
         "[CNBC_Economy] China's economy shows continued weakness in November as key economic indicators disappoint",
         "[CNBC_Economy] India\u2019s retail inflation jumps to 6.17% in November, undershooting forecasts",
-        "[CNBC_Economy] Last-minute revelation in Lisa Cook hearing: There\u2019s no DOJ case against her",
-        "[CNBC_Economy] Fed's Warsh may not be able to avoid the Cook case much longer"
+        "[CNBC_Economy] Last-minute revelation in Lisa Cook hearing: There\u2019s no DOJ case against her"
       ],
       "news_sentiment": 0.0,
       "notes": [
-        "US10Y 4.86% (-0.14pp 5d)",
+        "US10Y 4.87% (-0.13pp 5d)",
         "Dollar +1.2% 5d",
         "Oil $77 (-10% 20d)",
-        "VIX 23.4",
+        "VIX 23.5",
         "Nasdaq -2.2% 5d",
         "Fear&Greed 5"
       ],
@@ -66,9 +66,9 @@
         "dollar strengthening",
         "extreme retail fear (contrarian whale accumulation zone)"
       ],
-      "total": -1
+      "total": 0
     },
-    "fetched_utc": "2026-12-15T13:05:31.348140+00:00",
+    "fetched_utc": "2026-12-15T14:05:34.484973+00:00",
     "ok": true
   },
   "paused_until": "2026-12-13T10:05:29.904674+00:00"
