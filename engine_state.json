@@ -31,17 +31,17 @@
       "blackout_reason": "",
       "catalysts": [
         "Macro-: rate hike",
-        "Macro-: rate hike"
+        "Macro+: ppi cools"
       ],
       "errors": [
         "FREDcsv T10YIE: ReadTimeout HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed "
       ],
       "fear_greed": 5,
       "headlines": [
-        "[Macro_CPI_PPI] Hotter-than-expected wholesale inflation keeps Fed rate hike in play for January - Yahoo Finance",
-        "[Macro_CPI_PPI] Underlying US Producer Prices Rise as Energy Shock Lingers - Bloomberg.com",
+        "[Macro_CPI_PPI] Underlying US Producer Prices Rise as Energy Shock Lingers - Bloomberg",
         "[Macro_CPI_PPI] Gold rises on bargain hunting; inflation fears keep Fed hike bets alive - Reuters",
         "[Macro_CPI_PPI] New York Federal Reserve president forecasts more rate hikes in 2027 - The Hill",
+        "[Macro_CPI_PPI] US PPI Cools to 5.7% on Biggest Goods Drop Since June, Bitcoin and Gold React First - Yahoo Finance",
         "[Geopolitics_Iran_US] Iran Update, December 14, 2026 - Institute for the Study of War",
         "[Geopolitics_Iran_US] What\u2019s next for the U.S. in the Gulf? - Defense Priorities",
         "[Geopolitics_Iran_US] Cardinal Parolin expresses pope\u2019s concerns for Middle East in call with Iran president - OSV News",
@@ -55,7 +55,7 @@
         "[CNBC_Economy] China's economy shows continued weakness in November as key economic indicators disappoint",
         "[CNBC_Economy] India\u2019s retail inflation jumps to 6.17% in November, undershooting forecasts"
       ],
-      "news_sentiment": -0.96,
+      "news_sentiment": 0.0,
       "notes": [
         "US10Y 4.84% (-0.17pp 5d)",
         "Dollar +1.0% 5d",
@@ -63,20 +63,19 @@
         "VIX 25.4",
         "Nasdaq -3.8% 5d",
         "Fear&Greed 5",
-        "News: Macro-: rate hike, Macro-: rate hike"
+        "News: Macro-: rate hike, Macro+: ppi cools"
       ],
-      "risk": -1,
+      "risk": 0,
       "story": [
         "yields falling -> easier money",
         "dollar strengthening",
         "fear gauge (VIX) elevated",
         "US tech stocks falling",
-        "extreme retail fear (contrarian whale accumulation zone)",
-        "inflation/Fed headlines hawkish (CPI/PPI/rates pressure)"
+        "extreme retail fear (contrarian whale accumulation zone)"
       ],
-      "total": -2
+      "total": -1
     },
-    "fetched_utc": "2026-12-15T22:05:36.648378+00:00",
+    "fetched_utc": "2026-12-15T23:05:40.190294+00:00",
     "ok": true
   },
   "paused_until": "2026-12-13T10:05:29.904674+00:00"
