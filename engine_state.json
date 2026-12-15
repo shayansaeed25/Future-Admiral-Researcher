@@ -12,7 +12,7 @@
     "ATOM-USDT": 1795075200000,
     "BCH-USDT": 1797346800000,
     "BNB-USDT": 1797343200000,
-    "BTC-USDT": 1796972400000,
+    "BTC-USDT": 1797368400000,
     "DOT-USDT": 1795305600000,
     "ETH-USDT": 1795842000000,
     "LINK-USDT": 1794880800000,
@@ -30,6 +30,7 @@
       "blackout": false,
       "blackout_reason": "",
       "catalysts": [
+        "Macro-: rate hike",
         "Macro-: rate hike"
       ],
       "errors": [
@@ -38,13 +39,13 @@
       "fear_greed": 5,
       "headlines": [
         "[Macro_CPI_PPI] Hotter-than-expected wholesale inflation keeps Fed rate hike in play for January - Yahoo Finance",
-        "[Macro_CPI_PPI] Gold rises on bargain hunting; inflation fears keep Fed hike bets alive - Reuters",
         "[Macro_CPI_PPI] Underlying US Producer Prices Rise as Energy Shock Lingers - Bloomberg.com",
-        "[Macro_CPI_PPI] Federal Reserve raises rates again, with 2 more hikes expected in 2027 - ABC News - Breaking News, Latest News and Videos",
+        "[Macro_CPI_PPI] Gold rises on bargain hunting; inflation fears keep Fed hike bets alive - Reuters",
+        "[Macro_CPI_PPI] New York Federal Reserve president forecasts more rate hikes in 2027 - The Hill",
         "[Geopolitics_Iran_US] Iran Update, December 14, 2026 - Institute for the Study of War",
         "[Geopolitics_Iran_US] What\u2019s next for the U.S. in the Gulf? - Defense Priorities",
-        "[Geopolitics_Iran_US] How the U.S. Economic War Broke Iran\u2019s Once-Praised Health System - The New York Times",
         "[Geopolitics_Iran_US] Cardinal Parolin expresses pope\u2019s concerns for Middle East in call with Iran president - OSV News",
+        "[Geopolitics_Iran_US] Washington Policy Weekly: Congress Fails to Restrict Iran War Funding, Strips US-Israel Military Integration Provisions from NDAA - Arab Center Washington DC",
         "[World] Russia and Ukraine begin largest prisoner exchange of the war",
         "[World] Trump agrees to answer questions under oath in BBC defamation lawsuit",
         "[World] Oklahoma town reels after police force quits following violent traffic stop",
@@ -54,27 +55,28 @@
         "[CNBC_Economy] China's economy shows continued weakness in November as key economic indicators disappoint",
         "[CNBC_Economy] India\u2019s retail inflation jumps to 6.17% in November, undershooting forecasts"
       ],
-      "news_sentiment": -0.48,
+      "news_sentiment": -0.96,
       "notes": [
         "US10Y 4.84% (-0.17pp 5d)",
         "Dollar +1.0% 5d",
         "Oil $76 (-11% 20d)",
-        "VIX 25.0",
+        "VIX 25.4",
         "Nasdaq -3.8% 5d",
         "Fear&Greed 5",
-        "News: Macro-: rate hike"
+        "News: Macro-: rate hike, Macro-: rate hike"
       ],
-      "risk": 0,
+      "risk": -1,
       "story": [
         "yields falling -> easier money",
         "dollar strengthening",
+        "fear gauge (VIX) elevated",
         "US tech stocks falling",
         "extreme retail fear (contrarian whale accumulation zone)",
         "inflation/Fed headlines hawkish (CPI/PPI/rates pressure)"
       ],
-      "total": -1
+      "total": -2
     },
-    "fetched_utc": "2026-12-15T21:05:37.179692+00:00",
+    "fetched_utc": "2026-12-15T22:05:36.648378+00:00",
     "ok": true
   },
   "paused_until": "2026-12-13T10:05:29.904674+00:00"
