@@ -3,9 +3,9 @@
     "BNB-USDT": "2026-12-13T16:05:29.904674+00:00",
     "SOL-USDT": "2026-12-13T09:05:28.471082+00:00"
   },
-  "last_briefing_slot": "2026-12-15-0",
+  "last_briefing_slot": "2026-12-15-1",
   "last_feed_alert_utc": "",
-  "last_heartbeat_date": "2026-12-14",
+  "last_heartbeat_date": "2026-12-15",
   "last_signal_candle_ts": {
     "ADA-USDT": 1796036400000,
     "APT-USDT": 1794988800000,
@@ -38,18 +38,18 @@
       ],
       "fear_greed": 5,
       "headlines": [
-        "[Macro_CPI_PPI] Gold falls on dollar strength, higher energy prices stir hawkish Fed bets - Reuters",
         "[Macro_CPI_PPI] Federal Reserve raises rates again, with 2 more hikes expected in 2027 - ABC News - Breaking News, Latest News and Videos",
         "[Macro_CPI_PPI] Trump\u2019s False, Unsupported Claims About Interest Rates - FactCheck.org",
         "[Macro_CPI_PPI] US Federal Reserve raises interest rates in final meeting of the year - Al Jazeera",
+        "[Macro_CPI_PPI] Gold falls on dollar strength, higher energy prices stir hawkish Fed bets - Reuters",
         "[Geopolitics_Iran_US] What\u2019s next for the U.S. in the Gulf? - Defense Priorities",
         "[Geopolitics_Iran_US] Washington Policy Weekly: Congress Fails to Restrict Iran War Funding, Strips US-Israel Military Integration Provisions from NDAA - Arab Center Washington DC",
         "[Geopolitics_Iran_US] Collective Air Defense Is Key to US Credibility - Middle East Institute",
         "[Geopolitics_Iran_US] Iran Update, December 13, 2026 - Institute for the Study of War",
         "[World] Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now'",
-        "[World] China earthquake kills 61 as rescuers search for survivors in freezing weather",
+        "[World] Guterres laments deepening conflict and division in farewell to United Nations",
+        "[World] First major redesign of euro banknotes revealed",
         "[World] Israel's new cabinet approves inquiry into 7 October 2023 attack",
-        "[World] In the absence of answers, rumours swirl over deadly Serbian explosion",
         "[CNBC_Economy] China's economy shows continued weakness in November as key economic indicators disappoint",
         "[CNBC_Economy] India\u2019s retail inflation jumps to 6.17% in November, undershooting forecasts",
         "[CNBC_Economy] Last-minute revelation in Lisa Cook hearing: There\u2019s no DOJ case against her",
@@ -59,7 +59,7 @@
       "notes": [
         "US10Y 4.86% (-0.14pp 5d)",
         "Dollar +1.2% 5d",
-        "Oil $78 (-10% 20d)",
+        "Oil $77 (-10% 20d)",
         "VIX 24.6",
         "Nasdaq -2.2% 5d",
         "Fear&Greed 5",
@@ -74,7 +74,7 @@
       ],
       "total": -2
     },
-    "fetched_utc": "2026-12-15T03:05:28.637605+00:00",
+    "fetched_utc": "2026-12-15T04:05:31.869000+00:00",
     "ok": true
   },
   "paused_until": "2026-12-13T10:05:29.904674+00:00"
