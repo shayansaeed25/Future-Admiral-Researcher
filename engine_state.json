@@ -38,10 +38,10 @@
       ],
       "fear_greed": 5,
       "headlines": [
+        "[Macro_CPI_PPI] Gold falls on dollar strength, higher energy prices stir hawkish Fed bets - Reuters",
         "[Macro_CPI_PPI] Federal Reserve raises rates again, with 2 more hikes expected in 2027 - ABC News - Breaking News, Latest News and Videos",
         "[Macro_CPI_PPI] Trump\u2019s False, Unsupported Claims About Interest Rates - FactCheck.org",
         "[Macro_CPI_PPI] US Federal Reserve raises interest rates in final meeting of the year - Al Jazeera",
-        "[Macro_CPI_PPI] Gold falls on dollar strength, higher energy prices stir hawkish Fed bets - Reuters",
         "[Geopolitics_Iran_US] What\u2019s next for the U.S. in the Gulf? - Defense Priorities",
         "[Geopolitics_Iran_US] Washington Policy Weekly: Congress Fails to Restrict Iran War Funding, Strips US-Israel Military Integration Provisions from NDAA - Arab Center Washington DC",
         "[Geopolitics_Iran_US] Collective Air Defense Is Key to US Credibility - Middle East Institute",
@@ -50,16 +50,16 @@
         "[World] China earthquake kills 61 as rescuers search for survivors in freezing weather",
         "[World] Israel's new cabinet approves inquiry into 7 October 2023 attack",
         "[World] In the absence of answers, rumours swirl over deadly Serbian explosion",
+        "[CNBC_Economy] China's economy shows continued weakness in November as key economic indicators disappoint",
         "[CNBC_Economy] India\u2019s retail inflation jumps to 6.17% in November, undershooting forecasts",
         "[CNBC_Economy] Last-minute revelation in Lisa Cook hearing: There\u2019s no DOJ case against her",
-        "[CNBC_Economy] Fed's Warsh may not be able to avoid the Cook case much longer",
-        "[CNBC_Economy] Government stock-trading ban tops voters\u2019 priorities as corruption concerns grip U.S.: CNBC survey"
+        "[CNBC_Economy] Fed's Warsh may not be able to avoid the Cook case much longer"
       ],
       "news_sentiment": -1.0,
       "notes": [
         "US10Y 4.86% (-0.14pp 5d)",
         "Dollar +1.2% 5d",
-        "Oil $78 (-9% 20d)",
+        "Oil $78 (-10% 20d)",
         "VIX 24.6",
         "Nasdaq -2.2% 5d",
         "Fear&Greed 5",
@@ -74,7 +74,7 @@
       ],
       "total": -2
     },
-    "fetched_utc": "2026-12-15T02:05:30.628804+00:00",
+    "fetched_utc": "2026-12-15T03:05:28.637605+00:00",
     "ok": true
   },
   "paused_until": "2026-12-13T10:05:29.904674+00:00"
