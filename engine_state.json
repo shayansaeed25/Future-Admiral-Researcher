@@ -37,18 +37,18 @@
       ],
       "fear_greed": 5,
       "headlines": [
-        "[Macro_CPI_PPI] Gold pares gains as inflation fears keep Fed hike bets alive - Reuters",
         "[Macro_CPI_PPI] Hotter-than-expected wholesale inflation keeps Fed rate hike in play for January - Yahoo Finance",
+        "[Macro_CPI_PPI] Gold pares gains as inflation fears keep Fed hike bets alive - Reuters",
         "[Macro_CPI_PPI] Key Gauge of US Producer Prices Advances at Firm Pace - Bloomberg",
-        "[Macro_CPI_PPI] The Federal Reserve Just Raised Rates For the Second Time in 2026, and It Expects 2 More Hikes in 2027. Here\u2019s What History Says Happens Next. - The Motley Fool",
+        "[Macro_CPI_PPI] Federal Reserve raises rates again, with 2 more hikes expected in 2027 - ABC News - Breaking News, Latest News and Videos",
         "[Geopolitics_Iran_US] Iran Update, December 14, 2026 - Institute for the Study of War",
         "[Geopolitics_Iran_US] What\u2019s next for the U.S. in the Gulf? - Defense Priorities",
+        "[Geopolitics_Iran_US] Exclusive | How a Bungled Attack on a U.K. Air Base Signaled a New Phase in Iran\u2019s Covert War - WSJ",
         "[Geopolitics_Iran_US] Washington Policy Weekly: Congress Fails to Restrict Iran War Funding, Strips US-Israel Military Integration Provisions from NDAA - Arab Center Washington DC",
-        "[Geopolitics_Iran_US] Collective Air Defense Is Key to US Credibility - Middle East Institute",
         "[World] Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
         "[World] What's at stake as Trump and Xi meet for the fourth time this year?",
         "[World] Russia and Ukraine begin largest prisoner exchange of the war",
-        "[World] Hope and anguish as Indian miners remain trapped since Sunday",
+        "[World] Oklahoma town reels after police force quits following violent traffic stop",
         "[CNBC_Economy] The economy isn't doing Main Street many favors",
         "[CNBC_Economy] Wholesale prices fell 0.1% in November, but core excluding food and energy rose 0.4%",
         "[CNBC_Economy] China's economy shows continued weakness in November as key economic indicators disappoint",
@@ -56,24 +56,23 @@
       ],
       "news_sentiment": -0.48,
       "notes": [
-        "US10Y 4.86% (-0.14pp 5d)",
-        "Dollar +1.1% 5d",
-        "Oil $76 (-11% 20d)",
-        "VIX 25.1",
-        "Nasdaq -3.0% 5d",
+        "US10Y 4.86% (-0.15pp 5d)",
+        "Dollar +1.0% 5d",
+        "Oil $76 (-12% 20d)",
+        "VIX 24.9",
+        "Nasdaq -2.8% 5d",
         "Fear&Greed 5",
         "News: Macro-: rate hike"
       ],
-      "risk": -1,
+      "risk": 0,
       "story": [
         "dollar strengthening",
-        "fear gauge (VIX) elevated",
         "extreme retail fear (contrarian whale accumulation zone)",
         "inflation/Fed headlines hawkish (CPI/PPI/rates pressure)"
       ],
-      "total": -2
+      "total": -1
     },
-    "fetched_utc": "2026-12-15T16:05:30.972892+00:00",
+    "fetched_utc": "2026-12-15T17:05:37.127110+00:00",
     "ok": true
   },
   "paused_until": "2026-12-13T10:05:29.904674+00:00"
