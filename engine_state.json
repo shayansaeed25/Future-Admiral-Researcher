@@ -2,7 +2,7 @@
   "cooldown": {
     "BNB-USDT": "2026-12-16T07:05:35.336932+00:00"
   },
-  "last_briefing_slot": "2026-12-16-1",
+  "last_briefing_slot": "2026-12-16-2",
   "last_feed_alert_utc": "",
   "last_heartbeat_date": "2026-12-16",
   "last_signal_candle_ts": {
@@ -37,8 +37,8 @@
       "headlines": [
         "[Macro_CPI_PPI] The Federal Reserve Keeps Hiking Interest Rates: Will It Crash the Stock Market? - The Motley Fool",
         "[Macro_CPI_PPI] Underlying US Producer Prices Rise as Energy Shock Lingers - Bloomberg",
-        "[Macro_CPI_PPI] US monthly producer prices ease; underlying trend firmer - Reuters",
         "[Macro_CPI_PPI] The Federal Reserve\u2019s Christopher Waller on where interest rates are headed in 2027 - Atlantic Council",
+        "[Macro_CPI_PPI] US monthly producer prices ease; underlying trend firmer - Reuters",
         "[Geopolitics_Iran_US] Iran Update, December 13, 2026 - Institute for the Study of War",
         "[Geopolitics_Iran_US] Middle East latest: Drone hits oil tanker in Iraqi waters - The National",
         "[Geopolitics_Iran_US] Cardinal Parolin expresses pope\u2019s concerns for Middle East in call with Iran president - OSV News",
@@ -55,8 +55,8 @@
       "news_sentiment": 0.0,
       "notes": [
         "US10Y 4.86% (-0.14pp 5d)",
-        "Dollar +1.2% 5d",
-        "Oil $76 (-11% 20d)",
+        "Dollar +1.3% 5d",
+        "Oil $77 (-11% 20d)",
         "VIX 24.6",
         "Nasdaq -2.2% 5d",
         "Fear&Greed 6"
@@ -68,7 +68,7 @@
       ],
       "total": 0
     },
-    "fetched_utc": "2026-12-16T07:05:44.684830+00:00",
+    "fetched_utc": "2026-12-16T08:05:35.264168+00:00",
     "ok": true
   },
   "paused_until": "2026-12-13T10:05:29.904674+00:00"
