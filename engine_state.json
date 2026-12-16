@@ -30,22 +30,21 @@
       "blackout": false,
       "blackout_reason": "",
       "catalysts": [
-        "Macro-: sticky inflation",
-        "Macro-: rate hike"
+        "Macro-: sticky inflation"
       ],
       "errors": [
         "FREDcsv T10YIE: ReadTimeout HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed "
       ],
       "fear_greed": 6,
       "headlines": [
-        "[Macro_CPI_PPI] Gold falls on firm dollar as sticky inflation keeps interest rates in focus - Reuters",
-        "[Macro_CPI_PPI] The Federal Reserve Keeps Hiking Interest Rates: Will It Crash the Stock Market? - The Motley Fool",
+        "[Macro_CPI_PPI] Gold falls on firm dollar as sticky inflation keeps interest rates in focus - CNBC",
+        "[Macro_CPI_PPI] Gold dips to two-week low as dollar, yields rise; Fed hike concerns loom - Reuters",
         "[Macro_CPI_PPI] The Federal Reserve\u2019s Christopher Waller on where interest rates are headed in 2027 - Atlantic Council",
-        "[Macro_CPI_PPI] PPI: Hotter-than-expected wholesale inflation keeps Fed rate hike in play for January - Yahoo Finance",
-        "[Geopolitics_Iran_US] Iran says it has begun to break the US naval blockade: What are its options? - Al Jazeera",
-        "[Geopolitics_Iran_US] Iran orders military to 'neutralize' US blockade, warns it can seize US warplanes - Fox News",
-        "[Geopolitics_Iran_US] Iran threatens to break US blockade, Trump defends military action - Iran International",
-        "[Geopolitics_Iran_US] Iran threatens US over blockade, warns Israel against attack - The Arab Weekly",
+        "[Macro_CPI_PPI] The Federal Reserve Keeps Hiking Interest Rates: Will It Crash the Stock Market? - The Motley Fool",
+        "[Geopolitics_Iran_US] Iran Update, December 13, 2026 - Institute for the Study of War",
+        "[Geopolitics_Iran_US] US Rejects Japan Bid to Build More Patriot Missiles as Iran War Drains Stocks - Military.com",
+        "[Geopolitics_Iran_US] Brazilian president accuses US of becoming a \u2018safe haven for criminals\u2019, calls on Washington to end Iran war - Middle East Monitor",
+        "[Geopolitics_Iran_US] Rich in Gas but Short on Power, a Battered Iran Faces a Winter Crisis - The New York Times",
         "[World] Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
         "[World] G20 exposes rifts between Trump and allies on Russia",
         "[World] US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
@@ -55,15 +54,15 @@
         "[CNBC_Economy] Wholesale prices fell 0.1% in November, but core excluding food and energy rose 0.4%",
         "[CNBC_Economy] China's economy shows continued weakness in November as key economic indicators disappoint"
       ],
-      "news_sentiment": -0.96,
+      "news_sentiment": -0.48,
       "notes": [
-        "US10Y 4.88% (-0.06pp 5d)",
+        "US10Y 4.85% (-0.09pp 5d)",
         "Dollar +1.5% 5d",
-        "Oil $78 (-9% 20d)",
-        "VIX 24.4",
-        "Nasdaq -3.8% 5d",
+        "Oil $78 (-10% 20d)",
+        "VIX 25.0",
+        "Nasdaq -3.4% 5d",
         "Fear&Greed 6",
-        "News: Macro-: sticky inflation, Macro-: rate hike"
+        "News: Macro-: sticky inflation"
       ],
       "risk": -1,
       "story": [
@@ -74,7 +73,7 @@
       ],
       "total": -3
     },
-    "fetched_utc": "2026-12-16T14:05:39.195009+00:00",
+    "fetched_utc": "2026-12-16T15:05:37.466439+00:00",
     "ok": true
   },
   "paused_until": "2026-12-13T10:05:29.904674+00:00"
