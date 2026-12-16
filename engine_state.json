@@ -43,12 +43,12 @@
         "[Macro_CPI_PPI] The Federal Reserve Keeps Hiking Interest Rates: Will It Crash the Stock Market? - The Motley Fool",
         "[Geopolitics_Iran_US] Iran Update, December 13, 2026 - Institute for the Study of War",
         "[Geopolitics_Iran_US] US Rejects Japan Bid to Build More Patriot Missiles as Iran War Drains Stocks - Military.com",
-        "[Geopolitics_Iran_US] Trump After G20: US 'Knocked Out' Iran Nuclear Capability, Suggests War with Tehran Has Ended, Praises Eisenkot - CBN.com",
-        "[Geopolitics_Iran_US] Brazilian president accuses US of becoming a \u2018safe haven for criminals\u2019, calls on Washington to end Iran war - Middle East Monitor",
-        "[World] Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
-        "[World] US Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
+        "[Geopolitics_Iran_US] The risks of 'no war, no peace' between Washington and Tehran - The New Arab",
+        "[Geopolitics_Iran_US] Iran threatens offensive operations if US continues naval blockade - Anadolu Ajans\u0131",
         "[World] US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
+        "[World] US Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
         "[World] Two UN peacekeepers killed by Israeli artillery fire in southern Syria, Guterres says",
+        "[World] France's National Rally criticised over plan to attend tribute to Auschwitz survivor",
         "[CNBC_Economy] Japan exports growth in November sharply misses estimates, imports overshoot expectations",
         "[CNBC_Economy] The economy isn't doing Main Street many favors",
         "[CNBC_Economy] Wholesale prices fell 0.1% in November, but core excluding food and energy rose 0.4%",
@@ -56,10 +56,10 @@
       ],
       "news_sentiment": -0.48,
       "notes": [
-        "US10Y 4.88% (-0.06pp 5d)",
-        "Dollar +1.8% 5d",
+        "US10Y 4.91% (-0.03pp 5d)",
+        "Dollar +1.9% 5d",
         "Oil $78 (-9% 20d)",
-        "VIX 24.5",
+        "VIX 23.9",
         "Nasdaq -3.3% 5d",
         "Fear&Greed 6",
         "News: Macro-: sticky inflation"
@@ -73,7 +73,7 @@
       ],
       "total": -3
     },
-    "fetched_utc": "2026-12-16T17:05:40.011387+00:00",
+    "fetched_utc": "2026-12-16T18:05:38.859113+00:00",
     "ok": true
   },
   "paused_until": "2026-12-13T10:05:29.904674+00:00"
