@@ -43,11 +43,11 @@
         "[Macro_CPI_PPI] The Federal Reserve Keeps Hiking Interest Rates: Will It Crash the Stock Market? - The Motley Fool",
         "[Geopolitics_Iran_US] Iran Update, December 13, 2026 - Institute for the Study of War",
         "[Geopolitics_Iran_US] US Rejects Japan Bid to Build More Patriot Missiles as Iran War Drains Stocks - Military.com",
+        "[Geopolitics_Iran_US] Brazilian president accuses US of becoming a \u2018safe haven for criminals\u2019, calls on Washington to end Iran war - Middle East Monitor",
         "[Geopolitics_Iran_US] The risks of 'no war, no peace' between Washington and Tehran - The New Arab",
-        "[Geopolitics_Iran_US] Iran threatens offensive operations if US continues naval blockade - Anadolu Ajans\u0131",
+        "[World] Two UN peacekeepers killed by Israeli artillery in southern Syria, Guterres says",
         "[World] US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
         "[World] US Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
-        "[World] Two UN peacekeepers killed by Israeli artillery fire in southern Syria, Guterres says",
         "[World] France's National Rally criticised over plan to attend tribute to Auschwitz survivor",
         "[CNBC_Economy] Japan exports growth in November sharply misses estimates, imports overshoot expectations",
         "[CNBC_Economy] The economy isn't doing Main Street many favors",
@@ -56,24 +56,23 @@
       ],
       "news_sentiment": -0.48,
       "notes": [
-        "US10Y 4.91% (-0.03pp 5d)",
+        "US10Y 4.90% (-0.04pp 5d)",
         "Dollar +1.9% 5d",
         "Oil $78 (-9% 20d)",
-        "VIX 23.9",
-        "Nasdaq -3.3% 5d",
+        "VIX 23.5",
+        "Nasdaq -2.5% 5d",
         "Fear&Greed 6",
         "News: Macro-: sticky inflation"
       ],
       "risk": -1,
       "story": [
         "dollar strengthening",
-        "US tech stocks falling",
         "extreme retail fear (contrarian whale accumulation zone)",
         "inflation/Fed headlines hawkish (CPI/PPI/rates pressure)"
       ],
-      "total": -3
+      "total": -2
     },
-    "fetched_utc": "2026-12-16T18:05:38.859113+00:00",
+    "fetched_utc": "2026-12-16T19:05:30.132262+00:00",
     "ok": true
   },
   "paused_until": "2026-12-13T10:05:29.904674+00:00"
