@@ -2,7 +2,7 @@
   "cooldown": {
     "BNB-USDT": "2026-12-16T07:05:35.336932+00:00"
   },
-  "last_briefing_slot": "2026-12-15-5",
+  "last_briefing_slot": "2026-12-16-0",
   "last_feed_alert_utc": "",
   "last_heartbeat_date": "2026-12-15",
   "last_signal_candle_ts": {
@@ -36,16 +36,12 @@
       "errors": [
         "FREDcsv T10YIE: ReadTimeout HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed "
       ],
-      "fear_greed": 5,
+      "fear_greed": 6,
       "headlines": [
-        "[Macro_CPI_PPI] Underlying US Producer Prices Rise as Energy Shock Lingers - Bloomberg",
         "[Macro_CPI_PPI] Gold rises on bargain hunting; inflation fears keep Fed hike bets alive - Reuters",
+        "[Macro_CPI_PPI] Underlying US Producer Prices Rise as Energy Shock Lingers - Bloomberg",
         "[Macro_CPI_PPI] New York Federal Reserve president forecasts more rate hikes in 2027 - The Hill",
         "[Macro_CPI_PPI] US PPI Cools to 5.7% on Biggest Goods Drop Since June, Bitcoin and Gold React First - Yahoo Finance",
-        "[Geopolitics_Iran_US] Iran Update, December 14, 2026 - Institute for the Study of War",
-        "[Geopolitics_Iran_US] What\u2019s next for the U.S. in the Gulf? - Defense Priorities",
-        "[Geopolitics_Iran_US] Cardinal Parolin expresses pope\u2019s concerns for Middle East in call with Iran president - OSV News",
-        "[Geopolitics_Iran_US] Washington Policy Weekly: Congress Fails to Restrict Iran War Funding, Strips US-Israel Military Integration Provisions from NDAA - Arab Center Washington DC",
         "[World] Russia and Ukraine begin largest prisoner exchange of the war",
         "[World] Trump agrees to answer questions under oath in BBC defamation lawsuit",
         "[World] Oklahoma town reels after police force quits following violent traffic stop",
@@ -53,7 +49,11 @@
         "[CNBC_Economy] The economy isn't doing Main Street many favors",
         "[CNBC_Economy] Wholesale prices fell 0.1% in November, but core excluding food and energy rose 0.4%",
         "[CNBC_Economy] China's economy shows continued weakness in November as key economic indicators disappoint",
-        "[CNBC_Economy] India\u2019s retail inflation jumps to 6.17% in November, undershooting forecasts"
+        "[CNBC_Economy] India\u2019s retail inflation jumps to 6.17% in November, undershooting forecasts",
+        "[Cointelegraph] Here\u2019s what happened in crypto today",
+        "[Cointelegraph] Bitcoin dormant for 15 years moves at record pace: Galaxy",
+        "[Cointelegraph] WisdomTree secures SEC relief for tokenized ETF shares",
+        "[Cointelegraph] Aave proposal seeks to scale back token borrowing as risks outweigh revenue"
       ],
       "news_sentiment": 0.0,
       "notes": [
@@ -62,7 +62,7 @@
         "Oil $76 (-11% 20d)",
         "VIX 25.4",
         "Nasdaq -3.8% 5d",
-        "Fear&Greed 5",
+        "Fear&Greed 6",
         "News: Macro-: rate hike, Macro+: ppi cools"
       ],
       "risk": 0,
@@ -75,7 +75,7 @@
       ],
       "total": -1
     },
-    "fetched_utc": "2026-12-15T23:05:40.190294+00:00",
+    "fetched_utc": "2026-12-16T00:05:52.193235+00:00",
     "ok": true
   },
   "paused_until": "2026-12-13T10:05:29.904674+00:00"
