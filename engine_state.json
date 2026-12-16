@@ -29,20 +29,22 @@
     "data": {
       "blackout": false,
       "blackout_reason": "",
-      "catalysts": [],
+      "catalysts": [
+        "Macro-: sticky inflation"
+      ],
       "errors": [
         "FREDcsv T10YIE: ReadTimeout HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed "
       ],
       "fear_greed": 6,
       "headlines": [
-        "[Macro_CPI_PPI] The Federal Reserve\u2019s Christopher Waller on where interest rates are headed in 2027 - Atlantic Council",
+        "[Macro_CPI_PPI] Gold falls on firm dollar as sticky inflation keeps Fed hikes in focus - Reuters",
         "[Macro_CPI_PPI] The Federal Reserve Keeps Hiking Interest Rates: Will It Crash the Stock Market? - The Motley Fool",
+        "[Macro_CPI_PPI] The Federal Reserve\u2019s Christopher Waller on where interest rates are headed in 2027 - Atlantic Council",
         "[Macro_CPI_PPI] Underlying US Producer Prices Rise as Energy Shock Lingers - Bloomberg.com",
-        "[Macro_CPI_PPI] Federal Reserve raises interest rates for the 1st time since 2023 - ABC News - Breaking News, Latest News and Videos",
         "[Geopolitics_Iran_US] Iran Update, December 13, 2026 - Institute for the Study of War",
         "[Geopolitics_Iran_US] Brazilian president accuses US of becoming a \u2018safe haven for criminals\u2019, calls on Washington to end Iran war - Middle East Monitor",
-        "[Geopolitics_Iran_US] US Rejects Japan Bid to Build More Patriot Missiles in Japan as Iran War Drains Global Interceptor Stockpiles - Military.com",
-        "[Geopolitics_Iran_US] Cardinal Parolin expresses pope\u2019s concerns for Middle East in call with Iran president - OSV News",
+        "[Geopolitics_Iran_US] US Rejects Japan Bid to Build More Patriot Missiles as Iran War Drains Stocks - Military.com",
+        "[Geopolitics_Iran_US] Rich in Gas but Short on Power, a Battered Iran Faces a Winter Crisis - The New York Times",
         "[World] Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
         "[World] G20 exposes rifts between Trump and allies on Russia",
         "[World] Russia and Ukraine begin largest prisoner exchange of the war",
@@ -52,23 +54,25 @@
         "[CNBC_Economy] Wholesale prices fell 0.1% in November, but core excluding food and energy rose 0.4%",
         "[CNBC_Economy] China's economy shows continued weakness in November as key economic indicators disappoint"
       ],
-      "news_sentiment": 0.0,
+      "news_sentiment": -0.48,
       "notes": [
         "US10Y 4.86% (-0.14pp 5d)",
-        "Dollar +1.4% 5d",
+        "Dollar +1.5% 5d",
         "Oil $77 (-11% 20d)",
-        "VIX 24.2",
+        "VIX 24.6",
         "Nasdaq -2.2% 5d",
-        "Fear&Greed 6"
+        "Fear&Greed 6",
+        "News: Macro-: sticky inflation"
       ],
       "risk": 0,
       "story": [
         "dollar strengthening",
-        "extreme retail fear (contrarian whale accumulation zone)"
+        "extreme retail fear (contrarian whale accumulation zone)",
+        "inflation/Fed headlines hawkish (CPI/PPI/rates pressure)"
       ],
-      "total": 0
+      "total": -1
     },
-    "fetched_utc": "2026-12-16T10:05:40.244134+00:00",
+    "fetched_utc": "2026-12-16T11:05:37.354998+00:00",
     "ok": true
   },
   "paused_until": "2026-12-13T10:05:29.904674+00:00"
