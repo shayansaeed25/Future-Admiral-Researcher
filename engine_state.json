@@ -2,7 +2,7 @@
   "cooldown": {
     "BNB-USDT": "2026-12-16T07:05:35.336932+00:00"
   },
-  "last_briefing_slot": "2026-12-16-2",
+  "last_briefing_slot": "2026-12-16-3",
   "last_feed_alert_utc": "",
   "last_heartbeat_date": "2026-12-16",
   "last_signal_candle_ts": {
@@ -37,18 +37,18 @@
       ],
       "fear_greed": 6,
       "headlines": [
-        "[Macro_CPI_PPI] Gold falls on firm dollar as sticky inflation keeps Fed hikes in focus - Reuters",
+        "[Macro_CPI_PPI] Gold falls on firm dollar as sticky inflation keeps interest rates in focus - Reuters",
+        "[Macro_CPI_PPI] Higher Interest Rates Would Tighten Financial Conditions. The Economy Can Handle It. - Barron's",
         "[Macro_CPI_PPI] The Federal Reserve Keeps Hiking Interest Rates: Will It Crash the Stock Market? - The Motley Fool",
-        "[Macro_CPI_PPI] The Federal Reserve\u2019s Christopher Waller on where interest rates are headed in 2027 - Atlantic Council",
-        "[Macro_CPI_PPI] Underlying US Producer Prices Rise as Energy Shock Lingers - Bloomberg.com",
-        "[Geopolitics_Iran_US] Iran Update, December 13, 2026 - Institute for the Study of War",
-        "[Geopolitics_Iran_US] Brazilian president accuses US of becoming a \u2018safe haven for criminals\u2019, calls on Washington to end Iran war - Middle East Monitor",
-        "[Geopolitics_Iran_US] US Rejects Japan Bid to Build More Patriot Missiles as Iran War Drains Stocks - Military.com",
-        "[Geopolitics_Iran_US] Rich in Gas but Short on Power, a Battered Iran Faces a Winter Crisis - The New York Times",
+        "[Macro_CPI_PPI] Despite negative November CPI, Bank of Israel unlikely to cut rates in January - The Jerusalem Post",
+        "[Geopolitics_Iran_US] Iran war live: \u2018Preemptive operations against US vessels\u2019 threatened - Al Jazeera",
+        "[Geopolitics_Iran_US] Iran orders military to 'neutralize' US blockade, warns it can seize US warplanes - Fox News",
+        "[Geopolitics_Iran_US] Iran threatens US warships as it says blockade-breaking has begun - Euronews",
+        "[Geopolitics_Iran_US] Iran threatens US over blockade, warns Israel against attack - The Arab Weekly",
         "[World] Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
         "[World] G20 exposes rifts between Trump and allies on Russia",
+        "[World] US envoys Kushner and Witkoff attend Russia-Ukraine prisoner swap",
         "[World] Russia and Ukraine begin largest prisoner exchange of the war",
-        "[World] Point at which humans can no longer keep pace with AI has begun, Anthropic says",
         "[CNBC_Economy] Japan exports growth in November sharply misses estimates, imports overshoot expectations",
         "[CNBC_Economy] The economy isn't doing Main Street many favors",
         "[CNBC_Economy] Wholesale prices fell 0.1% in November, but core excluding food and energy rose 0.4%",
@@ -58,7 +58,7 @@
       "notes": [
         "US10Y 4.86% (-0.14pp 5d)",
         "Dollar +1.5% 5d",
-        "Oil $77 (-11% 20d)",
+        "Oil $77 (-10% 20d)",
         "VIX 24.6",
         "Nasdaq -2.2% 5d",
         "Fear&Greed 6",
@@ -72,7 +72,7 @@
       ],
       "total": -1
     },
-    "fetched_utc": "2026-12-16T11:05:37.354998+00:00",
+    "fetched_utc": "2026-12-16T12:05:36.731995+00:00",
     "ok": true
   },
   "paused_until": "2026-12-13T10:05:29.904674+00:00"
