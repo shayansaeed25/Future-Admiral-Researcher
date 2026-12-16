@@ -35,14 +35,14 @@
       ],
       "fear_greed": 6,
       "headlines": [
-        "[Macro_CPI_PPI] Underlying US Producer Prices Rise as Energy Shock Lingers - Bloomberg",
         "[Macro_CPI_PPI] The Federal Reserve Keeps Hiking Interest Rates: Will It Crash the Stock Market? - The Motley Fool",
-        "[Macro_CPI_PPI] Gold rises on bargain hunting; inflation fears keep Fed hike bets alive - Reuters",
+        "[Macro_CPI_PPI] Underlying US Producer Prices Rise as Energy Shock Lingers - Bloomberg",
+        "[Macro_CPI_PPI] US monthly producer prices ease; underlying trend firmer - Reuters",
         "[Macro_CPI_PPI] The Federal Reserve\u2019s Christopher Waller on where interest rates are headed in 2027 - Atlantic Council",
         "[Geopolitics_Iran_US] Iran Update, December 13, 2026 - Institute for the Study of War",
-        "[Geopolitics_Iran_US] Iran orders military to 'neutralize' US blockade, warns it can seize US warplanes - Fox News",
+        "[Geopolitics_Iran_US] Middle East latest: Drone hits oil tanker in Iraqi waters - The National",
         "[Geopolitics_Iran_US] Cardinal Parolin expresses pope\u2019s concerns for Middle East in call with Iran president - OSV News",
-        "[Geopolitics_Iran_US] Washington Policy Weekly: Congress Fails to Restrict Iran War Funding, Strips US-Israel Military Integration Provisions from NDAA - Arab Center Washington DC",
+        "[Geopolitics_Iran_US] Iran orders military to 'neutralize' US blockade, warns it can seize US warplanes - Fox News",
         "[World] Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
         "[World] G20 exposes rifts between Trump and allies on Russia",
         "[World] Russia and Ukraine begin largest prisoner exchange of the war",
@@ -54,23 +54,21 @@
       ],
       "news_sentiment": 0.0,
       "notes": [
-        "US10Y 4.84% (-0.17pp 5d)",
+        "US10Y 4.86% (-0.14pp 5d)",
         "Dollar +1.2% 5d",
         "Oil $76 (-11% 20d)",
-        "VIX 25.4",
+        "VIX 24.6",
         "Nasdaq -2.2% 5d",
         "Fear&Greed 6"
       ],
       "risk": 0,
       "story": [
-        "yields falling -> easier money",
         "dollar strengthening",
-        "fear gauge (VIX) elevated",
         "extreme retail fear (contrarian whale accumulation zone)"
       ],
       "total": 0
     },
-    "fetched_utc": "2026-12-16T05:05:31.561464+00:00",
+    "fetched_utc": "2026-12-16T06:05:44.078387+00:00",
     "ok": true
   },
   "paused_until": "2026-12-13T10:05:29.904674+00:00"
