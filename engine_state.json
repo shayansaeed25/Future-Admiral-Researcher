@@ -30,32 +30,31 @@
       "blackout": false,
       "blackout_reason": "",
       "catalysts": [
-        "Macro-: rate hike",
-        "Macro+: ppi cools"
+        "Macro-: rate hike"
       ],
       "errors": [
         "FREDcsv T10YIE: ReadTimeout HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed "
       ],
       "fear_greed": 6,
       "headlines": [
-        "[Macro_CPI_PPI] Gold rises on bargain hunting; inflation fears keep Fed hike bets alive - Reuters",
         "[Macro_CPI_PPI] Underlying US Producer Prices Rise as Energy Shock Lingers - Bloomberg",
+        "[Macro_CPI_PPI] Gold rises on bargain hunting; inflation fears keep Fed hike bets alive - Reuters",
         "[Macro_CPI_PPI] New York Federal Reserve president forecasts more rate hikes in 2027 - The Hill",
-        "[Macro_CPI_PPI] US PPI Cools to 5.7% on Biggest Goods Drop Since June, Bitcoin and Gold React First - Yahoo Finance",
+        "[Macro_CPI_PPI] Federal Reserve raises rates again, with 2 more hikes expected in 2027 - ABC News - Breaking News, Latest News and Videos",
+        "[Geopolitics_Iran_US] Iran Update, December 13, 2026 - Institute for the Study of War",
+        "[Geopolitics_Iran_US] Cardinal Parolin expresses pope\u2019s concerns for Middle East in call with Iran president - OSV News",
+        "[Geopolitics_Iran_US] Washington Policy Weekly: Congress Fails to Restrict Iran War Funding, Strips US-Israel Military Integration Provisions from NDAA - Arab Center Washington DC",
+        "[Geopolitics_Iran_US] Iran accuses US envoy of meddling in Lebanon\u2019s affairs - Middle East Eye",
         "[World] Russia and Ukraine begin largest prisoner exchange of the war",
         "[World] Trump agrees to answer questions under oath in BBC defamation lawsuit",
-        "[World] Oklahoma town reels after police force quits following violent traffic stop",
+        "[World] Point at which humans can no longer keep pace with AI has begun, Anthropic says",
         "[World] AfD premier plans office to organise 'remigration' from eastern German state",
+        "[CNBC_Economy] Japan exports growth in November sharply misses estimates, imports overshoot expectations",
         "[CNBC_Economy] The economy isn't doing Main Street many favors",
         "[CNBC_Economy] Wholesale prices fell 0.1% in November, but core excluding food and energy rose 0.4%",
-        "[CNBC_Economy] China's economy shows continued weakness in November as key economic indicators disappoint",
-        "[CNBC_Economy] India\u2019s retail inflation jumps to 6.17% in November, undershooting forecasts",
-        "[Cointelegraph] Here\u2019s what happened in crypto today",
-        "[Cointelegraph] Bitcoin dormant for 15 years moves at record pace: Galaxy",
-        "[Cointelegraph] WisdomTree secures SEC relief for tokenized ETF shares",
-        "[Cointelegraph] Aave proposal seeks to scale back token borrowing as risks outweigh revenue"
+        "[CNBC_Economy] China's economy shows continued weakness in November as key economic indicators disappoint"
       ],
-      "news_sentiment": 0.0,
+      "news_sentiment": -0.48,
       "notes": [
         "US10Y 4.84% (-0.17pp 5d)",
         "Dollar +1.0% 5d",
@@ -63,19 +62,20 @@
         "VIX 25.4",
         "Nasdaq -3.8% 5d",
         "Fear&Greed 6",
-        "News: Macro-: rate hike, Macro+: ppi cools"
+        "News: Macro-: rate hike"
       ],
-      "risk": 0,
+      "risk": -1,
       "story": [
         "yields falling -> easier money",
         "dollar strengthening",
         "fear gauge (VIX) elevated",
         "US tech stocks falling",
-        "extreme retail fear (contrarian whale accumulation zone)"
+        "extreme retail fear (contrarian whale accumulation zone)",
+        "inflation/Fed headlines hawkish (CPI/PPI/rates pressure)"
       ],
-      "total": -1
+      "total": -2
     },
-    "fetched_utc": "2026-12-16T00:05:52.193235+00:00",
+    "fetched_utc": "2026-12-16T01:05:37.863932+00:00",
     "ok": true
   },
   "paused_until": "2026-12-13T10:05:29.904674+00:00"
