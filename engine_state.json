@@ -1,6 +1,6 @@
 {
   "cooldown": {
-    "BNB-USDT": "2026-12-16T07:05:35.336932+00:00"
+    "NEAR-USDT": "2026-12-16T21:05:37.023419+00:00"
   },
   "last_briefing_slot": "2026-12-16-4",
   "last_feed_alert_utc": "",
@@ -24,13 +24,12 @@
     "UNI-USDT": 1796731200000,
     "XRP-USDT": 1794751200000
   },
-  "loss_streak": 1,
+  "loss_streak": 0,
   "macro_cache": {
     "data": {
       "blackout": false,
       "blackout_reason": "",
       "catalysts": [
-        "Geopolitics-: strait of hormuz",
         "Macro-: sticky inflation"
       ],
       "errors": [
@@ -42,40 +41,39 @@
         "[Macro_CPI_PPI] Gold dips to two-week low as dollar, yields rise; Fed hike concerns loom - Reuters",
         "[Macro_CPI_PPI] The Federal Reserve\u2019s Christopher Waller on where interest rates are headed in 2027 - Atlantic Council",
         "[Macro_CPI_PPI] The Federal Reserve Keeps Hiking Interest Rates: Will It Crash the Stock Market? - The Motley Fool",
-        "[Geopolitics_Iran_US] Iran orders military to 'neutralize' US blockade, warns it can seize US warplanes - Fox News",
-        "[Geopolitics_Iran_US] Iran launch operations to break US naval blockade in Strait of Hormuz - The Jerusalem Post",
-        "[Geopolitics_Iran_US] Iran threatens to break US blockade, Trump defends military action - Iran International",
-        "[Geopolitics_Iran_US] Iran threatens US over blockade, warns Israel against attack - The Arab Weekly",
+        "[Geopolitics_Iran_US] Iran Update, December 13, 2026 - Institute for the Study of War",
+        "[Geopolitics_Iran_US] US Rejects Japan Bid to Build More Patriot Missiles as Iran War Drains Stocks - Military.com",
+        "[Geopolitics_Iran_US] Trump After G20: US 'Knocked Out' Iran Nuclear Capability, Suggests War with Tehran Has Ended, Praises Eisenkot - CBN.com",
+        "[Geopolitics_Iran_US] Brazilian president accuses US of becoming a \u2018safe haven for criminals\u2019, calls on Washington to end Iran war - Middle East Monitor",
         "[World] Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
-        "[World] G20 exposes rifts between Trump and allies on Russia",
-        "[World] Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
+        "[World] US Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
         "[World] US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
+        "[World] Two UN peacekeepers killed by Israeli artillery fire in southern Syria, Guterres says",
         "[CNBC_Economy] Japan exports growth in November sharply misses estimates, imports overshoot expectations",
         "[CNBC_Economy] The economy isn't doing Main Street many favors",
         "[CNBC_Economy] Wholesale prices fell 0.1% in November, but core excluding food and energy rose 0.4%",
         "[CNBC_Economy] China's economy shows continued weakness in November as key economic indicators disappoint"
       ],
-      "news_sentiment": -1.0,
+      "news_sentiment": -0.48,
       "notes": [
-        "US10Y 4.87% (-0.07pp 5d)",
-        "Dollar +1.7% 5d",
+        "US10Y 4.88% (-0.06pp 5d)",
+        "Dollar +1.8% 5d",
         "Oil $78 (-9% 20d)",
-        "VIX 24.9",
-        "Nasdaq -4.0% 5d",
+        "VIX 24.5",
+        "Nasdaq -3.3% 5d",
         "Fear&Greed 6",
-        "News: Geopolitics-: strait of hormuz, Macro-: sticky inflation"
+        "News: Macro-: sticky inflation"
       ],
       "risk": -1,
       "story": [
         "dollar strengthening",
         "US tech stocks falling",
         "extreme retail fear (contrarian whale accumulation zone)",
-        "geopolitical tension elevated (US/Iran/conflict headlines)",
         "inflation/Fed headlines hawkish (CPI/PPI/rates pressure)"
       ],
       "total": -3
     },
-    "fetched_utc": "2026-12-16T16:05:48.909619+00:00",
+    "fetched_utc": "2026-12-16T17:05:40.011387+00:00",
     "ok": true
   },
   "paused_until": "2026-12-13T10:05:29.904674+00:00"
