@@ -1,6 +1,6 @@
 {
   "cooldown": {
-    "NEAR-USDT": "2026-12-16T21:05:37.023419+00:00"
+    "BTC-USDT": "2026-12-17T02:05:28.495954+00:00"
   },
   "last_briefing_slot": "2026-12-16-5",
   "last_feed_alert_utc": "",
@@ -13,6 +13,7 @@
     "BCH-USDT": 1797346800000,
     "BNB-USDT": 1797343200000,
     "BTC-USDT": 1797368400000,
+    "DOGE-USDT": 1797454800000,
     "DOT-USDT": 1795305600000,
     "ETH-USDT": 1795842000000,
     "LINK-USDT": 1794880800000,
@@ -22,7 +23,7 @@
     "SOL-USDT": 1797084000000,
     "TRX-USDT": 1796731200000,
     "UNI-USDT": 1796731200000,
-    "XRP-USDT": 1794751200000
+    "XRP-USDT": 1797454800000
   },
   "loss_streak": 0,
   "macro_cache": {
@@ -30,6 +31,7 @@
       "blackout": false,
       "blackout_reason": "",
       "catalysts": [
+        "Geopolitics-: strait of hormuz",
         "Macro+: rate cut",
         "Macro-: rate hike"
       ],
@@ -39,40 +41,41 @@
       "fear_greed": 6,
       "headlines": [
         "[Macro_CPI_PPI] COMMENTARY: Fed rate cuts in 2027 may be extremely under-priced - Reuters",
-        "[Macro_CPI_PPI] PPI: Hotter-than-expected wholesale inflation keeps Fed rate hike in play for January - Yahoo Finance",
         "[Macro_CPI_PPI] The Federal Reserve\u2019s Christopher Waller on where interest rates are headed in 2027 - Atlantic Council",
-        "[Macro_CPI_PPI] The Federal Reserve Keeps Hiking Interest Rates: Will It Crash the Stock Market? - The Motley Fool",
-        "[Geopolitics_Iran_US] Key Questions for the Middle East in 2027 - Middle East Institute",
-        "[Geopolitics_Iran_US] Trump is worse than just a war hawk. He is a \u2018phantom dove\u2019 | Stephen Wertheim - The Guardian",
-        "[Geopolitics_Iran_US] Iran Update, December 13, 2026 - Institute for the Study of War",
-        "[Geopolitics_Iran_US] US Rejects Japan Bid to Build More Patriot Missiles as Iran War Drains Stocks - Military.com",
+        "[Macro_CPI_PPI] PPI: Hotter-than-expected wholesale inflation keeps Fed rate hike in play for January - Yahoo Finance",
+        "[Macro_CPI_PPI] The Federal Reserve Plans to Hike Interest Rates Again. What Does That Mean for the Crypto Market in 2027? - The Motley Fool",
+        "[Geopolitics_Iran_US] Iran orders military to 'neutralize' US blockade, warns it can seize US warplanes - Fox News",
+        "[Geopolitics_Iran_US] Iran launch operations to break US naval blockade in Strait of Hormuz - The Jerusalem Post",
+        "[Geopolitics_Iran_US] Iran threatens to break US blockade, Trump defends military action - Iran International",
+        "[Geopolitics_Iran_US] Iran threatens US over blockade, warns Israel against attack - The Arab Weekly",
         "[World] Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
         "[World] US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
-        "[World] US Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
+        "[World] US Supreme Court to review E Jean Carroll judgement against Trump",
         "[World] France's National Rally criticised over plan to attend tribute to Auschwitz survivor",
         "[CNBC_Economy] Japan exports growth in November sharply misses estimates, imports overshoot expectations",
         "[CNBC_Economy] The economy isn't doing Main Street many favors",
         "[CNBC_Economy] Wholesale prices fell 0.1% in November, but core excluding food and energy rose 0.4%",
         "[CNBC_Economy] China's economy shows continued weakness in November as key economic indicators disappoint"
       ],
-      "news_sentiment": 0.0,
+      "news_sentiment": -0.351,
       "notes": [
         "US10Y 4.89% (-0.04pp 5d)",
         "Dollar +1.9% 5d",
         "Oil $79 (-8% 20d)",
-        "VIX 23.5",
+        "VIX 23.8",
         "Nasdaq -2.6% 5d",
         "Fear&Greed 6",
-        "News: Macro+: rate cut, Macro-: rate hike"
+        "News: Geopolitics-: strait of hormuz, Macro+: rate cut"
       ],
-      "risk": 0,
+      "risk": -1,
       "story": [
         "dollar strengthening",
-        "extreme retail fear (contrarian whale accumulation zone)"
+        "extreme retail fear (contrarian whale accumulation zone)",
+        "geopolitical tension elevated (US/Iran/conflict headlines)"
       ],
-      "total": -1
+      "total": -2
     },
-    "fetched_utc": "2026-12-16T21:05:38.849073+00:00",
+    "fetched_utc": "2026-12-16T22:05:29.555432+00:00",
     "ok": true
   },
   "paused_until": "2026-12-13T10:05:29.904674+00:00"
