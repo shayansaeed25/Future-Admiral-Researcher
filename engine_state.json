@@ -29,21 +29,19 @@
     "data": {
       "blackout": false,
       "blackout_reason": "",
-      "catalysts": [
-        "Macro-: rate hike"
-      ],
+      "catalysts": [],
       "errors": [
         "FREDcsv T10YIE: ReadTimeout HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed "
       ],
       "fear_greed": 6,
       "headlines": [
         "[Macro_CPI_PPI] Underlying US Producer Prices Rise as Energy Shock Lingers - Bloomberg",
+        "[Macro_CPI_PPI] The Federal Reserve Keeps Hiking Interest Rates: Will It Crash the Stock Market? - The Motley Fool",
         "[Macro_CPI_PPI] Gold rises on bargain hunting; inflation fears keep Fed hike bets alive - Reuters",
-        "[Macro_CPI_PPI] New York Federal Reserve president forecasts more rate hikes in 2027 - The Hill",
         "[Macro_CPI_PPI] The Federal Reserve\u2019s Christopher Waller on where interest rates are headed in 2027 - Atlantic Council",
         "[Geopolitics_Iran_US] Iran Update, December 13, 2026 - Institute for the Study of War",
-        "[Geopolitics_Iran_US] Cardinal Parolin expresses pope\u2019s concerns for Middle East in call with Iran president - OSV News",
         "[Geopolitics_Iran_US] Iran orders military to 'neutralize' US blockade, warns it can seize US warplanes - Fox News",
+        "[Geopolitics_Iran_US] Cardinal Parolin expresses pope\u2019s concerns for Middle East in call with Iran president - OSV News",
         "[Geopolitics_Iran_US] Washington Policy Weekly: Congress Fails to Restrict Iran War Funding, Strips US-Israel Military Integration Provisions from NDAA - Arab Center Washington DC",
         "[World] Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
         "[World] G20 exposes rifts between Trump and allies on Russia",
@@ -54,28 +52,25 @@
         "[CNBC_Economy] Wholesale prices fell 0.1% in November, but core excluding food and energy rose 0.4%",
         "[CNBC_Economy] China's economy shows continued weakness in November as key economic indicators disappoint"
       ],
-      "news_sentiment": -0.48,
+      "news_sentiment": 0.0,
       "notes": [
         "US10Y 4.84% (-0.17pp 5d)",
         "Dollar +1.2% 5d",
-        "Oil $77 (-11% 20d)",
+        "Oil $76 (-11% 20d)",
         "VIX 25.4",
-        "Nasdaq -3.8% 5d",
-        "Fear&Greed 6",
-        "News: Macro-: rate hike"
+        "Nasdaq -2.2% 5d",
+        "Fear&Greed 6"
       ],
-      "risk": -1,
+      "risk": 0,
       "story": [
         "yields falling -> easier money",
         "dollar strengthening",
         "fear gauge (VIX) elevated",
-        "US tech stocks falling",
-        "extreme retail fear (contrarian whale accumulation zone)",
-        "inflation/Fed headlines hawkish (CPI/PPI/rates pressure)"
+        "extreme retail fear (contrarian whale accumulation zone)"
       ],
-      "total": -2
+      "total": 0
     },
-    "fetched_utc": "2026-12-16T04:05:42.943360+00:00",
+    "fetched_utc": "2026-12-16T05:05:31.561464+00:00",
     "ok": true
   },
   "paused_until": "2026-12-13T10:05:29.904674+00:00"
