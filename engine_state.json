@@ -43,7 +43,7 @@
         "[Macro_CPI_PPI] Will the Fed raise interest rates this year? Divided economists weigh in - ABC News - Breaking News, Latest News and Videos",
         "[Geopolitics_Iran_US] Iran Update, December 13, 2026 - Institute for the Study of War",
         "[Geopolitics_Iran_US] Cardinal Parolin expresses pope\u2019s concerns for Middle East in call with Iran president - OSV News",
-        "[Geopolitics_Iran_US] Washington Policy Weekly: Congress Fails to Restrict Iran War Funding, Strips US-Israel Military Integration Provisions from NDAA - Arab Center Washington DC",
+        "[Geopolitics_Iran_US] Iran orders military to 'neutralize' US blockade, warns it can seize US warplanes - Fox News",
         "[Geopolitics_Iran_US] US strengthens security at European bases amid expanding Iranian threats \u2013 WSJ - Iran International",
         "[World] G20 exposes rifts between Trump and allies on Russia",
         "[World] Russia and Ukraine begin largest prisoner exchange of the war",
@@ -57,7 +57,7 @@
       "news_sentiment": -0.48,
       "notes": [
         "US10Y 4.84% (-0.17pp 5d)",
-        "Dollar +1.0% 5d",
+        "Dollar +1.2% 5d",
         "Oil $76 (-11% 20d)",
         "VIX 25.4",
         "Nasdaq -3.8% 5d",
@@ -75,7 +75,7 @@
       ],
       "total": -2
     },
-    "fetched_utc": "2026-12-16T02:05:39.156567+00:00",
+    "fetched_utc": "2026-12-16T02:37:57.977135+00:00",
     "ok": true
   },
   "paused_until": "2026-12-13T10:05:29.904674+00:00"
