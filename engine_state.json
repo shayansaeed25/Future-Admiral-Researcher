@@ -2,7 +2,7 @@
   "cooldown": {
     "BTC-USDT": "2026-12-17T02:05:28.495954+00:00"
   },
-  "last_briefing_slot": "2026-12-16-5",
+  "last_briefing_slot": "2026-12-17-0",
   "last_feed_alert_utc": "",
   "last_heartbeat_date": "2026-12-16",
   "last_signal_candle_ts": {
@@ -38,7 +38,7 @@
       "errors": [
         "FREDcsv T10YIE: ReadTimeout HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed "
       ],
-      "fear_greed": 6,
+      "fear_greed": 8,
       "headlines": [
         "[Macro_CPI_PPI] The Federal Reserve Plans to Hike Interest Rates Again. What Does That Mean for the Crypto Market in 2027? - The Motley Fool",
         "[Macro_CPI_PPI] COMMENTARY: Fed rate cuts in 2027 may be extremely under-priced - Reuters",
@@ -64,7 +64,7 @@
         "Oil $79 (-8% 20d)",
         "VIX 23.8",
         "Nasdaq -2.6% 5d",
-        "Fear&Greed 6",
+        "Fear&Greed 8",
         "News: Geopolitics-: strait of hormuz, Macro+: rate cut"
       ],
       "risk": -1,
@@ -75,7 +75,7 @@
       ],
       "total": -2
     },
-    "fetched_utc": "2026-12-16T23:05:43.893556+00:00",
+    "fetched_utc": "2026-12-17T00:05:31.223111+00:00",
     "ok": true
   },
   "paused_until": "2026-12-13T10:05:29.904674+00:00"
