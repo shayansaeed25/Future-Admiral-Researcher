@@ -49,8 +49,8 @@
         "[Macro_CPI_PPI] Fed's Bowman closely watching inflation for clues on next interest rate move - Reuters",
         "[Geopolitics_Iran_US] Iran says it has begun to break the US naval blockade: What are its options? - Al Jazeera",
         "[Geopolitics_Iran_US] Iran orders military to 'neutralize' US blockade, warns it can seize US warplanes - Fox News",
-        "[Geopolitics_Iran_US] Iran threatens US warships as it says blockade-breaking has begun - Euronews.com",
         "[Geopolitics_Iran_US] Iran threatens US over blockade, warns Israel against attack - The Arab Weekly",
+        "[Geopolitics_Iran_US] Middle East conflict: Iran warns of pre-emptive strikes on US vessels as oil tankers targeted off Iraq, Saudi Arabia - Gulf News",
         "[World] Trump vetoes Epstein files bill minutes before deadline",
         "[World] Trump remark that Ukraine doesn't want peace deal 'nonsense', Zelensky says",
         "[World] India and EU sign 'mother of all deals' as Trump reshapes global trade",
@@ -63,9 +63,9 @@
       "news_sentiment": 0.0,
       "notes": [
         "US10Y 4.89% (-0.04pp 5d)",
-        "Dollar +0.5% 5d",
+        "Dollar +0.6% 5d",
         "Oil $79 (-5% 20d)",
-        "VIX 22.2",
+        "VIX 21.9",
         "Nasdaq -2.6% 5d",
         "Fear&Greed 8",
         "News: Geopolitics+: peace deal, Geopolitics+: trade deal"
@@ -78,7 +78,7 @@
       ],
       "total": 0
     },
-    "fetched_utc": "2026-12-17T09:39:47.671348+00:00",
+    "fetched_utc": "2026-12-17T10:05:36.099510+00:00",
     "ok": true
   },
   "paused_until": "2026-12-17T10:05:29.189231+00:00"
