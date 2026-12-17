@@ -4,7 +4,7 @@
     "BTC-USDT": "2026-12-18T00:05:36.057642+00:00",
     "XRP-USDT": "2026-12-17T16:05:29.189231+00:00"
   },
-  "last_briefing_slot": "2026-12-17-3",
+  "last_briefing_slot": "2026-12-17-4",
   "last_feed_alert_utc": "",
   "last_heartbeat_date": "2026-12-17",
   "last_signal_candle_ts": {
@@ -43,13 +43,9 @@
       ],
       "fear_greed": 8,
       "headlines": [
-        "[Macro_CPI_PPI] Federal Reserve raises interest rates for the 1st time since 2023 - ABC News - Breaking News, Latest News and Videos",
-        "[Macro_CPI_PPI] Bank of England holds interest rates at 4%, against expectations - CNBC",
-        "[Macro_CPI_PPI] The Federal Reserve\u2019s Christopher Waller on where interest rates are headed in 2027 - Atlantic Council",
-        "[Macro_CPI_PPI] Trump\u2019s False, Unsupported Claims About Interest Rates - FactCheck.org",
-        "[Geopolitics_Iran_US] Iran says it has begun to break the US naval blockade: What are its options? - Al Jazeera",
-        "[Geopolitics_Iran_US] Iran orders military to 'neutralize' US blockade, warns it can seize US warplanes - Fox News",
         "[Geopolitics_Iran_US] Iran threatens US over blockade, warns Israel against attack - The Arab Weekly",
+        "[Geopolitics_Iran_US] Iran orders military to 'neutralize' US blockade, warns it can seize US warplanes - Fox News",
+        "[Geopolitics_Iran_US] Iran threatens US warships as it says blockade-breaking has begun - Euronews.com",
         "[Geopolitics_Iran_US] Middle East conflict: Iran warns of pre-emptive strikes on US vessels as oil tankers targeted off Iraq, Saudi Arabia - Gulf News",
         "[World] Sara Duterte ousted as Philippines vice-president and banned from politics",
         "[World] Trump saying Ukraine doesn't want peace deal is 'nonsense', Zelensky says",
@@ -58,15 +54,19 @@
         "[CNBC_Economy] European Central Bank follows Fed with rate hike after surprise UK hold",
         "[CNBC_Economy] Modi\u2019s mega trade deals could turn India into a $2 trillion export powerhouse",
         "[CNBC_Economy] Singapore non-oil exports growth plunges in November, missing expectations by a wide margin",
-        "[CNBC_Economy] Europe\u2019s major central banks poised to follow the Fed with year-end rate hikes"
+        "[CNBC_Economy] Europe\u2019s major central banks poised to follow the Fed with year-end rate hikes",
+        "[Cointelegraph] Crypto theft hits record $10B in 2026 as AI reshapes security threats: Chainalysis",
+        "[Cointelegraph] Here\u2019s what happened in crypto today",
+        "[Cointelegraph] Crypto ETFs face uncertain 2027 recovery after billions in US outflows",
+        "[Cointelegraph] Tokenized stocks find an unlikely growth engine in memecoins"
       ],
       "news_sentiment": 0.0,
       "notes": [
-        "US10Y 4.97% (+0.05pp 5d)",
-        "Dollar +0.7% 5d",
-        "Oil $80 (-3% 20d)",
-        "VIX 21.4",
-        "Nasdaq +3.4% 5d",
+        "US10Y 4.97% (+0.04pp 5d)",
+        "Dollar +0.6% 5d",
+        "Oil $81 (-3% 20d)",
+        "VIX 21.1",
+        "Nasdaq +3.6% 5d",
         "Fear&Greed 8",
         "News: Geopolitics+: peace deal, Geopolitics+: trade deal"
       ],
@@ -79,7 +79,7 @@
       ],
       "total": 1
     },
-    "fetched_utc": "2026-12-17T15:05:33.348154+00:00",
+    "fetched_utc": "2026-12-17T16:06:02.074843+00:00",
     "ok": true
   },
   "paused_until": "2026-12-17T21:05:29.973136+00:00"
