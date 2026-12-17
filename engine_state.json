@@ -33,8 +33,8 @@
       "blackout": false,
       "blackout_reason": "",
       "catalysts": [
-        "Geopolitics-: strait of hormuz",
         "Geopolitics+: peace deal",
+        "Geopolitics+: trade deal",
         "Macro-: rate hike",
         "Macro-: rate hike"
       ],
@@ -46,10 +46,10 @@
         "[Macro_CPI_PPI] Federal Reserve raises interest rates for the 1st time since 2023 - ABC News - Breaking News, Latest News and Videos",
         "[Macro_CPI_PPI] Fed 'loosened tremendously' the same week it raised rates, and inflation is 'baked in the cake' \u2013 Steve Hanke - Kitco",
         "[Macro_CPI_PPI] ECB raises interest rates for third time in 2026 amid Iran war energy inflation - DW.com",
-        "[Macro_CPI_PPI] The Federal Reserve\u2019s Christopher Waller on where interest rates are headed in 2027 - Atlantic Council",
-        "[Geopolitics_Iran_US] Iran threatens US over blockade, warns Israel against attack - The Arab Weekly",
+        "[Macro_CPI_PPI] Trump\u2019s False, Unsupported Claims About Interest Rates - FactCheck.org",
+        "[Geopolitics_Iran_US] Iran says it has begun to break the US naval blockade: What are its options? - Al Jazeera",
         "[Geopolitics_Iran_US] Iran orders military to 'neutralize' US blockade, warns it can seize US warplanes - Fox News",
-        "[Geopolitics_Iran_US] Iran launch operations to break US naval blockade in Strait of Hormuz - The Jerusalem Post",
+        "[Geopolitics_Iran_US] Iran threatens US over blockade, warns Israel against attack - The Arab Weekly",
         "[Geopolitics_Iran_US] Middle East conflict: Iran warns of pre-emptive strikes on US vessels as oil tankers targeted off Iraq, Saudi Arabia - Gulf News",
         "[World] Sara Duterte ousted as Philippines vice-president and banned from politics",
         "[World] Israel's new government condemned for advancing plans for 3,000 settler homes",
@@ -60,15 +60,15 @@
         "[CNBC_Economy] Singapore non-oil exports growth plunges in November, missing expectations by a wide margin",
         "[CNBC_Economy] Europe\u2019s major central banks poised to follow the Fed with year-end rate hikes"
       ],
-      "news_sentiment": -0.213,
+      "news_sentiment": 0.0,
       "notes": [
-        "US10Y 4.98% (+0.05pp 5d)",
+        "US10Y 4.97% (+0.05pp 5d)",
         "Dollar +0.5% 5d",
         "Oil $81 (-3% 20d)",
-        "VIX 20.8",
-        "Nasdaq +4.2% 5d",
+        "VIX 20.6",
+        "Nasdaq +4.4% 5d",
         "Fear&Greed 8",
-        "News: Geopolitics-: strait of hormuz, Geopolitics+: peace deal"
+        "News: Geopolitics+: peace deal, Geopolitics+: trade deal"
       ],
       "risk": 0,
       "story": [
@@ -79,7 +79,7 @@
       ],
       "total": 1
     },
-    "fetched_utc": "2026-12-17T17:05:31.020181+00:00",
+    "fetched_utc": "2026-12-17T18:05:43.415621+00:00",
     "ok": true
   },
   "paused_until": "2026-12-17T21:05:29.973136+00:00"
