@@ -13,7 +13,7 @@
     "ARB-USDT": 1796734800000,
     "ATOM-USDT": 1795075200000,
     "BCH-USDT": 1797346800000,
-    "BNB-USDT": 1797343200000,
+    "BNB-USDT": 1797508800000,
     "BTC-USDT": 1797472800000,
     "DOGE-USDT": 1797454800000,
     "DOT-USDT": 1795305600000,
@@ -43,28 +43,28 @@
       "fear_greed": 8,
       "headlines": [
         "[Macro_CPI_PPI] Federal Reserve raises interest rates for the 1st time since 2023 - ABC News - Breaking News, Latest News and Videos",
+        "[Macro_CPI_PPI] Bank of England holds interest rates at 4%, against expectations - CNBC",
         "[Macro_CPI_PPI] PPI: Hotter-than-expected wholesale inflation keeps Fed rate hike in play for January - Yahoo Finance",
         "[Macro_CPI_PPI] The Federal Reserve Plans to Hike Interest Rates Again. What Does That Mean for the Crypto Market in 2027? - The Motley Fool",
-        "[Macro_CPI_PPI] Fed's Bowman closely watching inflation for clues on next interest rate move - Reuters",
         "[Geopolitics_Iran_US] Iran orders military to 'neutralize' US blockade, warns it can seize US warplanes - Fox News",
         "[Geopolitics_Iran_US] Iran threatens US over blockade, warns Israel against attack - The Arab Weekly",
         "[Geopolitics_Iran_US] Iran threatens US warships as it says blockade-breaking has begun - Euronews.com",
         "[Geopolitics_Iran_US] Middle East conflict: Iran warns of pre-emptive strikes on US vessels as oil tankers targeted off Iraq, Saudi Arabia - Gulf News",
-        "[World] Trump vetoes Epstein files bill minutes before deadline",
+        "[World] Congress to vote on overriding Trump after he vetoes new Epstein bill",
         "[World] What's in the new Epstein bill and why is Trump trying to block it?",
         "[World] Sara Duterte ousted as Philippines vice-president and banned from politics",
         "[World] India and EU sign 'mother of all deals' as Trump reshapes global trade",
+        "[CNBC_Economy] Bank of England holds interest rates at 4%, against expectations",
         "[CNBC_Economy] Modi\u2019s mega trade deals could turn India into a $2 trillion export powerhouse",
         "[CNBC_Economy] Singapore non-oil exports growth plunges in November, missing expectations by a wide margin",
-        "[CNBC_Economy] Europe\u2019s major central banks poised to follow the Fed with year-end rate hikes",
-        "[CNBC_Economy] Japan exports growth in November sharply misses estimates, imports overshoot expectations"
+        "[CNBC_Economy] Europe\u2019s major central banks poised to follow the Fed with year-end rate hikes"
       ],
       "news_sentiment": -0.333,
       "notes": [
         "US10Y 4.89% (-0.04pp 5d)",
-        "Dollar +0.6% 5d",
+        "Dollar +0.5% 5d",
         "Oil $80 (-4% 20d)",
-        "VIX 22.1",
+        "VIX 21.9",
         "Nasdaq -2.6% 5d",
         "Fear&Greed 8",
         "News: Geopolitics+: trade deal, Macro-: rate hike"
@@ -77,7 +77,7 @@
       ],
       "total": -1
     },
-    "fetched_utc": "2026-12-17T12:05:38.423423+00:00",
+    "fetched_utc": "2026-12-17T13:05:33.235089+00:00",
     "ok": true
   },
   "paused_until": "2026-12-17T10:05:29.189231+00:00"
