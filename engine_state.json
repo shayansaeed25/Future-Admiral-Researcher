@@ -1,8 +1,8 @@
 {
   "cooldown": {
+    "ATOM-USDT": "2026-12-18T05:05:28.500462+00:00",
     "BNB-USDT": "2026-12-18T03:05:29.973136+00:00",
-    "BTC-USDT": "2026-12-18T00:05:36.057642+00:00",
-    "XRP-USDT": "2026-12-17T16:05:29.189231+00:00"
+    "BTC-USDT": "2026-12-18T00:05:36.057642+00:00"
   },
   "last_briefing_slot": "2026-12-17-4",
   "last_feed_alert_utc": "",
@@ -27,14 +27,14 @@
     "UNI-USDT": 1796731200000,
     "XRP-USDT": 1797454800000
   },
-  "loss_streak": 0,
+  "loss_streak": 1,
   "macro_cache": {
     "data": {
       "blackout": false,
       "blackout_reason": "",
       "catalysts": [
+        "Geopolitics-: strait of hormuz",
         "Geopolitics+: peace deal",
-        "Geopolitics+: trade deal",
         "Macro-: rate hike",
         "Macro-: rate hike"
       ],
@@ -43,32 +43,32 @@
       ],
       "fear_greed": 8,
       "headlines": [
+        "[Macro_CPI_PPI] Federal Reserve raises interest rates for the 1st time since 2023 - ABC News - Breaking News, Latest News and Videos",
+        "[Macro_CPI_PPI] Fed 'loosened tremendously' the same week it raised rates, and inflation is 'baked in the cake' \u2013 Steve Hanke - Kitco",
+        "[Macro_CPI_PPI] ECB raises interest rates for third time in 2026 amid Iran war energy inflation - DW.com",
+        "[Macro_CPI_PPI] The Federal Reserve\u2019s Christopher Waller on where interest rates are headed in 2027 - Atlantic Council",
         "[Geopolitics_Iran_US] Iran threatens US over blockade, warns Israel against attack - The Arab Weekly",
         "[Geopolitics_Iran_US] Iran orders military to 'neutralize' US blockade, warns it can seize US warplanes - Fox News",
-        "[Geopolitics_Iran_US] Iran threatens US warships as it says blockade-breaking has begun - Euronews.com",
+        "[Geopolitics_Iran_US] Iran launch operations to break US naval blockade in Strait of Hormuz - The Jerusalem Post",
         "[Geopolitics_Iran_US] Middle East conflict: Iran warns of pre-emptive strikes on US vessels as oil tankers targeted off Iraq, Saudi Arabia - Gulf News",
         "[World] Sara Duterte ousted as Philippines vice-president and banned from politics",
-        "[World] Trump saying Ukraine doesn't want peace deal is 'nonsense', Zelensky says",
         "[World] Israel's new government condemned for advancing plans for 3,000 settler homes",
+        "[World] Trump saying Ukraine doesn't want peace deal is 'nonsense', Zelensky says",
         "[World] TikTok fined \u20ac1.9bn and told to stop 'addictive features'",
         "[CNBC_Economy] European Central Bank follows Fed with rate hike after surprise UK hold",
         "[CNBC_Economy] Modi\u2019s mega trade deals could turn India into a $2 trillion export powerhouse",
         "[CNBC_Economy] Singapore non-oil exports growth plunges in November, missing expectations by a wide margin",
-        "[CNBC_Economy] Europe\u2019s major central banks poised to follow the Fed with year-end rate hikes",
-        "[Cointelegraph] Crypto theft hits record $10B in 2026 as AI reshapes security threats: Chainalysis",
-        "[Cointelegraph] Here\u2019s what happened in crypto today",
-        "[Cointelegraph] Crypto ETFs face uncertain 2027 recovery after billions in US outflows",
-        "[Cointelegraph] Tokenized stocks find an unlikely growth engine in memecoins"
+        "[CNBC_Economy] Europe\u2019s major central banks poised to follow the Fed with year-end rate hikes"
       ],
-      "news_sentiment": 0.0,
+      "news_sentiment": -0.213,
       "notes": [
-        "US10Y 4.97% (+0.04pp 5d)",
-        "Dollar +0.6% 5d",
+        "US10Y 4.98% (+0.05pp 5d)",
+        "Dollar +0.5% 5d",
         "Oil $81 (-3% 20d)",
-        "VIX 21.1",
-        "Nasdaq +3.6% 5d",
+        "VIX 20.8",
+        "Nasdaq +4.2% 5d",
         "Fear&Greed 8",
-        "News: Geopolitics+: peace deal, Geopolitics+: trade deal"
+        "News: Geopolitics-: strait of hormuz, Geopolitics+: peace deal"
       ],
       "risk": 0,
       "story": [
@@ -79,7 +79,7 @@
       ],
       "total": 1
     },
-    "fetched_utc": "2026-12-17T16:06:02.074843+00:00",
+    "fetched_utc": "2026-12-17T17:05:31.020181+00:00",
     "ok": true
   },
   "paused_until": "2026-12-17T21:05:29.973136+00:00"
