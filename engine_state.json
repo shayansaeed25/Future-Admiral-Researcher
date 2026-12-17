@@ -4,7 +4,7 @@
     "BNB-USDT": "2026-12-18T03:05:29.973136+00:00",
     "BTC-USDT": "2026-12-18T00:05:36.057642+00:00"
   },
-  "last_briefing_slot": "2026-12-17-4",
+  "last_briefing_slot": "2026-12-17-5",
   "last_feed_alert_utc": "",
   "last_heartbeat_date": "2026-12-17",
   "last_signal_candle_ts": {
@@ -44,16 +44,16 @@
       "fear_greed": 8,
       "headlines": [
         "[Macro_CPI_PPI] Federal Reserve raises interest rates for the 1st time since 2023 - ABC News - Breaking News, Latest News and Videos",
-        "[Macro_CPI_PPI] Fed 'loosened tremendously' the same week it raised rates, and inflation is 'baked in the cake' \u2013 Steve Hanke - Kitco",
+        "[Macro_CPI_PPI] Federal judge largely upholds Oregon\u2019s ban on excessive out-of-state interest rates - Oregon Capital Chronicle",
         "[Macro_CPI_PPI] ECB raises interest rates for third time in 2026 amid Iran war energy inflation - DW.com",
-        "[Macro_CPI_PPI] Trump\u2019s False, Unsupported Claims About Interest Rates - FactCheck.org",
-        "[Geopolitics_Iran_US] Iran says it has begun to break the US naval blockade: What are its options? - Al Jazeera",
-        "[Geopolitics_Iran_US] Iran orders military to 'neutralize' US blockade, warns it can seize US warplanes - Fox News",
+        "[Macro_CPI_PPI] Fed 'loosened tremendously' the same week it raised rates, and inflation is 'baked in the cake' \u2013 Steve Hanke - Kitco",
         "[Geopolitics_Iran_US] Iran threatens US over blockade, warns Israel against attack - The Arab Weekly",
+        "[Geopolitics_Iran_US] Iran orders military to 'neutralize' US blockade, warns it can seize US warplanes - Fox News",
         "[Geopolitics_Iran_US] Iran launch operations to break US naval blockade in Strait of Hormuz - The Jerusalem Post",
+        "[Geopolitics_Iran_US] Middle East conflict: Iran warns of pre-emptive strikes on US vessels as oil tankers targeted off Iraq, Saudi Arabia - Gulf News",
         "[World] Sara Duterte ousted as Philippines vice-president and banned from politics",
         "[World] Israel's new government condemned for advancing plans for 3,000 settler homes",
-        "[World] Key moments: Lutnick grilled in Senate over Nvidia chips",
+        "[World] Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
         "[World] Trump saying Ukraine doesn't want peace deal is 'nonsense', Zelensky says",
         "[CNBC_Economy] European Central Bank follows Fed with rate hike after surprise UK hold",
         "[CNBC_Economy] Modi\u2019s mega trade deals could turn India into a $2 trillion export powerhouse",
@@ -62,11 +62,11 @@
       ],
       "news_sentiment": -0.213,
       "notes": [
-        "US10Y 4.98% (+0.05pp 5d)",
-        "Dollar +0.5% 5d",
+        "US10Y 4.97% (+0.05pp 5d)",
+        "Dollar +0.4% 5d",
         "Oil $81 (-3% 20d)",
-        "VIX 20.5",
-        "Nasdaq +4.3% 5d",
+        "VIX 20.2",
+        "Nasdaq +4.7% 5d",
         "Fear&Greed 8",
         "News: Geopolitics-: strait of hormuz, Geopolitics+: peace deal"
       ],
@@ -79,7 +79,7 @@
       ],
       "total": 1
     },
-    "fetched_utc": "2026-12-17T19:05:55.246732+00:00",
+    "fetched_utc": "2026-12-17T20:05:35.126677+00:00",
     "ok": true
   },
   "paused_until": "2026-12-17T21:05:29.973136+00:00"
