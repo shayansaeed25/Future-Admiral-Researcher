@@ -34,6 +34,7 @@
       "blackout_reason": "",
       "catalysts": [
         "Geopolitics+: peace deal",
+        "Geopolitics+: trade deal",
         "Macro-: rate hike",
         "Macro-: rate hike"
       ],
@@ -43,42 +44,41 @@
       "fear_greed": 8,
       "headlines": [
         "[Macro_CPI_PPI] The Federal Reserve Plans to Hike Interest Rates Again. What Does That Mean for the Crypto Market in 2027? - The Motley Fool",
+        "[Macro_CPI_PPI] Bank of England expected to raise interest rates again but decision set to be close - ABC News - Breaking News, Latest News and Videos",
         "[Macro_CPI_PPI] PPI: Hotter-than-expected wholesale inflation keeps Fed rate hike in play for January - Yahoo Finance",
         "[Macro_CPI_PPI] Fed's Bowman closely watching inflation for clues on next interest rate move - Reuters",
-        "[Macro_CPI_PPI] The Federal Reserve\u2019s Christopher Waller on where interest rates are headed in 2027 - Atlantic Council",
-        "[Geopolitics_Iran_US] Iran says it has begun to break the US naval blockade: What are its options? - Al Jazeera",
         "[Geopolitics_Iran_US] Iran orders military to 'neutralize' US blockade, warns it can seize US warplanes - Fox News",
-        "[Geopolitics_Iran_US] Iran threatens US warships as it says blockade-breaking has begun - Euronews.com",
         "[Geopolitics_Iran_US] Iran threatens US over blockade, warns Israel against attack - The Arab Weekly",
+        "[Geopolitics_Iran_US] Iran threatens US warships as it says blockade-breaking has begun - Euronews.com",
+        "[Geopolitics_Iran_US] Middle East conflict: Iran warns of pre-emptive strikes on US vessels as oil tankers targeted off Iraq, Saudi Arabia - Gulf News",
         "[World] Trump vetoes Epstein files bill minutes before deadline",
         "[World] Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
-        "[World] Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
         "[World] Trump remark that Ukraine doesn't want peace deal 'nonsense', Zelensky says",
+        "[World] Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
+        "[CNBC_Economy] Modi\u2019s mega trade deals could turn India into a $2 trillion export powerhouse",
         "[CNBC_Economy] Singapore non-oil exports growth plunges in November, missing expectations by a wide margin",
         "[CNBC_Economy] Europe\u2019s major central banks poised to follow the Fed with year-end rate hikes",
-        "[CNBC_Economy] Japan exports growth in November sharply misses estimates, imports overshoot expectations",
-        "[CNBC_Economy] The economy isn't doing Main Street many favors"
+        "[CNBC_Economy] Japan exports growth in November sharply misses estimates, imports overshoot expectations"
       ],
-      "news_sentiment": -0.333,
+      "news_sentiment": 0.0,
       "notes": [
         "US10Y 4.89% (-0.04pp 5d)",
-        "Dollar +0.8% 5d",
-        "Oil $80 (-4% 20d)",
-        "VIX 23.8",
+        "Dollar +0.6% 5d",
+        "Oil $79 (-5% 20d)",
+        "VIX 22.4",
         "Nasdaq -2.6% 5d",
         "Fear&Greed 8",
-        "News: Geopolitics+: peace deal, Macro-: rate hike"
+        "News: Geopolitics+: peace deal, Geopolitics+: trade deal"
       ],
-      "risk": -1,
+      "risk": 0,
       "story": [
-        "dollar strengthening",
         "extreme retail fear (contrarian whale accumulation zone)",
         "geopolitical de-escalation / talks progress",
         "inflation/Fed headlines hawkish (CPI/PPI/rates pressure)"
       ],
-      "total": -2
+      "total": 0
     },
-    "fetched_utc": "2026-12-17T08:05:31.372554+00:00",
+    "fetched_utc": "2026-12-17T09:05:34.074439+00:00",
     "ok": true
   },
   "paused_until": "2026-12-17T10:05:29.189231+00:00"
