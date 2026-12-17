@@ -1,5 +1,6 @@
 {
   "cooldown": {
+    "BCH-USDT": "2026-12-17T05:05:29.964555+00:00",
     "BTC-USDT": "2026-12-17T02:05:28.495954+00:00"
   },
   "last_briefing_slot": "2026-12-17-0",
@@ -31,7 +32,6 @@
       "blackout": false,
       "blackout_reason": "",
       "catalysts": [
-        "Geopolitics-: strait of hormuz",
         "Macro+: rate cut",
         "Macro-: rate hike"
       ],
@@ -44,20 +44,20 @@
         "[Macro_CPI_PPI] COMMENTARY: Fed rate cuts in 2027 may be extremely under-priced - Reuters",
         "[Macro_CPI_PPI] PPI: Hotter-than-expected wholesale inflation keeps Fed rate hike in play for January - Yahoo Finance",
         "[Macro_CPI_PPI] The Federal Reserve\u2019s Christopher Waller on where interest rates are headed in 2027 - Atlantic Council",
-        "[Geopolitics_Iran_US] Iran orders military to 'neutralize' US blockade, warns it can seize US warplanes - Fox News",
+        "[Geopolitics_Iran_US] Iran orders military to 'neutralize' US blockade, warns it can seize US warplanes - Yahoo",
+        "[Geopolitics_Iran_US] Iran threatens US warships as it says blockade-breaking has begun - Euronews.com",
         "[Geopolitics_Iran_US] Iran issues orders aimed at breaking the US naval blockade, top security official says - Reuters",
         "[Geopolitics_Iran_US] Iran threatens to break US blockade, Trump defends military action - Iran International",
-        "[Geopolitics_Iran_US] Iran launch operations to break US naval blockade in Strait of Hormuz - The Jerusalem Post",
         "[World] Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
         "[World] US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
         "[World] US Supreme Court to review E Jean Carroll judgement against Trump",
         "[World] France's National Rally criticised over plan to attend tribute to Auschwitz survivor",
+        "[CNBC_Economy] Europe\u2019s major central banks poised to follow the Fed with year-end rate hikes",
         "[CNBC_Economy] Japan exports growth in November sharply misses estimates, imports overshoot expectations",
         "[CNBC_Economy] The economy isn't doing Main Street many favors",
-        "[CNBC_Economy] Wholesale prices fell 0.1% in November, but core excluding food and energy rose 0.4%",
-        "[CNBC_Economy] China's economy shows continued weakness in November as key economic indicators disappoint"
+        "[CNBC_Economy] Wholesale prices fell 0.1% in November, but core excluding food and energy rose 0.4%"
       ],
-      "news_sentiment": -0.351,
+      "news_sentiment": -0.333,
       "notes": [
         "US10Y 4.89% (-0.04pp 5d)",
         "Dollar +1.8% 5d",
@@ -65,17 +65,17 @@
         "VIX 23.8",
         "Nasdaq -2.6% 5d",
         "Fear&Greed 8",
-        "News: Geopolitics-: strait of hormuz, Macro+: rate cut"
+        "News: Macro+: rate cut, Macro-: rate hike"
       ],
       "risk": -1,
       "story": [
         "dollar strengthening",
         "extreme retail fear (contrarian whale accumulation zone)",
-        "geopolitical tension elevated (US/Iran/conflict headlines)"
+        "inflation/Fed headlines hawkish (CPI/PPI/rates pressure)"
       ],
       "total": -2
     },
-    "fetched_utc": "2026-12-17T00:05:31.223111+00:00",
+    "fetched_utc": "2026-12-17T01:05:36.482615+00:00",
     "ok": true
   },
   "paused_until": "2026-12-13T10:05:29.904674+00:00"
