@@ -33,6 +33,7 @@
       "blackout": false,
       "blackout_reason": "",
       "catalysts": [
+        "Geopolitics-: strait of hormuz",
         "Geopolitics+: trade deal",
         "Macro+: rate cut",
         "Macro-: rate hike"
@@ -44,11 +45,11 @@
       "headlines": [
         "[Macro_CPI_PPI] Federal judge largely upholds Oregon\u2019s ban on excessive out-of-state interest rates - Oregon Capital Chronicle",
         "[Macro_CPI_PPI] Federal Reserve raises interest rates for the 1st time since 2023 - ABC News - Breaking News, Latest News and Videos",
-        "[Macro_CPI_PPI] Fed 'loosened tremendously' the same week it raised rates, and inflation is 'baked in the cake' \u2013 Steve Hanke - Kitco",
         "[Macro_CPI_PPI] Trump 'disappointed so far' with Fed's Warsh, says rate cuts could help pay down debt - Reuters",
-        "[Geopolitics_Iran_US] Iran threatens US over blockade, warns Israel against attack - The Arab Weekly",
-        "[Geopolitics_Iran_US] Iran orders military to 'neutralize' US blockade, warns it can seize US warplanes - Fox News",
+        "[Macro_CPI_PPI] Why is the US Fed raising interest rates and will it curb inflation? - Al Jazeera",
         "[Geopolitics_Iran_US] Iran says no serious negotiation process with US underway - Reuters",
+        "[Geopolitics_Iran_US] Iran orders military to 'neutralize' US blockade, warns it can seize US warplanes - Fox News",
+        "[Geopolitics_Iran_US] Iran launch operations to break US naval blockade in Strait of Hormuz - The Jerusalem Post",
         "[Geopolitics_Iran_US] Middle East conflict: Iran warns of pre-emptive strikes on US vessels as oil tankers targeted off Iraq, Saudi Arabia - Gulf News",
         "[World] New Epstein files bill becomes law after US Congress overrides Trump veto",
         "[World] Sara Duterte ousted as Philippines vice-president and banned from politics",
@@ -59,7 +60,7 @@
         "[CNBC_Economy] Singapore non-oil exports growth plunges in November, missing expectations by a wide margin",
         "[CNBC_Economy] Europe\u2019s major central banks poised to follow the Fed with year-end rate hikes"
       ],
-      "news_sentiment": 0.0,
+      "news_sentiment": -0.213,
       "notes": [
         "US10Y 4.97% (+0.04pp 5d)",
         "Dollar +0.4% 5d",
@@ -67,18 +68,17 @@
         "VIX 20.4",
         "Nasdaq +4.7% 5d",
         "Fear&Greed 8",
-        "News: Geopolitics+: trade deal, Macro+: rate cut"
+        "News: Geopolitics-: strait of hormuz, Geopolitics+: trade deal"
       ],
       "risk": 0,
       "story": [
         "US tech stocks rising",
         "extreme retail fear (contrarian whale accumulation zone)",
-        "geopolitical de-escalation / talks progress",
         "inflation/Fed headlines hawkish (CPI/PPI/rates pressure)"
       ],
       "total": 1
     },
-    "fetched_utc": "2026-12-17T22:05:32.056121+00:00",
+    "fetched_utc": "2026-12-17T23:05:53.827700+00:00",
     "ok": true
   },
   "paused_until": "2026-12-17T21:05:29.973136+00:00"
