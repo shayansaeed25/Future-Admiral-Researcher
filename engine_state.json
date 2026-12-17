@@ -1,10 +1,10 @@
 {
   "cooldown": {
-    "BCH-USDT": "2026-12-17T05:05:29.964555+00:00",
+    "BTC-USDT": "2026-12-18T00:05:36.057642+00:00",
     "DOGE-USDT": "2026-12-17T14:05:26.180388+00:00",
     "XRP-USDT": "2026-12-17T16:05:29.189231+00:00"
   },
-  "last_briefing_slot": "2026-12-17-2",
+  "last_briefing_slot": "2026-12-17-3",
   "last_feed_alert_utc": "",
   "last_heartbeat_date": "2026-12-17",
   "last_signal_candle_ts": {
@@ -27,13 +27,12 @@
     "UNI-USDT": 1796731200000,
     "XRP-USDT": 1797454800000
   },
-  "loss_streak": 0,
+  "loss_streak": 1,
   "macro_cache": {
     "data": {
       "blackout": false,
       "blackout_reason": "",
       "catalysts": [
-        "Geopolitics+: peace deal",
         "Geopolitics+: trade deal",
         "Macro-: rate hike",
         "Macro-: rate hike"
@@ -52,23 +51,23 @@
         "[Geopolitics_Iran_US] Iran threatens US warships as it says blockade-breaking has begun - Euronews.com",
         "[Geopolitics_Iran_US] Middle East conflict: Iran warns of pre-emptive strikes on US vessels as oil tankers targeted off Iraq, Saudi Arabia - Gulf News",
         "[World] Trump vetoes Epstein files bill minutes before deadline",
-        "[World] Trump remark that Ukraine doesn't want peace deal 'nonsense', Zelensky says",
+        "[World] What's in the new Epstein bill and why is Trump trying to block it?",
+        "[World] Sara Duterte ousted as Philippines vice-president and banned from politics",
         "[World] India and EU sign 'mother of all deals' as Trump reshapes global trade",
-        "[World] Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
         "[CNBC_Economy] Modi\u2019s mega trade deals could turn India into a $2 trillion export powerhouse",
         "[CNBC_Economy] Singapore non-oil exports growth plunges in November, missing expectations by a wide margin",
         "[CNBC_Economy] Europe\u2019s major central banks poised to follow the Fed with year-end rate hikes",
         "[CNBC_Economy] Japan exports growth in November sharply misses estimates, imports overshoot expectations"
       ],
-      "news_sentiment": 0.0,
+      "news_sentiment": -0.333,
       "notes": [
         "US10Y 4.89% (-0.04pp 5d)",
         "Dollar +0.6% 5d",
-        "Oil $79 (-5% 20d)",
-        "VIX 21.9",
+        "Oil $80 (-4% 20d)",
+        "VIX 22.1",
         "Nasdaq -2.6% 5d",
         "Fear&Greed 8",
-        "News: Geopolitics+: peace deal, Geopolitics+: trade deal"
+        "News: Geopolitics+: trade deal, Macro-: rate hike"
       ],
       "risk": 0,
       "story": [
@@ -76,9 +75,9 @@
         "geopolitical de-escalation / talks progress",
         "inflation/Fed headlines hawkish (CPI/PPI/rates pressure)"
       ],
-      "total": 0
+      "total": -1
     },
-    "fetched_utc": "2026-12-17T11:05:43.167693+00:00",
+    "fetched_utc": "2026-12-17T12:05:38.423423+00:00",
     "ok": true
   },
   "paused_until": "2026-12-17T10:05:29.189231+00:00"
