@@ -40,20 +40,20 @@
       "errors": [
         "FREDcsv T10YIE: ReadTimeout HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed "
       ],
-      "fear_greed": 8,
+      "fear_greed": 10,
       "headlines": [
         "[Macro_CPI_PPI] Federal judge largely upholds Oregon\u2019s ban on excessive out-of-state interest rates - Oregon Capital Chronicle",
         "[Macro_CPI_PPI] Wall St brokerages expect Fed to raise rates in 2027 as inflation persists - Reuters",
         "[Macro_CPI_PPI] Why is the US Fed raising interest rates and will it curb inflation? - Al Jazeera",
-        "[Macro_CPI_PPI] Trump\u2019s False, Unsupported Claims About Interest Rates - FactCheck.org",
+        "[Macro_CPI_PPI] Federal Reserve raises rates again, with 2 more hikes expected in 2027 - ABC News - Breaking News, Latest News and Videos",
         "[Geopolitics_Iran_US] Iran says no serious negotiation process with US underway - Reuters",
         "[Geopolitics_Iran_US] Iran orders military to 'neutralize' US blockade, warns it can seize US warplanes - Fox News",
-        "[Geopolitics_Iran_US] Opinion | The U.S. and Iran are playing with fire \u2013 and Trump isn\u2019t paying attention - MS NOW",
+        "[Geopolitics_Iran_US] The U.S. and Iran are playing with fire \u2013 and Trump isn\u2019t paying attention - Yahoo",
         "[Geopolitics_Iran_US] Middle East conflict: Iran warns of pre-emptive strikes on US vessels as oil tankers targeted off Iraq, Saudi Arabia - Gulf News",
         "[World] Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
         "[World] Board of Peace and Cairo sign deal to train new Gaza police force in Egypt",
         "[World] US commerce secretary rejects blame for Nvidia chips going to China in fiery hearing",
-        "[World] 'Chaos phase of cyber security is here' - how one AI tool is supercharging hacking",
+        "[World] 'Chaos phase of cyber-security is here' - how one AI tool is supercharging hacking",
         "[CNBC_Economy] Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
         "[CNBC_Economy] European Central Bank follows Fed with rate hike after surprise UK hold",
         "[CNBC_Economy] Modi\u2019s mega trade deals could turn India into a $2 trillion export powerhouse",
@@ -63,10 +63,10 @@
       "notes": [
         "US10Y 4.97% (+0.04pp 5d)",
         "Dollar +0.4% 5d",
-        "Oil $81 (-3% 20d)",
+        "Oil $80 (-3% 20d)",
         "VIX 20.4",
         "Nasdaq +4.7% 5d",
-        "Fear&Greed 8",
+        "Fear&Greed 10",
         "News: Geopolitics+: trade deal, Macro-: inflation surges"
       ],
       "risk": 0,
@@ -78,7 +78,7 @@
       ],
       "total": 0
     },
-    "fetched_utc": "2026-12-18T05:52:46.361256+00:00",
+    "fetched_utc": "2026-12-18T07:05:29.559431+00:00",
     "ok": true
   },
   "paused_until": "2026-12-17T21:05:29.973136+00:00"
