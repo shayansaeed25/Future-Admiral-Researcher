@@ -4,7 +4,7 @@
     "BNB-USDT": "2026-12-18T03:05:29.973136+00:00",
     "BTC-USDT": "2026-12-18T00:05:36.057642+00:00"
   },
-  "last_briefing_slot": "2026-12-17-5",
+  "last_briefing_slot": "2026-12-18-0",
   "last_feed_alert_utc": "",
   "last_heartbeat_date": "2026-12-17",
   "last_signal_candle_ts": {
@@ -36,7 +36,7 @@
         "Geopolitics-: strait of hormuz",
         "Geopolitics+: trade deal",
         "Macro+: rate cut",
-        "Macro-: rate hike"
+        "Macro-: inflation surges"
       ],
       "errors": [
         "FREDcsv T10YIE: ReadTimeout HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed "
@@ -46,7 +46,7 @@
         "[Macro_CPI_PPI] Federal judge largely upholds Oregon\u2019s ban on excessive out-of-state interest rates - Oregon Capital Chronicle",
         "[Macro_CPI_PPI] Federal Reserve raises interest rates for the 1st time since 2023 - ABC News - Breaking News, Latest News and Videos",
         "[Macro_CPI_PPI] Trump 'disappointed so far' with Fed's Warsh, says rate cuts could help pay down debt - Reuters",
-        "[Macro_CPI_PPI] Why is the US Fed raising interest rates and will it curb inflation? - Al Jazeera",
+        "[Macro_CPI_PPI] Fed 'loosened tremendously' the same week it raised rates, and inflation is 'baked in the cake' \u2013 Steve Hanke - Kitco",
         "[Geopolitics_Iran_US] Iran says no serious negotiation process with US underway - Reuters",
         "[Geopolitics_Iran_US] Iran orders military to 'neutralize' US blockade, warns it can seize US warplanes - Fox News",
         "[Geopolitics_Iran_US] Iran launch operations to break US naval blockade in Strait of Hormuz - The Jerusalem Post",
@@ -55,16 +55,16 @@
         "[World] Sara Duterte ousted as Philippines vice-president and banned from politics",
         "[World] Israel's new government condemned for advancing plans for 3,000 settler homes",
         "[World] Five countries first to receive cash from UN loss and damage climate fund",
+        "[CNBC_Economy] Japan core inflation surges to highest in a year as markets brace for BOJ decision",
         "[CNBC_Economy] European Central Bank follows Fed with rate hike after surprise UK hold",
         "[CNBC_Economy] Modi\u2019s mega trade deals could turn India into a $2 trillion export powerhouse",
-        "[CNBC_Economy] Singapore non-oil exports growth plunges in November, missing expectations by a wide margin",
-        "[CNBC_Economy] Europe\u2019s major central banks poised to follow the Fed with year-end rate hikes"
+        "[CNBC_Economy] Singapore non-oil exports growth plunges in November, missing expectations by a wide margin"
       ],
       "news_sentiment": -0.213,
       "notes": [
         "US10Y 4.97% (+0.04pp 5d)",
-        "Dollar +0.4% 5d",
-        "Oil $81 (-3% 20d)",
+        "Dollar +0.3% 5d",
+        "Oil $80 (-3% 20d)",
         "VIX 20.4",
         "Nasdaq +4.7% 5d",
         "Fear&Greed 8",
@@ -78,7 +78,7 @@
       ],
       "total": 1
     },
-    "fetched_utc": "2026-12-17T23:05:53.827700+00:00",
+    "fetched_utc": "2026-12-18T00:05:32.302854+00:00",
     "ok": true
   },
   "paused_until": "2026-12-17T21:05:29.973136+00:00"
