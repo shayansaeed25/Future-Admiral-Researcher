@@ -1,8 +1,6 @@
 {
   "cooldown": {
-    "ATOM-USDT": "2026-12-18T05:05:28.500462+00:00",
-    "BNB-USDT": "2026-12-18T03:05:29.973136+00:00",
-    "BTC-USDT": "2026-12-18T00:05:36.057642+00:00"
+    "NEAR-USDT": "2026-12-19T03:05:37.715721+00:00"
   },
   "last_briefing_slot": "2026-12-18-3",
   "last_feed_alert_utc": "",
@@ -27,12 +25,13 @@
     "UNI-USDT": 1796731200000,
     "XRP-USDT": 1797454800000
   },
-  "loss_streak": 1,
+  "loss_streak": 0,
   "macro_cache": {
     "data": {
       "blackout": false,
       "blackout_reason": "",
       "catalysts": [
+        "Geopolitics-: strait of hormuz",
         "Geopolitics+: trade deal",
         "Macro-: inflation surges",
         "Macro-: rate hike"
@@ -46,12 +45,12 @@
         "[Macro_CPI_PPI] Trump is 'disappointed' in Fed Chairman Warsh 'so far' - Yahoo Finance",
         "[Macro_CPI_PPI] Federal judge largely upholds Oregon\u2019s ban on excessive out-of-state interest rates - Oregon Capital Chronicle",
         "[Macro_CPI_PPI] Why is the US Fed raising interest rates and will it curb inflation? - Al Jazeera",
-        "[Geopolitics_Iran_US] Qatar continuing mediation efforts between US and Iran, prime minister says - Al Jazeera",
+        "[Geopolitics_Iran_US] Why Iran is demanding compensation from five Arab countries over Iran war - Al Jazeera",
         "[Geopolitics_Iran_US] Iran says no serious negotiation process with US underway - Reuters",
+        "[Geopolitics_Iran_US] Iran launch operations to break US naval blockade in Strait of Hormuz - The Jerusalem Post",
         "[Geopolitics_Iran_US] Iran Taking Concrete Steps to Break US Blockade, Still Open to Talks - ASHARQ AL-AWSAT English",
-        "[Geopolitics_Iran_US] Iran orders military to break US blockade as Qatar pushes talks - The New Arab",
-        "[World] Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
-        "[World] Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
+        "[World] Ukraine strikes Russian bridge to Crimea, Russia says",
+        "[World] Justin Timberlake tells documentary he was abused as a toddler",
         "[World] German states back commission to assess possible AfD ban",
         "[World] Extra counter-terror resources could not have prevented Bondi attack, antisemitism inquiry says",
         "[CNBC_Economy] Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
@@ -59,27 +58,27 @@
         "[CNBC_Economy] Modi\u2019s mega trade deals could turn India into a $2 trillion export powerhouse",
         "[CNBC_Economy] Singapore non-oil exports growth plunges in November, missing expectations by a wide margin"
       ],
-      "news_sentiment": -0.333,
+      "news_sentiment": -0.51,
       "notes": [
-        "US10Y 4.98% (+0.10pp 5d)",
-        "Dollar +0.7% 5d",
+        "US10Y 4.99% (+0.11pp 5d)",
+        "Dollar +0.8% 5d",
         "Oil $81 (-3% 20d)",
-        "VIX 20.7",
-        "Nasdaq +4.7% 5d",
+        "VIX 19.6",
+        "Nasdaq +3.5% 5d",
         "Fear&Greed 10",
-        "News: Geopolitics+: trade deal, Macro-: inflation surges"
+        "News: Geopolitics-: strait of hormuz, Geopolitics+: trade deal"
       ],
       "risk": 0,
       "story": [
+        "dollar strengthening",
         "US tech stocks rising",
         "extreme retail fear (contrarian whale accumulation zone)",
-        "geopolitical de-escalation / talks progress",
         "inflation/Fed headlines hawkish (CPI/PPI/rates pressure)"
       ],
-      "total": 0
+      "total": -1
     },
-    "fetched_utc": "2026-12-18T14:05:40.373217+00:00",
+    "fetched_utc": "2026-12-18T15:05:43.555227+00:00",
     "ok": true
   },
-  "paused_until": "2026-12-17T21:05:29.973136+00:00"
+  "paused_until": "2026-12-18T21:05:37.715721+00:00"
 }
