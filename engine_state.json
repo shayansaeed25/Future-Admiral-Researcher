@@ -43,14 +43,14 @@
       "fear_greed": 8,
       "headlines": [
         "[Macro_CPI_PPI] Federal judge largely upholds Oregon\u2019s ban on excessive out-of-state interest rates - Oregon Capital Chronicle",
-        "[Macro_CPI_PPI] Fed officials united on inflation fight, but keeping rate view cards close - Reuters",
+        "[Macro_CPI_PPI] Wall St brokerages expect Fed to raise rates in 2027 as inflation persists - Reuters",
         "[Macro_CPI_PPI] Why is the US Fed raising interest rates and will it curb inflation? - Al Jazeera",
         "[Macro_CPI_PPI] Trump\u2019s False, Unsupported Claims About Interest Rates - FactCheck.org",
         "[Geopolitics_Iran_US] Iran says no serious negotiation process with US underway - Reuters",
         "[Geopolitics_Iran_US] Iran orders military to 'neutralize' US blockade, warns it can seize US warplanes - Fox News",
-        "[Geopolitics_Iran_US] The U.S. and Iran are playing with fire \u2013 and Trump isn\u2019t paying attention - Yahoo",
+        "[Geopolitics_Iran_US] Opinion | The U.S. and Iran are playing with fire \u2013 and Trump isn\u2019t paying attention - MS NOW",
         "[Geopolitics_Iran_US] Middle East conflict: Iran warns of pre-emptive strikes on US vessels as oil tankers targeted off Iraq, Saudi Arabia - Gulf News",
-        "[World] New Epstein files bill becomes law after US Congress overrides Trump veto",
+        "[World] Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
         "[World] Board of Peace and Cairo sign deal to train new Gaza police force in Egypt",
         "[World] US commerce secretary rejects blame for Nvidia chips going to China in fiery hearing",
         "[World] 'Chaos phase of cyber security is here' - how one AI tool is supercharging hacking",
@@ -63,7 +63,7 @@
       "notes": [
         "US10Y 4.97% (+0.04pp 5d)",
         "Dollar +0.4% 5d",
-        "Oil $82 (-2% 20d)",
+        "Oil $81 (-3% 20d)",
         "VIX 20.4",
         "Nasdaq +4.7% 5d",
         "Fear&Greed 8",
@@ -78,7 +78,7 @@
       ],
       "total": 0
     },
-    "fetched_utc": "2026-12-18T05:05:40.056053+00:00",
+    "fetched_utc": "2026-12-18T05:52:46.361256+00:00",
     "ok": true
   },
   "paused_until": "2026-12-17T21:05:29.973136+00:00"
