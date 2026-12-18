@@ -1,5 +1,7 @@
 {
   "cooldown": {
+    "BNB-USDT": "2026-12-19T05:05:34.768469+00:00",
+    "BTC-USDT": "2026-12-19T05:05:32.313376+00:00",
     "NEAR-USDT": "2026-12-19T03:05:37.715721+00:00"
   },
   "last_briefing_slot": "2026-12-18-4",
@@ -44,10 +46,10 @@
         "[Macro_CPI_PPI] The Fed is rethinking how it signals interest rates. What could replace the \u2018dot plot\u2019? - CNBC",
         "[Macro_CPI_PPI] Trump is 'disappointed' in Fed Chairman Warsh 'so far' - Yahoo Finance",
         "[Macro_CPI_PPI] Federal judge largely upholds Oregon\u2019s ban on excessive out-of-state interest rates - Oregon Capital Chronicle",
-        "[Geopolitics_Iran_US] Why Iran is demanding compensation from five Arab countries over Iran war - Al Jazeera",
+        "[Geopolitics_Iran_US] The U.S. and Iran are playing with fire \u2013 and Trump isn\u2019t paying attention - Yahoo",
+        "[Geopolitics_Iran_US] Iran says it has begun to break the US naval blockade: What are its options? - Al Jazeera",
         "[Geopolitics_Iran_US] Iran says no serious negotiation process with US underway - Reuters",
-        "[Geopolitics_Iran_US] Iran Taking Concrete Steps to Break US Blockade, Still Open to Talks - ASHARQ AL-AWSAT English",
-        "[Geopolitics_Iran_US] US-Iran War Live Updates: Iran\u2019s IRGC warns tankers over unauthorised ship-to-ship oil transfers in Hormuz - The Indian Express",
+        "[Geopolitics_Iran_US] Araqchi: Iran to Resist US Pressure Until It Accepts Dignified Deal to End War - Tasnim",
         "[World] Ukraine strikes Russian bridge to Crimea, Russia says",
         "[World] Justin Timberlake tells documentary he was abused as a toddler",
         "[World] German states back commission to assess possible ban on far-right AfD",
@@ -59,11 +61,11 @@
       ],
       "news_sentiment": -0.333,
       "notes": [
-        "US10Y 4.99% (+0.11pp 5d)",
-        "Dollar +0.8% 5d",
+        "US10Y 4.98% (+0.10pp 5d)",
+        "Dollar +0.7% 5d",
         "Oil $81 (-3% 20d)",
-        "VIX 18.6",
-        "Nasdaq +4.6% 5d",
+        "VIX 18.0",
+        "Nasdaq +5.2% 5d",
         "Fear&Greed 10",
         "News: Geopolitics+: trade deal, Macro-: inflation surges"
       ],
@@ -77,8 +79,8 @@
       ],
       "total": -1
     },
-    "fetched_utc": "2026-12-18T16:05:44.088566+00:00",
+    "fetched_utc": "2026-12-18T17:05:36.772593+00:00",
     "ok": true
   },
-  "paused_until": "2026-12-18T21:05:37.715721+00:00"
+  "paused_until": "2026-12-18T23:05:34.768469+00:00"
 }
