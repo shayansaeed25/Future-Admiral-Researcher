@@ -4,7 +4,7 @@
     "BTC-USDT": "2026-12-19T05:05:32.313376+00:00",
     "NEAR-USDT": "2026-12-19T03:05:37.715721+00:00"
   },
-  "last_briefing_slot": "2026-12-18-4",
+  "last_briefing_slot": "2026-12-18-5",
   "last_feed_alert_utc": "",
   "last_heartbeat_date": "2026-12-18",
   "last_signal_candle_ts": {
@@ -47,13 +47,13 @@
         "[Macro_CPI_PPI] Most major central banks hiked in unison this year, but 2027 looks different - Reuters",
         "[Macro_CPI_PPI] What we underestimated about the strength of AI's buildout - Axios",
         "[Geopolitics_Iran_US] The U.S. and Iran are playing with fire \u2013 and Trump isn\u2019t paying attention - Yahoo",
-        "[Geopolitics_Iran_US] Qatar continuing mediation efforts between US and Iran, prime minister says - Al Jazeera",
+        "[Geopolitics_Iran_US] Iran says it has begun to break the US naval blockade: What are its options? - Al Jazeera",
         "[Geopolitics_Iran_US] Iran says no serious negotiation process with US underway - Reuters",
         "[Geopolitics_Iran_US] Iran sees no serious US negotiations as tanker strikes intensify - The Arab Weekly",
         "[World] Ukraine strikes Russian bridge to Crimea, Russia says",
         "[World] Justin Timberlake tells documentary he was abused as a toddler",
         "[World] German states back commission to assess possible ban on far-right AfD",
-        "[World] Extra counter-terror resources could not have prevented Bondi attack, antisemitism inquiry says",
+        "[World] UN peacekeepers to stay longer than year-end in Lebanon in compromise",
         "[CNBC_Economy] Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
         "[CNBC_Economy] European Central Bank follows Fed with rate hike after surprise UK hold",
         "[CNBC_Economy] Modi\u2019s mega trade deals could turn India into a $2 trillion export powerhouse",
@@ -62,10 +62,10 @@
       "news_sentiment": -0.333,
       "notes": [
         "US10Y 4.98% (+0.10pp 5d)",
-        "Dollar +0.8% 5d",
+        "Dollar +0.7% 5d",
         "Oil $81 (-3% 20d)",
-        "VIX 17.9",
-        "Nasdaq +5.1% 5d",
+        "VIX 17.5",
+        "Nasdaq +5.3% 5d",
         "Fear&Greed 10",
         "News: Geopolitics+: trade deal, Macro-: inflation surges"
       ],
@@ -79,7 +79,7 @@
       ],
       "total": -1
     },
-    "fetched_utc": "2026-12-18T19:05:38.785962+00:00",
+    "fetched_utc": "2026-12-18T20:05:50.312246+00:00",
     "ok": true
   },
   "paused_until": "2026-12-18T23:05:34.768469+00:00"
