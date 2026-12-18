@@ -13,7 +13,7 @@
     "ARB-USDT": 1796734800000,
     "ATOM-USDT": 1797512400000,
     "BCH-USDT": 1797346800000,
-    "BNB-USDT": 1797508800000,
+    "BNB-USDT": 1797595200000,
     "BTC-USDT": 1797591600000,
     "DOGE-USDT": 1797454800000,
     "DOT-USDT": 1795305600000,
@@ -33,6 +33,7 @@
       "blackout": false,
       "blackout_reason": "",
       "catalysts": [
+        "Geopolitics-: strait of hormuz",
         "Geopolitics+: trade deal",
         "Macro-: inflation surges",
         "Macro-: rate hike"
@@ -42,43 +43,42 @@
       ],
       "fear_greed": 10,
       "headlines": [
+        "[Macro_CPI_PPI] Global central banks enter 2027 at different hike speeds - Reuters",
         "[Macro_CPI_PPI] Trump is 'disappointed' in Fed Chairman Warsh 'so far' - Yahoo Finance",
         "[Macro_CPI_PPI] Federal judge largely upholds Oregon\u2019s ban on excessive out-of-state interest rates - Oregon Capital Chronicle",
-        "[Macro_CPI_PPI] Wall St Week Ahead Inflation data headlines holiday-shortened week as investors hope for Santa rally - Reuters",
-        "[Macro_CPI_PPI] Why is the US Fed raising interest rates and will it curb inflation? - Al Jazeera",
-        "[Geopolitics_Iran_US] Iran will not back down, seeks dignified end to war, says FM Araghchi - Al Jazeera",
-        "[Geopolitics_Iran_US] The U.S. and Iran are playing with fire \u2013 and Trump isn\u2019t paying attention - Yahoo",
+        "[Macro_CPI_PPI] The Tug of War Between A.I. and Interest Rates - The New York Times",
+        "[Geopolitics_Iran_US] Qatar continuing mediation efforts between US and Iran, prime minister says - Al Jazeera",
         "[Geopolitics_Iran_US] Iran says no serious negotiation process with US underway - Reuters",
-        "[Geopolitics_Iran_US] Iran Taking Concrete Steps to Break US Blockade, Still Open to Talks - ASHARQ AL-AWSAT English",
+        "[Geopolitics_Iran_US] Iran launch operations to break US naval blockade in Strait of Hormuz - The Jerusalem Post",
+        "[Geopolitics_Iran_US] Iranian Army: Preparing for 'War Beyond the Region' on Supreme Leader\u2019s Orders - ASHARQ AL-AWSAT English",
         "[World] Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
-        "[World] Extra counter-terror resources could not have prevented Bondi attack, antisemitism inquiry says",
         "[World] Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
-        "[World] Luigi Mangione faces up to life in prison at Friday sentencing",
+        "[World] German states back commission to assess possible AfD ban",
+        "[World] Extra counter-terror resources could not have prevented Bondi attack, antisemitism inquiry says",
         "[CNBC_Economy] Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
         "[CNBC_Economy] European Central Bank follows Fed with rate hike after surprise UK hold",
         "[CNBC_Economy] Modi\u2019s mega trade deals could turn India into a $2 trillion export powerhouse",
         "[CNBC_Economy] Singapore non-oil exports growth plunges in November, missing expectations by a wide margin"
       ],
-      "news_sentiment": -0.333,
+      "news_sentiment": -0.51,
       "notes": [
         "US10Y 4.97% (+0.04pp 5d)",
         "Dollar +0.6% 5d",
-        "Oil $80 (-4% 20d)",
+        "Oil $80 (-3% 20d)",
         "VIX 20.7",
         "Nasdaq +4.7% 5d",
         "Fear&Greed 10",
-        "News: Geopolitics+: trade deal, Macro-: inflation surges"
+        "News: Geopolitics-: strait of hormuz, Geopolitics+: trade deal"
       ],
       "risk": 0,
       "story": [
         "US tech stocks rising",
         "extreme retail fear (contrarian whale accumulation zone)",
-        "geopolitical de-escalation / talks progress",
         "inflation/Fed headlines hawkish (CPI/PPI/rates pressure)"
       ],
       "total": 0
     },
-    "fetched_utc": "2026-12-18T12:32:37.902957+00:00",
+    "fetched_utc": "2026-12-18T13:05:37.227933+00:00",
     "ok": true
   },
   "paused_until": "2026-12-17T21:05:29.973136+00:00"
