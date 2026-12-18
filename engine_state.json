@@ -42,11 +42,11 @@
       ],
       "fear_greed": 10,
       "headlines": [
+        "[Macro_CPI_PPI] Trump is 'disappointed' in Fed Chairman Warsh 'so far' - Yahoo Finance",
         "[Macro_CPI_PPI] Federal judge largely upholds Oregon\u2019s ban on excessive out-of-state interest rates - Oregon Capital Chronicle",
         "[Macro_CPI_PPI] Wall St Week Ahead Inflation data headlines holiday-shortened week as investors hope for Santa rally - Reuters",
-        "[Macro_CPI_PPI] Trump is 'disappointed' in Fed Chairman Warsh 'so far' - Yahoo Finance",
-        "[Macro_CPI_PPI] The Tug of War Between A.I. and Interest Rates - The New York Times",
-        "[Geopolitics_Iran_US] Iran says it has begun to break the US naval blockade: What are its options? - Al Jazeera",
+        "[Macro_CPI_PPI] Why is the US Fed raising interest rates and will it curb inflation? - Al Jazeera",
+        "[Geopolitics_Iran_US] Iran will not back down, seeks dignified end to war, says FM Araghchi - Al Jazeera",
         "[Geopolitics_Iran_US] The U.S. and Iran are playing with fire \u2013 and Trump isn\u2019t paying attention - Yahoo",
         "[Geopolitics_Iran_US] Iran says no serious negotiation process with US underway - Reuters",
         "[Geopolitics_Iran_US] Iran Taking Concrete Steps to Break US Blockade, Still Open to Talks - ASHARQ AL-AWSAT English",
@@ -64,7 +64,7 @@
         "US10Y 4.97% (+0.04pp 5d)",
         "Dollar +0.6% 5d",
         "Oil $80 (-4% 20d)",
-        "VIX 20.8",
+        "VIX 20.7",
         "Nasdaq +4.7% 5d",
         "Fear&Greed 10",
         "News: Geopolitics+: trade deal, Macro-: inflation surges"
@@ -78,7 +78,7 @@
       ],
       "total": 0
     },
-    "fetched_utc": "2026-12-18T12:05:32.851179+00:00",
+    "fetched_utc": "2026-12-18T12:32:37.902957+00:00",
     "ok": true
   },
   "paused_until": "2026-12-17T21:05:29.973136+00:00"
