@@ -33,7 +33,6 @@
       "blackout": false,
       "blackout_reason": "",
       "catalysts": [
-        "Geopolitics-: strait of hormuz",
         "Geopolitics+: trade deal",
         "Macro-: inflation surges",
         "Macro-: rate hike"
@@ -46,11 +45,11 @@
         "[Macro_CPI_PPI] Global central banks enter 2027 at different hike speeds - Reuters",
         "[Macro_CPI_PPI] Trump is 'disappointed' in Fed Chairman Warsh 'so far' - Yahoo Finance",
         "[Macro_CPI_PPI] Federal judge largely upholds Oregon\u2019s ban on excessive out-of-state interest rates - Oregon Capital Chronicle",
-        "[Macro_CPI_PPI] The Tug of War Between A.I. and Interest Rates - The New York Times",
+        "[Macro_CPI_PPI] Why is the US Fed raising interest rates and will it curb inflation? - Al Jazeera",
         "[Geopolitics_Iran_US] Qatar continuing mediation efforts between US and Iran, prime minister says - Al Jazeera",
         "[Geopolitics_Iran_US] Iran says no serious negotiation process with US underway - Reuters",
-        "[Geopolitics_Iran_US] Iran launch operations to break US naval blockade in Strait of Hormuz - The Jerusalem Post",
-        "[Geopolitics_Iran_US] Iranian Army: Preparing for 'War Beyond the Region' on Supreme Leader\u2019s Orders - ASHARQ AL-AWSAT English",
+        "[Geopolitics_Iran_US] Iran Taking Concrete Steps to Break US Blockade, Still Open to Talks - ASHARQ AL-AWSAT English",
+        "[Geopolitics_Iran_US] Iran orders military to break US blockade as Qatar pushes talks - The New Arab",
         "[World] Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
         "[World] Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
         "[World] German states back commission to assess possible AfD ban",
@@ -60,25 +59,26 @@
         "[CNBC_Economy] Modi\u2019s mega trade deals could turn India into a $2 trillion export powerhouse",
         "[CNBC_Economy] Singapore non-oil exports growth plunges in November, missing expectations by a wide margin"
       ],
-      "news_sentiment": -0.51,
+      "news_sentiment": -0.333,
       "notes": [
-        "US10Y 4.97% (+0.04pp 5d)",
-        "Dollar +0.6% 5d",
-        "Oil $80 (-3% 20d)",
+        "US10Y 4.98% (+0.10pp 5d)",
+        "Dollar +0.7% 5d",
+        "Oil $81 (-3% 20d)",
         "VIX 20.7",
         "Nasdaq +4.7% 5d",
         "Fear&Greed 10",
-        "News: Geopolitics-: strait of hormuz, Geopolitics+: trade deal"
+        "News: Geopolitics+: trade deal, Macro-: inflation surges"
       ],
       "risk": 0,
       "story": [
         "US tech stocks rising",
         "extreme retail fear (contrarian whale accumulation zone)",
+        "geopolitical de-escalation / talks progress",
         "inflation/Fed headlines hawkish (CPI/PPI/rates pressure)"
       ],
       "total": 0
     },
-    "fetched_utc": "2026-12-18T13:05:37.227933+00:00",
+    "fetched_utc": "2026-12-18T14:05:40.373217+00:00",
     "ok": true
   },
   "paused_until": "2026-12-17T21:05:29.973136+00:00"
