@@ -42,6 +42,14 @@
       ],
       "fear_greed": 12,
       "headlines": [
+        "[Macro_CPI_PPI] Federal Reserve raises interest rates for the 1st time since 2023 - ABC News - Breaking News, Latest News and Videos",
+        "[Macro_CPI_PPI] The Fed is rethinking how it signals interest rates. What could replace the \u2018dot plot\u2019? - CNBC",
+        "[Macro_CPI_PPI] Why is the US Fed raising interest rates and will it curb inflation? - Al Jazeera",
+        "[Macro_CPI_PPI] The Fed Just Raised Rates During a December Sell-Off. History Says What Could Happen in 2027. - The Motley Fool",
+        "[Geopolitics_Iran_US] The Iran War Cannot Be Separated from the Middle East\u2019s Numerous Conflicts - Democracy for the Arab World Now",
+        "[Geopolitics_Iran_US] Iran Update, December 16, 2026 - Institute for the Study of War",
+        "[Geopolitics_Iran_US] US unlawfully hid troops in Gulf hotels, offices during Iran war, Amnesty says - Middle East Eye",
+        "[Geopolitics_Iran_US] US: Military personnel moved to hotels during Operation Epic Fury \u2018put civilian lives at risk\u2019 \u2013 new briefing - Amnesty International",
         "[World] Romania accuses Russia of attacking three cargo ships in Nato country's waters",
         "[World] Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
         "[World] Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
@@ -49,11 +57,7 @@
         "[CNBC_Economy] Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
         "[CNBC_Economy] European Central Bank follows Fed with rate hike after surprise UK hold",
         "[CNBC_Economy] Modi\u2019s mega trade deals could turn India into a $2 trillion export powerhouse",
-        "[CNBC_Economy] Singapore non-oil exports growth plunges in November, missing expectations by a wide margin",
-        "[Cointelegraph] Binance restricts KuCoin transactions following EU sanctions",
-        "[Cointelegraph] Here\u2019s what happened in crypto today",
-        "[Cointelegraph] Bittensor upgrades to quantum-resistant signatures with emergency \u2018kill switch\u2019",
-        "[Cointelegraph] Texas adopts new power grid fees for Bitcoin miners, AI data centers"
+        "[CNBC_Economy] Singapore non-oil exports growth plunges in November, missing expectations by a wide margin"
       ],
       "news_sentiment": -0.333,
       "notes": [
@@ -75,7 +79,7 @@
       ],
       "total": -1
     },
-    "fetched_utc": "2026-12-19T22:05:54.010491+00:00",
+    "fetched_utc": "2026-12-19T23:05:33.788345+00:00",
     "ok": true
   },
   "paused_until": "2026-12-18T23:05:34.768469+00:00"
