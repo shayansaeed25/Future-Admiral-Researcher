@@ -4,9 +4,9 @@
     "BTC-USDT": "2026-12-19T05:05:32.313376+00:00",
     "NEAR-USDT": "2026-12-19T03:05:37.715721+00:00"
   },
-  "last_briefing_slot": "2026-12-19-0",
+  "last_briefing_slot": "2026-12-19-1",
   "last_feed_alert_utc": "",
-  "last_heartbeat_date": "2026-12-18",
+  "last_heartbeat_date": "2026-12-19",
   "last_signal_candle_ts": {
     "ADA-USDT": 1796036400000,
     "APT-USDT": 1794988800000,
@@ -48,8 +48,8 @@
         "[Macro_CPI_PPI] Trump is 'disappointed' in Fed Chairman Warsh 'so far' - Yahoo Finance",
         "[Geopolitics_Iran_US] Iran\u2019s Nuclear Dilemma - Middle East Council on Global Affairs",
         "[Geopolitics_Iran_US] The Iran War Cannot Be Separated from the Middle East\u2019s Numerous Conflicts - Democracy for the Arab World Now",
-        "[Geopolitics_Iran_US] Miliband warns US against renewing hostilities against Iran - The Guardian",
         "[Geopolitics_Iran_US] Iran Update, December 16, 2026 - Institute for the Study of War",
+        "[Geopolitics_Iran_US] Miliband warns US against renewing hostilities against Iran - The Guardian",
         "[World] Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
         "[World] US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
         "[World] Ukraine strikes Russian bridge to Crimea, Russia says",
@@ -79,7 +79,7 @@
       ],
       "total": -1
     },
-    "fetched_utc": "2026-12-19T03:05:33.530602+00:00",
+    "fetched_utc": "2026-12-19T04:05:36.103026+00:00",
     "ok": true
   },
   "paused_until": "2026-12-18T23:05:34.768469+00:00"
