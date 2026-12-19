@@ -43,9 +43,9 @@
       "fear_greed": 12,
       "headlines": [
         "[Macro_CPI_PPI] Federal Reserve raises interest rates for the 1st time since 2023 - ABC News - Breaking News, Latest News and Videos",
+        "[Macro_CPI_PPI] Wall St Week Ahead: Inflation data headlines holiday-shortened week as investors hope for Santa rally - Reuters",
         "[Macro_CPI_PPI] The Fed is rethinking how it signals interest rates. What could replace the \u2018dot plot\u2019? - CNBC",
         "[Macro_CPI_PPI] Why is the US Fed raising interest rates and will it curb inflation? - Al Jazeera",
-        "[Macro_CPI_PPI] Wall St brokerages expect Fed to raise rates in 2027 as inflation persists - Reuters",
         "[Geopolitics_Iran_US] The Iran War Cannot Be Separated from the Middle East\u2019s Numerous Conflicts - Democracy for the Arab World Now",
         "[Geopolitics_Iran_US] Iran Update, December 16, 2026 - Institute for the Study of War",
         "[Geopolitics_Iran_US] Iran warns of 'dangerous' US economic war - China Daily",
@@ -79,7 +79,7 @@
       ],
       "total": -1
     },
-    "fetched_utc": "2026-12-19T17:05:43.724535+00:00",
+    "fetched_utc": "2026-12-19T17:52:44.225771+00:00",
     "ok": true
   },
   "paused_until": "2026-12-18T23:05:34.768469+00:00"
