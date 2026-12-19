@@ -4,7 +4,7 @@
     "BTC-USDT": "2026-12-19T05:05:32.313376+00:00",
     "NEAR-USDT": "2026-12-19T03:05:37.715721+00:00"
   },
-  "last_briefing_slot": "2026-12-19-2",
+  "last_briefing_slot": "2026-12-19-3",
   "last_feed_alert_utc": "",
   "last_heartbeat_date": "2026-12-19",
   "last_signal_candle_ts": {
@@ -34,8 +34,8 @@
       "blackout_reason": "",
       "catalysts": [
         "Geopolitics+: trade deal",
-        "Macro-: rate hike",
-        "Macro-: inflation surges"
+        "Macro-: inflation surges",
+        "Macro-: rate hike"
       ],
       "errors": [
         "FREDcsv T10YIE: ReadTimeout HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed "
@@ -44,22 +44,22 @@
       "headlines": [
         "[Macro_CPI_PPI] The Fed is rethinking how it signals interest rates. What could replace the \u2018dot plot\u2019? - CNBC",
         "[Macro_CPI_PPI] Federal Reserve raises interest rates for the 1st time since 2023 - ABC News - Breaking News, Latest News and Videos",
-        "[Macro_CPI_PPI] Interest Rate Hikes, Cuts, or a Pause? What to Expect from the Fed in 2027 - Morningstar",
+        "[Macro_CPI_PPI] Wall St Week: Ahead Inflation data headlines holiday-shortened week as investors hope for Santa rally - Reuters",
         "[Macro_CPI_PPI] Why is the US Fed raising interest rates and will it curb inflation? - Al Jazeera",
-        "[Geopolitics_Iran_US] The Iran War Cannot Be Separated from the Middle East\u2019s Numerous Conflicts - Democracy for the Arab World Now",
-        "[Geopolitics_Iran_US] Iran warns of 'dangerous' US economic war - China Daily",
-        "[Geopolitics_Iran_US] Iran Update, December 16, 2026 - Institute for the Study of War",
-        "[Geopolitics_Iran_US] Iran\u2019s Nuclear Dilemma - Middle East Council on Global Affairs",
         "[World] Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
-        "[World] Chinese premiere of Dune: Part Three cancelled",
+        "[World] Dune apologises for costume designer's comments after China premiere cancelled",
         "[World] US says thousands of Somali refugees could be deported",
         "[World] Ukraine strikes Russian bridge to Crimea, Russia says",
         "[CNBC_Economy] Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
         "[CNBC_Economy] European Central Bank follows Fed with rate hike after surprise UK hold",
         "[CNBC_Economy] Modi\u2019s mega trade deals could turn India into a $2 trillion export powerhouse",
-        "[CNBC_Economy] Singapore non-oil exports growth plunges in November, missing expectations by a wide margin"
+        "[CNBC_Economy] Singapore non-oil exports growth plunges in November, missing expectations by a wide margin",
+        "[Cointelegraph] Binance restricts KuCoin transactions following EU sanctions",
+        "[Cointelegraph] Here\u2019s what happened in crypto today",
+        "[Cointelegraph] Bittensor upgrades to quantum-resistant signatures with emergency \u2018kill switch\u2019",
+        "[Cointelegraph] Texas adopts new power grid fees for Bitcoin miners, AI data centers"
       ],
-      "news_sentiment": -0.5,
+      "news_sentiment": -0.333,
       "notes": [
         "US10Y 4.98% (+0.10pp 5d)",
         "Dollar +0.7% 5d",
@@ -67,7 +67,7 @@
         "VIX 17.4",
         "Nasdaq +5.5% 5d",
         "Fear&Greed 12",
-        "News: Geopolitics+: trade deal, Macro-: rate hike"
+        "News: Geopolitics+: trade deal, Macro-: inflation surges"
       ],
       "risk": 0,
       "story": [
@@ -79,7 +79,7 @@
       ],
       "total": -1
     },
-    "fetched_utc": "2026-12-19T11:05:29.530359+00:00",
+    "fetched_utc": "2026-12-19T12:05:48.507090+00:00",
     "ok": true
   },
   "paused_until": "2026-12-18T23:05:34.768469+00:00"
