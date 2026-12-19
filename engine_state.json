@@ -42,10 +42,6 @@
       ],
       "fear_greed": 12,
       "headlines": [
-        "[Macro_CPI_PPI] The Fed is rethinking how it signals interest rates. What could replace the \u2018dot plot\u2019? - CNBC",
-        "[Macro_CPI_PPI] Federal Reserve raises interest rates for the 1st time since 2023 - ABC News - Breaking News, Latest News and Videos",
-        "[Macro_CPI_PPI] Wall St Week: Ahead Inflation data headlines holiday-shortened week as investors hope for Santa rally - Reuters",
-        "[Macro_CPI_PPI] Why is the US Fed raising interest rates and will it curb inflation? - Al Jazeera",
         "[World] Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
         "[World] Dune apologises for costume designer's comments after China premiere cancelled",
         "[World] US says thousands of Somali refugees could be deported",
@@ -79,7 +75,7 @@
       ],
       "total": -1
     },
-    "fetched_utc": "2026-12-19T12:05:48.507090+00:00",
+    "fetched_utc": "2026-12-19T13:05:50.913831+00:00",
     "ok": true
   },
   "paused_until": "2026-12-18T23:05:34.768469+00:00"
