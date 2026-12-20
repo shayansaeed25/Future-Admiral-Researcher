@@ -44,15 +44,15 @@
       ],
       "fear_greed": 13,
       "headlines": [
-        "[Macro_CPI_PPI] Federal Reserve raises interest rates for the 1st time since 2023 - ABC News - Breaking News, Latest News and Videos",
+        "[Macro_CPI_PPI] Fed holds interest rates steady in 1st move since Iran war spiked oil prices - ABC News - Breaking News, Latest News and Videos",
         "[Macro_CPI_PPI] The Fed is rethinking how it signals interest rates. What could replace the \u2018dot plot\u2019? - CNBC",
-        "[Macro_CPI_PPI] Why is the US Fed raising interest rates and will it curb inflation? - Al Jazeera",
-        "[Macro_CPI_PPI] Wall St brokerages expect Fed to raise rates in 2027 as inflation persists - Reuters",
+        "[Macro_CPI_PPI] 30 Day Federal Funds Futures - CME Group",
+        "[Macro_CPI_PPI] If the Fed Raises Interest Rates Again in 2027, History Says This Is the Best Move Investors Can Make - The Motley Fool",
         "[Geopolitics_Iran_US] Iran's military chief warns of 'greater risk' to US troops if war resumes - Middle East Eye",
         "[Geopolitics_Iran_US] The Iran War Cannot Be Separated from the Middle East\u2019s Numerous Conflicts - Democracy for the Arab World Now",
         "[Geopolitics_Iran_US] Iran Update, December 16, 2026 - Institute for the Study of War",
         "[Geopolitics_Iran_US] 2026 Iran war | Oil, Explained, United States, Israel, Strait of Hormuz, Map, & Conflict - Britannica",
-        "[World] Dozens injured as Israel anti-government protests turn violent",
+        "[World] Eisenkot says government 'will not surrender' as Israel protests turn violent",
         "[World] Serbia seeks international help to investigate factory explosion",
         "[World] Australia's Home Affairs department hit in latest wave of cyber-attacks",
         "[World] Vance calls out hecklers as he's booed at conservative conference",
@@ -80,7 +80,7 @@
       ],
       "total": -1
     },
-    "fetched_utc": "2026-12-20T09:05:32.853307+00:00",
+    "fetched_utc": "2026-12-20T10:05:37.143282+00:00",
     "ok": true
   },
   "paused_until": "2026-12-18T23:05:34.768469+00:00"
