@@ -4,7 +4,7 @@
     "BTC-USDT": "2026-12-19T05:05:32.313376+00:00",
     "NEAR-USDT": "2026-12-19T03:05:37.715721+00:00"
   },
-  "last_briefing_slot": "2026-12-20-1",
+  "last_briefing_slot": "2026-12-20-2",
   "last_feed_alert_utc": "",
   "last_heartbeat_date": "2026-12-20",
   "last_signal_candle_ts": {
@@ -80,7 +80,7 @@
       ],
       "total": -1
     },
-    "fetched_utc": "2026-12-20T07:05:33.832422+00:00",
+    "fetched_utc": "2026-12-20T08:05:28.828567+00:00",
     "ok": true
   },
   "paused_until": "2026-12-18T23:05:34.768469+00:00"
