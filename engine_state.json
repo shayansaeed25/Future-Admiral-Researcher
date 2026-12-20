@@ -34,6 +34,7 @@
       "blackout": false,
       "blackout_reason": "",
       "catalysts": [
+        "Geopolitics-: strait of hormuz",
         "Geopolitics+: trade deal",
         "Macro-: inflation surges",
         "Macro-: rate hike"
@@ -43,24 +44,24 @@
       ],
       "fear_greed": 13,
       "headlines": [
-        "[Macro_CPI_PPI] Fed holds interest rates steady in 1st move since Iran war spiked oil prices - ABC News - Breaking News, Latest News and Videos",
-        "[Macro_CPI_PPI] 30 Day Federal Funds Futures - CME Group",
+        "[Macro_CPI_PPI] Federal Reserve raises rates again, with 2 more hikes expected in 2027 - ABC News - Breaking News, Latest News and Videos",
+        "[Macro_CPI_PPI] Federal Reserve raises interest rates for the 1st time since 2023 - ABC News - Breaking News, Latest News and Videos",
+        "[Macro_CPI_PPI] The Fed is rethinking how it signals interest rates. What could replace the \u2018dot plot\u2019? - CNBC",
         "[Macro_CPI_PPI] Why is the US Fed raising interest rates and will it curb inflation? - Al Jazeera",
-        "[Macro_CPI_PPI] Federal Reserve hikes US interest rate and signals further rises likely in 2027 - BBC",
-        "[World] Eisenkot says government 'will not surrender' as Israel protests turn violent",
+        "[Geopolitics_Iran_US] Iran's military chief warns of 'greater risk' to US troops if war resumes - Middle East Eye",
+        "[Geopolitics_Iran_US] The Iran War Cannot Be Separated from the Middle East\u2019s Numerous Conflicts - Democracy for the Arab World Now",
+        "[Geopolitics_Iran_US] Iran Update, December 16, 2026 - Institute for the Study of War",
+        "[Geopolitics_Iran_US] 2026 Iran war | Oil, Explained, United States, Israel, Strait of Hormuz, Map, & Conflict - Britannica",
+        "[World] Israeli PM Eisenkot says government 'will not surrender' as protests turn violent",
         "[World] Serbia seeks international help to investigate factory explosion",
         "[World] Jordan executes three men over deadly church shooting",
         "[World] Vance calls out hecklers as he's booed at conservative conference",
         "[CNBC_Economy] Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
         "[CNBC_Economy] European Central Bank follows Fed with rate hike after surprise UK hold",
         "[CNBC_Economy] Modi\u2019s mega trade deals could turn India into a $2 trillion export powerhouse",
-        "[CNBC_Economy] Singapore non-oil exports growth plunges in November, missing expectations by a wide margin",
-        "[Cointelegraph] Microsoft accelerates post-quantum encryption development: Reuters",
-        "[Cointelegraph] Ethereum wallets should be quantum-safe without moving funds in 2027",
-        "[Cointelegraph] Korean crypto investors feeling quantum anxiety as they near retirement: Report",
-        "[Cointelegraph] Binance restricts KuCoin transactions following EU sanctions"
+        "[CNBC_Economy] Singapore non-oil exports growth plunges in November, missing expectations by a wide margin"
       ],
-      "news_sentiment": -0.333,
+      "news_sentiment": -0.51,
       "notes": [
         "US10Y 4.98% (+0.10pp 5d)",
         "Dollar +0.7% 5d",
@@ -68,19 +69,18 @@
         "VIX 17.4",
         "Nasdaq +5.5% 5d",
         "Fear&Greed 13",
-        "News: Geopolitics+: trade deal, Macro-: inflation surges"
+        "News: Geopolitics-: strait of hormuz, Geopolitics+: trade deal"
       ],
       "risk": 0,
       "story": [
         "dollar strengthening",
         "US tech stocks rising",
         "extreme retail fear (contrarian whale accumulation zone)",
-        "geopolitical de-escalation / talks progress",
         "inflation/Fed headlines hawkish (CPI/PPI/rates pressure)"
       ],
       "total": -1
     },
-    "fetched_utc": "2026-12-20T12:05:58.074011+00:00",
+    "fetched_utc": "2026-12-20T13:05:36.137359+00:00",
     "ok": true
   },
   "paused_until": "2026-12-18T23:05:34.768469+00:00"
