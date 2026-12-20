@@ -34,6 +34,7 @@
       "blackout": false,
       "blackout_reason": "",
       "catalysts": [
+        "Geopolitics-: strait of hormuz",
         "Geopolitics+: trade deal",
         "Macro-: inflation surges",
         "Macro-: rate hike"
@@ -43,44 +44,43 @@
       ],
       "fear_greed": 13,
       "headlines": [
-        "[Macro_CPI_PPI] The Fed is rethinking how it signals interest rates. What could replace the \u2018dot plot\u2019? - CNBC",
-        "[Macro_CPI_PPI] If the Fed Raises Interest Rates Again in 2027, History Says This Is the Best Move Investors Can Make - The Motley Fool",
         "[Macro_CPI_PPI] Federal Reserve raises interest rates for the 1st time since 2023 - ABC News - Breaking News, Latest News and Videos",
-        "[Macro_CPI_PPI] Federal judge largely upholds Oregon\u2019s ban on excessive out-of-state interest rates - Oregon Capital Chronicle",
+        "[Macro_CPI_PPI] The Fed is rethinking how it signals interest rates. What could replace the \u2018dot plot\u2019? - CNBC",
+        "[Macro_CPI_PPI] Why is the US Fed raising interest rates and will it curb inflation? - Al Jazeera",
+        "[Macro_CPI_PPI] Wall St brokerages expect Fed to raise rates in 2027 as inflation persists - Reuters",
+        "[Geopolitics_Iran_US] Iran's military chief warns of 'greater risk' to US troops if war resumes - Middle East Eye",
         "[Geopolitics_Iran_US] The Iran War Cannot Be Separated from the Middle East\u2019s Numerous Conflicts - Democracy for the Arab World Now",
         "[Geopolitics_Iran_US] Iran Update, December 16, 2026 - Institute for the Study of War",
-        "[Geopolitics_Iran_US] US unlawfully hid troops in Gulf hotels, offices during Iran war, Amnesty says - Middle East Eye",
-        "[Geopolitics_Iran_US] US: Military personnel moved to hotels during Operation Epic Fury \u2018put civilian lives at risk\u2019 \u2013 new briefing - Amnesty International",
-        "[World] Police officers injured as Israel anti-government protests turn violent",
+        "[Geopolitics_Iran_US] 2026 Iran war | Oil, Explained, United States, Israel, Strait of Hormuz, Map, & Conflict - Britannica",
+        "[World] Dozens injured as Israel anti-government protests turn violent",
         "[World] Serbia seeks international help to investigate factory explosion",
-        "[World] Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
-        "[World] Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+        "[World] Australia's Home Affairs department hit in latest wave of cyber-attacks",
+        "[World] Vance calls out hecklers as he's booed at conservative conference",
         "[CNBC_Economy] Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
         "[CNBC_Economy] European Central Bank follows Fed with rate hike after surprise UK hold",
         "[CNBC_Economy] Modi\u2019s mega trade deals could turn India into a $2 trillion export powerhouse",
         "[CNBC_Economy] Singapore non-oil exports growth plunges in November, missing expectations by a wide margin"
       ],
-      "news_sentiment": -0.333,
+      "news_sentiment": -0.51,
       "notes": [
         "US10Y 4.98% (+0.10pp 5d)",
         "Dollar +0.7% 5d",
-        "Oil $81 (-2% 20d)",
+        "Oil $81 (-3% 20d)",
         "VIX 17.4",
         "Nasdaq +5.5% 5d",
         "Fear&Greed 13",
-        "News: Geopolitics+: trade deal, Macro-: inflation surges"
+        "News: Geopolitics-: strait of hormuz, Geopolitics+: trade deal"
       ],
       "risk": 0,
       "story": [
         "dollar strengthening",
         "US tech stocks rising",
         "extreme retail fear (contrarian whale accumulation zone)",
-        "geopolitical de-escalation / talks progress",
         "inflation/Fed headlines hawkish (CPI/PPI/rates pressure)"
       ],
       "total": -1
     },
-    "fetched_utc": "2026-12-20T04:49:53.468695+00:00",
+    "fetched_utc": "2026-12-20T06:05:35.523635+00:00",
     "ok": true
   },
   "paused_until": "2026-12-18T23:05:34.768469+00:00"
