@@ -43,18 +43,18 @@
       ],
       "fear_greed": 13,
       "headlines": [
-        "[Macro_CPI_PPI] Federal Reserve raises interest rates for the 1st time since 2023 - ABC News - Breaking News, Latest News and Videos",
         "[Macro_CPI_PPI] The Fed is rethinking how it signals interest rates. What could replace the \u2018dot plot\u2019? - CNBC",
-        "[Macro_CPI_PPI] Why is the US Fed raising interest rates and will it curb inflation? - Al Jazeera",
-        "[Macro_CPI_PPI] Wall St brokerages expect Fed to raise rates in 2027 as inflation persists - Reuters",
+        "[Macro_CPI_PPI] If the Fed Raises Interest Rates Again in 2027, History Says This Is the Best Move Investors Can Make - The Motley Fool",
+        "[Macro_CPI_PPI] Federal Reserve raises interest rates for the 1st time since 2023 - ABC News - Breaking News, Latest News and Videos",
+        "[Macro_CPI_PPI] Federal judge largely upholds Oregon\u2019s ban on excessive out-of-state interest rates - Oregon Capital Chronicle",
         "[Geopolitics_Iran_US] The Iran War Cannot Be Separated from the Middle East\u2019s Numerous Conflicts - Democracy for the Arab World Now",
         "[Geopolitics_Iran_US] Iran Update, December 16, 2026 - Institute for the Study of War",
         "[Geopolitics_Iran_US] US unlawfully hid troops in Gulf hotels, offices during Iran war, Amnesty says - Middle East Eye",
         "[Geopolitics_Iran_US] US: Military personnel moved to hotels during Operation Epic Fury \u2018put civilian lives at risk\u2019 \u2013 new briefing - Amnesty International",
-        "[World] Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+        "[World] Police officers injured as Israel anti-government protests turn violent",
+        "[World] Serbia seeks international help to investigate factory explosion",
         "[World] Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
-        "[World] Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
-        "[World] Anglo American copper mine in Chile ordered to suspend operations after spill",
+        "[World] Romania accuses Russia of attacking three cargo ships in Nato country's waters",
         "[CNBC_Economy] Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
         "[CNBC_Economy] European Central Bank follows Fed with rate hike after surprise UK hold",
         "[CNBC_Economy] Modi\u2019s mega trade deals could turn India into a $2 trillion export powerhouse",
@@ -80,7 +80,7 @@
       ],
       "total": -1
     },
-    "fetched_utc": "2026-12-20T04:05:34.055474+00:00",
+    "fetched_utc": "2026-12-20T04:49:53.468695+00:00",
     "ok": true
   },
   "paused_until": "2026-12-18T23:05:34.768469+00:00"
