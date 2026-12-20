@@ -2,7 +2,7 @@
   "cooldown": {
     "SUI-USDT": "2026-12-21T02:05:38.694528+00:00"
   },
-  "last_briefing_slot": "2026-12-20-4",
+  "last_briefing_slot": "2026-12-20-5",
   "last_feed_alert_utc": "",
   "last_heartbeat_date": "2026-12-20",
   "last_signal_candle_ts": {
@@ -41,14 +41,6 @@
       ],
       "fear_greed": 13,
       "headlines": [
-        "[Macro_CPI_PPI] Federal Reserve raises rates again, with 2 more hikes expected in 2027 - ABC News - Breaking News, Latest News and Videos",
-        "[Macro_CPI_PPI] Federal Reserve raises interest rates for the 1st time since 2023 - ABC News - Breaking News, Latest News and Videos",
-        "[Macro_CPI_PPI] The Fed is rethinking how it signals interest rates. What could replace the \u2018dot plot\u2019? - CNBC",
-        "[Macro_CPI_PPI] Why is the US Fed raising interest rates and will it curb inflation? - Al Jazeera",
-        "[Geopolitics_Iran_US] Iran's military chief warns of 'greater risk' to US troops if war resumes - Middle East Eye",
-        "[Geopolitics_Iran_US] The Iran War Cannot Be Separated from the Middle East\u2019s Numerous Conflicts - Democracy for the Arab World Now",
-        "[Geopolitics_Iran_US] Trump\u2019s War on Iran Has Been a Predictable Fiasco - Jacobin",
-        "[Geopolitics_Iran_US] Iran Update, December 16, 2026 - Institute for the Study of War",
         "[World] Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
         "[World] Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
         "[World] Israeli PM Eisenkot says government 'will not surrender' after protests turn violent",
@@ -56,7 +48,11 @@
         "[CNBC_Economy] Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
         "[CNBC_Economy] European Central Bank follows Fed with rate hike after surprise UK hold",
         "[CNBC_Economy] Modi\u2019s mega trade deals could turn India into a $2 trillion export powerhouse",
-        "[CNBC_Economy] Singapore non-oil exports growth plunges in November, missing expectations by a wide margin"
+        "[CNBC_Economy] Singapore non-oil exports growth plunges in November, missing expectations by a wide margin",
+        "[Cointelegraph] Hodler\u2019s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything",
+        "[Cointelegraph] How the fight against financial crime is helping criminals",
+        "[Cointelegraph] Here\u2019s what happened in crypto today",
+        "[Cointelegraph] Microsoft accelerates post-quantum encryption development: Reuters"
       ],
       "news_sentiment": -0.333,
       "notes": [
@@ -78,7 +74,7 @@
       ],
       "total": -1
     },
-    "fetched_utc": "2026-12-20T19:05:37.570079+00:00",
+    "fetched_utc": "2026-12-20T20:00:48.531340+00:00",
     "ok": true
   },
   "paused_until": "2026-12-18T23:05:34.768469+00:00"
