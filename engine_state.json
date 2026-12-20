@@ -4,9 +4,9 @@
     "BTC-USDT": "2026-12-19T05:05:32.313376+00:00",
     "NEAR-USDT": "2026-12-19T03:05:37.715721+00:00"
   },
-  "last_briefing_slot": "2026-12-20-0",
+  "last_briefing_slot": "2026-12-20-1",
   "last_feed_alert_utc": "",
-  "last_heartbeat_date": "2026-12-19",
+  "last_heartbeat_date": "2026-12-20",
   "last_signal_candle_ts": {
     "ADA-USDT": 1796036400000,
     "APT-USDT": 1794988800000,
@@ -23,6 +23,7 @@
     "NEAR-USDT": 1797591600000,
     "OP-USDT": 1795064400000,
     "SOL-USDT": 1797084000000,
+    "SUI-USDT": 1797735600000,
     "TRX-USDT": 1796731200000,
     "UNI-USDT": 1796731200000,
     "XRP-USDT": 1797454800000
@@ -45,7 +46,7 @@
         "[Macro_CPI_PPI] Federal Reserve raises interest rates for the 1st time since 2023 - ABC News - Breaking News, Latest News and Videos",
         "[Macro_CPI_PPI] The Fed is rethinking how it signals interest rates. What could replace the \u2018dot plot\u2019? - CNBC",
         "[Macro_CPI_PPI] Why is the US Fed raising interest rates and will it curb inflation? - Al Jazeera",
-        "[Macro_CPI_PPI] Fed to Look Beyond Moderation in Preferred Inflation Gauge - Bloomberg",
+        "[Macro_CPI_PPI] Wall St brokerages expect Fed to raise rates in 2027 as inflation persists - Reuters",
         "[Geopolitics_Iran_US] The Iran War Cannot Be Separated from the Middle East\u2019s Numerous Conflicts - Democracy for the Arab World Now",
         "[Geopolitics_Iran_US] Iran Update, December 16, 2026 - Institute for the Study of War",
         "[Geopolitics_Iran_US] US unlawfully hid troops in Gulf hotels, offices during Iran war, Amnesty says - Middle East Eye",
@@ -79,7 +80,7 @@
       ],
       "total": -1
     },
-    "fetched_utc": "2026-12-20T03:05:33.928474+00:00",
+    "fetched_utc": "2026-12-20T04:05:34.055474+00:00",
     "ok": true
   },
   "paused_until": "2026-12-18T23:05:34.768469+00:00"
