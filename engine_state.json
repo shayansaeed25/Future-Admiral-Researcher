@@ -19,7 +19,7 @@
     "LINK-USDT": 1794880800000,
     "LTC-USDT": 1796940000000,
     "NEAR-USDT": 1797591600000,
-    "OP-USDT": 1795064400000,
+    "OP-USDT": 1797829200000,
     "SOL-USDT": 1797084000000,
     "SUI-USDT": 1797735600000,
     "TRX-USDT": 1796731200000,
@@ -41,14 +41,14 @@
       ],
       "fear_greed": 14,
       "headlines": [
-        "[Macro_CPI_PPI] Federal Reserve raises rates again, with 2 more hikes expected in 2027 - ABC News - Breaking News, Latest News and Videos",
+        "[Macro_CPI_PPI] Federal Reserve raises interest rates for the 1st time since 2023 - ABC News - Breaking News, Latest News and Videos",
         "[Macro_CPI_PPI] The Fed is rethinking how it signals interest rates. What could replace the \u2018dot plot\u2019? - CNBC",
         "[Macro_CPI_PPI] Why is the US Fed raising interest rates and will it curb inflation? - Al Jazeera",
         "[Macro_CPI_PPI] Federal Reserve hikes US interest rate and signals further rises likely in 2027 - BBC",
+        "[Geopolitics_Iran_US] Iran hits at least eight oil tankers in a day, sources say - Reuters",
+        "[Geopolitics_Iran_US] Rubio confirms U.S. is not close to resolving Iran war as attacks in Hormuz continue - CNBC",
         "[Geopolitics_Iran_US] The Iran War Cannot Be Separated from the Middle East\u2019s Numerous Conflicts - Democracy for the Arab World Now",
         "[Geopolitics_Iran_US] Trump\u2019s War on Iran Has Been a Predictable Fiasco - Jacobin",
-        "[Geopolitics_Iran_US] How the US-Iran war is reshaping regional security - Arab News",
-        "[Geopolitics_Iran_US] Iran's military chief warns of 'greater risk' to US troops if war resumes - Middle East Eye",
         "[World] Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
         "[World] Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
         "[World] Stanford student charged with rape is back in class - many on campus want to know why",
@@ -61,8 +61,8 @@
       "news_sentiment": -0.333,
       "notes": [
         "US10Y 4.98% (+0.10pp 5d)",
-        "Dollar +0.7% 5d",
-        "Oil $81 (-2% 20d)",
+        "Dollar +0.4% 5d",
+        "Oil $81 (-4% 20d)",
         "VIX 17.4",
         "Nasdaq +5.5% 5d",
         "Fear&Greed 14",
@@ -70,15 +70,14 @@
       ],
       "risk": 0,
       "story": [
-        "dollar strengthening",
         "US tech stocks rising",
         "extreme retail fear (contrarian whale accumulation zone)",
         "geopolitical de-escalation / talks progress",
         "inflation/Fed headlines hawkish (CPI/PPI/rates pressure)"
       ],
-      "total": -1
+      "total": 0
     },
-    "fetched_utc": "2026-12-21T05:05:36.659443+00:00",
+    "fetched_utc": "2026-12-21T06:05:34.412802+00:00",
     "ok": true
   },
   "paused_until": "2026-12-18T23:05:34.768469+00:00"
