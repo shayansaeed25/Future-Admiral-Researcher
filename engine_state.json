@@ -42,13 +42,13 @@
       "fear_greed": 14,
       "headlines": [
         "[Macro_CPI_PPI] Fate of Fed's rate-projection chart uncertain as Warsh retools public communications - Reuters",
-        "[Macro_CPI_PPI] Federal Reserve raises interest rates for the 1st time since 2023 - ABC News - Breaking News, Latest News and Videos",
-        "[Macro_CPI_PPI] Why higher rates might pack less punch for corporate America - Axios",
         "[Macro_CPI_PPI] Interest Rate Hikes, Cuts, or a Pause? What to Expect from the US Fed in 2027 - Morningstar",
+        "[Macro_CPI_PPI] Why higher rates might pack less punch for corporate America - Axios",
+        "[Macro_CPI_PPI] Federal Reserve raises interest rates for the 1st time since 2023 - ABC News - Breaking News, Latest News and Videos",
         "[Geopolitics_Iran_US] 2026 Was The Year The Iran War Changed The Middle East Without Settling It - Forbes",
+        "[Geopolitics_Iran_US] Iran will refer UAE to UN Security Council over role in US war - Middle East Eye",
         "[Geopolitics_Iran_US] Rubio confirms U.S. is not close to resolving Iran war as attacks in Hormuz continue - CNBC",
         "[Geopolitics_Iran_US] US Senate will probe how Trump took US to war in Iran, senior lawmaker says - Military Times",
-        "[Geopolitics_Iran_US] Iran to purse UAE in UN Security Council over role in US war - Middle East Eye",
         "[World] Ukrainians in 'tormented city' see life upended by Russian strikes",
         "[World] China vows measures against US laws to restrict AI chip exports",
         "[World] Large mosaic unearthed at school where Aristotle taught Alexander the Great",
@@ -78,7 +78,7 @@
       ],
       "total": -1
     },
-    "fetched_utc": "2026-12-21T21:05:42.158567+00:00",
+    "fetched_utc": "2026-12-21T22:05:44.295275+00:00",
     "ok": true
   },
   "paused_until": "2026-12-18T23:05:34.768469+00:00"
