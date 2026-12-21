@@ -2,9 +2,9 @@
   "cooldown": {
     "SUI-USDT": "2026-12-21T02:05:38.694528+00:00"
   },
-  "last_briefing_slot": "2026-12-21-0",
+  "last_briefing_slot": "2026-12-21-1",
   "last_feed_alert_utc": "",
-  "last_heartbeat_date": "2026-12-20",
+  "last_heartbeat_date": "2026-12-21",
   "last_signal_candle_ts": {
     "ADA-USDT": 1796036400000,
     "APT-USDT": 1794988800000,
@@ -45,14 +45,14 @@
         "[Macro_CPI_PPI] The Fed is rethinking how it signals interest rates. What could replace the \u2018dot plot\u2019? - CNBC",
         "[Macro_CPI_PPI] Why is the US Fed raising interest rates and will it curb inflation? - Al Jazeera",
         "[Macro_CPI_PPI] Federal Reserve hikes US interest rate and signals further rises likely in 2027 - BBC",
-        "[Geopolitics_Iran_US] Iran hits at least eight oil tankers in a day, sources say - Reuters",
         "[Geopolitics_Iran_US] The Iran War Cannot Be Separated from the Middle East\u2019s Numerous Conflicts - Democracy for the Arab World Now",
         "[Geopolitics_Iran_US] Trump\u2019s War on Iran Has Been a Predictable Fiasco - Jacobin",
         "[Geopolitics_Iran_US] Iran's military chief warns of 'greater risk' to US troops if war resumes - Middle East Eye",
-        "[World] Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+        "[Geopolitics_Iran_US] How the US-Iran war is reshaping regional security - Arab News",
         "[World] Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
-        "[World] Israeli PM Eisenkot says government 'will not surrender' after protests turn violent",
-        "[World] Serbia seeks international help to investigate factory explosion",
+        "[World] Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+        "[World] Stanford student charged with rape is back in class - many on campus want to know why",
+        "[World] US braces for storm that could bring Christmas travel disruption",
         "[CNBC_Economy] Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
         "[CNBC_Economy] European Central Bank follows Fed with rate hike after surprise UK hold",
         "[CNBC_Economy] Modi\u2019s mega trade deals could turn India into a $2 trillion export powerhouse",
@@ -77,7 +77,7 @@
       ],
       "total": 0
     },
-    "fetched_utc": "2026-12-21T03:05:33.554155+00:00",
+    "fetched_utc": "2026-12-21T04:05:32.361924+00:00",
     "ok": true
   },
   "paused_until": "2026-12-18T23:05:34.768469+00:00"
