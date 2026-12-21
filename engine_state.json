@@ -41,10 +41,10 @@
       ],
       "fear_greed": 14,
       "headlines": [
+        "[Macro_CPI_PPI] Fate of Fed's rate-projection chart uncertain as Warsh retools public communications - Reuters",
         "[Macro_CPI_PPI] Interest Rate Hikes, Cuts, or a Pause? What to Expect from the US Fed in 2027 - Morningstar",
         "[Macro_CPI_PPI] Federal Reserve raises interest rates for the 1st time since 2023 - ABC News - Breaking News, Latest News and Videos",
-        "[Macro_CPI_PPI] Fate of Fed's rate-projection chart uncertain as Warsh retools public communications - Reuters",
-        "[Macro_CPI_PPI] Why is the US Fed raising interest rates and will it curb inflation? - Al Jazeera",
+        "[Macro_CPI_PPI] The Fed is rethinking how it signals interest rates. What could replace the \u2018dot plot\u2019? - CNBC",
         "[Geopolitics_Iran_US] Rubio confirms U.S. is not close to resolving Iran war as attacks in Hormuz continue - CNBC",
         "[Geopolitics_Iran_US] Iran's military chief warns of 'greater risk' to US troops if war resumes - Middle East Eye",
         "[Geopolitics_Iran_US] Iran War Pulls 19,000 Pacific Troops as Missile Stocks Run Low, Top Admiral Says - Military.com",
@@ -60,9 +60,9 @@
       ],
       "news_sentiment": -0.5,
       "notes": [
-        "US10Y 4.98% (+0.10pp 5d)",
+        "US10Y 5.00% (+0.14pp 5d)",
         "Dollar +0.2% 5d",
-        "Oil $81 (-3% 20d)",
+        "Oil $82 (-3% 20d)",
         "VIX 17.4",
         "Nasdaq +5.5% 5d",
         "Fear&Greed 14",
@@ -77,7 +77,7 @@
       ],
       "total": 0
     },
-    "fetched_utc": "2026-12-21T13:05:41.985433+00:00",
+    "fetched_utc": "2026-12-21T14:05:37.748235+00:00",
     "ok": true
   },
   "paused_until": "2026-12-18T23:05:34.768469+00:00"
