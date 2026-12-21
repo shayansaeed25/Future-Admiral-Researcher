@@ -32,6 +32,7 @@
       "blackout": false,
       "blackout_reason": "",
       "catalysts": [
+        "Geopolitics-: strait of hormuz",
         "Geopolitics+: trade deal",
         "Macro-: rate hike",
         "Macro-: inflation surges"
@@ -43,12 +44,12 @@
       "headlines": [
         "[Macro_CPI_PPI] Interest Rate Hikes, Cuts, or a Pause? What to Expect from the US Fed in 2027 - Morningstar",
         "[Macro_CPI_PPI] Federal Reserve raises interest rates for the 1st time since 2023 - ABC News - Breaking News, Latest News and Videos",
-        "[Macro_CPI_PPI] The Fed is rethinking how it signals interest rates. What could replace the \u2018dot plot\u2019? - CNBC",
         "[Macro_CPI_PPI] Why is the US Fed raising interest rates and will it curb inflation? - Al Jazeera",
+        "[Macro_CPI_PPI] The Fed is rethinking how it signals interest rates. What could replace the \u2018dot plot\u2019? - CNBC",
         "[Geopolitics_Iran_US] Rubio confirms U.S. is not close to resolving Iran war as attacks in Hormuz continue - CNBC",
-        "[Geopolitics_Iran_US] The Iran War Cannot Be Separated from the Middle East\u2019s Numerous Conflicts - Democracy for the Arab World Now",
-        "[Geopolitics_Iran_US] How the US-Iran war is reshaping regional security - Arab News",
         "[Geopolitics_Iran_US] Iran's military chief warns of 'greater risk' to US troops if war resumes - Middle East Eye",
+        "[Geopolitics_Iran_US] How the US-Iran war is reshaping regional security - Arab News",
+        "[Geopolitics_Iran_US] Iran puts US Navy fleet on notice as chilling Strait of Hormuz mine-laying video drops - Fox News",
         "[World] Four Seasons singer Frankie Valli dies aged 92",
         "[World] European investigators to help Serbia establish cause of deadly explosion",
         "[World] Ukraine says strikes on Putin's Crimean Bridge halted rail traffic",
@@ -58,26 +59,25 @@
         "[CNBC_Economy] Modi\u2019s mega trade deals could turn India into a $2 trillion export powerhouse",
         "[CNBC_Economy] Singapore non-oil exports growth plunges in November, missing expectations by a wide margin"
       ],
-      "news_sentiment": -0.5,
+      "news_sentiment": -0.662,
       "notes": [
         "US10Y 4.98% (+0.10pp 5d)",
-        "Dollar +0.3% 5d",
-        "Oil $80 (-4% 20d)",
-        "VIX 17.8",
+        "Dollar +0.2% 5d",
+        "Oil $81 (-4% 20d)",
+        "VIX 17.7",
         "Nasdaq +5.5% 5d",
         "Fear&Greed 14",
-        "News: Geopolitics+: trade deal, Macro-: rate hike"
+        "News: Geopolitics-: strait of hormuz, Geopolitics+: trade deal"
       ],
       "risk": 0,
       "story": [
         "US tech stocks rising",
         "extreme retail fear (contrarian whale accumulation zone)",
-        "geopolitical de-escalation / talks progress",
         "inflation/Fed headlines hawkish (CPI/PPI/rates pressure)"
       ],
       "total": 0
     },
-    "fetched_utc": "2026-12-21T10:05:42.942348+00:00",
+    "fetched_utc": "2026-12-21T11:05:43.272664+00:00",
     "ok": true
   },
   "paused_until": "2026-12-18T23:05:34.768469+00:00"
