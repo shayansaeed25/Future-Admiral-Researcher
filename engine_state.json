@@ -11,7 +11,7 @@
     "ARB-USDT": 1796734800000,
     "ATOM-USDT": 1797512400000,
     "BCH-USDT": 1797346800000,
-    "BNB-USDT": 1797595200000,
+    "BNB-USDT": 1797872400000,
     "BTC-USDT": 1797840000000,
     "DOGE-USDT": 1797454800000,
     "DOT-USDT": 1795305600000,
@@ -44,11 +44,11 @@
         "[Macro_CPI_PPI] Fate of Fed's rate-projection chart uncertain as Warsh retools public communications - Reuters",
         "[Macro_CPI_PPI] Federal Reserve raises interest rates for the 1st time since 2023 - ABC News - Breaking News, Latest News and Videos",
         "[Macro_CPI_PPI] Interest Rate Hikes, Cuts, or a Pause? What to Expect from the US Fed in 2027 - Morningstar",
-        "[Macro_CPI_PPI] Why is the US Fed raising interest rates and will it curb inflation? - Al Jazeera",
+        "[Macro_CPI_PPI] Why higher rates might pack less punch for corporate America - Axios",
+        "[Geopolitics_Iran_US] Iran War 2026: What The Year Changed And What It Left Open - Forbes",
         "[Geopolitics_Iran_US] Rubio confirms U.S. is not close to resolving Iran war as attacks in Hormuz continue - CNBC",
-        "[Geopolitics_Iran_US] What We Know About Iran\u2019s Military Budget - The New York Times",
         "[Geopolitics_Iran_US] US Senate will probe how Trump took US to war in Iran, senior lawmaker says - Military Times",
-        "[Geopolitics_Iran_US] Iran's military chief warns of 'greater risk' to US troops if war resumes - Middle East Eye",
+        "[Geopolitics_Iran_US] Iran War Pulls 19,000 Pacific Troops as Missile Stocks Run Low, Top Admiral Says - Military.com",
         "[World] China vows measures against US laws to restrict AI chip exports",
         "[World] Four Seasons singer Frankie Valli dies aged 92",
         "[World] European investigators to help Serbia establish cause of deadly explosion",
@@ -60,11 +60,11 @@
       ],
       "news_sentiment": -0.5,
       "notes": [
-        "US10Y 5.01% (+0.15pp 5d)",
-        "Dollar +0.3% 5d",
+        "US10Y 5.02% (+0.16pp 5d)",
+        "Dollar +0.2% 5d",
         "Oil $81 (-3% 20d)",
-        "VIX 17.7",
-        "Nasdaq +6.9% 5d",
+        "VIX 17.3",
+        "Nasdaq +7.1% 5d",
         "Fear&Greed 14",
         "News: Geopolitics+: trade deal, Macro-: rate hike"
       ],
@@ -78,7 +78,7 @@
       ],
       "total": -1
     },
-    "fetched_utc": "2026-12-21T17:05:35.796349+00:00",
+    "fetched_utc": "2026-12-21T18:05:36.125427+00:00",
     "ok": true
   },
   "paused_until": "2026-12-18T23:05:34.768469+00:00"
