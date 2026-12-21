@@ -32,7 +32,6 @@
       "blackout": false,
       "blackout_reason": "",
       "catalysts": [
-        "Geopolitics-: strait of hormuz",
         "Geopolitics+: trade deal",
         "Macro-: rate hike",
         "Macro-: inflation surges"
@@ -48,8 +47,8 @@
         "[Macro_CPI_PPI] Why is the US Fed raising interest rates and will it curb inflation? - Al Jazeera",
         "[Geopolitics_Iran_US] Rubio confirms U.S. is not close to resolving Iran war as attacks in Hormuz continue - CNBC",
         "[Geopolitics_Iran_US] Iran's military chief warns of 'greater risk' to US troops if war resumes - Middle East Eye",
+        "[Geopolitics_Iran_US] Iran War Pulls 19,000 Pacific Troops as Missile Stocks Run Low, Top Admiral Says - Military.com",
         "[Geopolitics_Iran_US] How the US-Iran war is reshaping regional security - Arab News",
-        "[Geopolitics_Iran_US] Iran puts US Navy fleet on notice as chilling Strait of Hormuz mine-laying video drops - Fox News",
         "[World] China threatens 'measures' against US laws to restrict AI chip exports",
         "[World] Four Seasons singer Frankie Valli dies aged 92",
         "[World] European investigators to help Serbia establish cause of deadly explosion",
@@ -59,25 +58,26 @@
         "[CNBC_Economy] Modi\u2019s mega trade deals could turn India into a $2 trillion export powerhouse",
         "[CNBC_Economy] Singapore non-oil exports growth plunges in November, missing expectations by a wide margin"
       ],
-      "news_sentiment": -0.662,
+      "news_sentiment": -0.5,
       "notes": [
         "US10Y 4.98% (+0.10pp 5d)",
         "Dollar +0.2% 5d",
-        "Oil $81 (-4% 20d)",
-        "VIX 17.6",
+        "Oil $81 (-3% 20d)",
+        "VIX 17.4",
         "Nasdaq +5.5% 5d",
         "Fear&Greed 14",
-        "News: Geopolitics-: strait of hormuz, Geopolitics+: trade deal"
+        "News: Geopolitics+: trade deal, Macro-: rate hike"
       ],
       "risk": 0,
       "story": [
         "US tech stocks rising",
         "extreme retail fear (contrarian whale accumulation zone)",
+        "geopolitical de-escalation / talks progress",
         "inflation/Fed headlines hawkish (CPI/PPI/rates pressure)"
       ],
       "total": 0
     },
-    "fetched_utc": "2026-12-21T12:05:36.177350+00:00",
+    "fetched_utc": "2026-12-21T13:05:41.985433+00:00",
     "ok": true
   },
   "paused_until": "2026-12-18T23:05:34.768469+00:00"
