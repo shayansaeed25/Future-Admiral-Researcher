@@ -49,10 +49,10 @@
         "[Geopolitics_Iran_US] Rubio confirms U.S. is not close to resolving Iran war as attacks in Hormuz continue - CNBC",
         "[Geopolitics_Iran_US] US Senate will probe how Trump took US to war in Iran, senior lawmaker says - Military Times",
         "[Geopolitics_Iran_US] Iran to purse UAE in UN Security Council over role in US war - Middle East Eye",
+        "[World] Ukrainians in 'tormented city' see life upended by Russian strikes",
         "[World] China vows measures against US laws to restrict AI chip exports",
-        "[World] Four Seasons singer Frankie Valli dies aged 92",
-        "[World] European investigators to help Serbia establish cause of deadly explosion",
-        "[World] Ukraine says strikes on Putin's Crimean Bridge halted rail traffic",
+        "[World] Large mosaic unearthed at school where Aristotle taught Alexander the Great",
+        "[World] Two polar bears killed in Iceland after rare sighting in country",
         "[CNBC_Economy] Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
         "[CNBC_Economy] European Central Bank follows Fed with rate hike after surprise UK hold",
         "[CNBC_Economy] Modi\u2019s mega trade deals could turn India into a $2 trillion export powerhouse",
@@ -63,21 +63,22 @@
         "US10Y 5.01% (+0.15pp 5d)",
         "Dollar +0.2% 5d",
         "Oil $82 (-3% 20d)",
-        "VIX 17.1",
-        "Nasdaq +7.0% 5d",
+        "VIX 17.0",
+        "Nasdaq +7.3% 5d",
         "Fear&Greed 14",
         "News: Geopolitics+: trade deal, Macro-: rate hike"
       ],
       "risk": 0,
       "story": [
+        "yields rising -> tighter money",
         "US tech stocks rising",
         "extreme retail fear (contrarian whale accumulation zone)",
         "geopolitical de-escalation / talks progress",
         "inflation/Fed headlines hawkish (CPI/PPI/rates pressure)"
       ],
-      "total": 0
+      "total": -1
     },
-    "fetched_utc": "2026-12-21T19:56:45.766398+00:00",
+    "fetched_utc": "2026-12-21T21:05:42.158567+00:00",
     "ok": true
   },
   "paused_until": "2026-12-18T23:05:34.768469+00:00"
