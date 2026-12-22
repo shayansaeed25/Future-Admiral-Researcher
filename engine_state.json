@@ -46,10 +46,10 @@
         "[Macro_CPI_PPI] Interest Rate Hikes, Cuts, or a Pause? What to Expect from the US Fed in 2027 - Morningstar",
         "[Macro_CPI_PPI] Kevin Warsh has staked the Fed's reputation on inflation at 2%\u2014Wall Street knows it may be impossible, but fears scrapping the target would be lethal - Fortune",
         "[Macro_CPI_PPI] Federal Reserve: Rates expected to peak at 4.50% in March 2027 - Rabobank - FXStreet",
-        "[Geopolitics_Iran_US] U.S. forces launch strike in Iraq against Iranian-backed militia, official says - The Washington Post",
         "[Geopolitics_Iran_US] US-Iran 2027: Another round of war or a Trump deal? - Middle East Eye",
         "[Geopolitics_Iran_US] Iran Update, December 21, 2026 - Institute for the Study of War",
         "[Geopolitics_Iran_US] What We Know About Iran\u2019s Military Budget - The New York Times",
+        "[Geopolitics_Iran_US] Attacks Spread Across Persian Gulf, as Targets in Iraq and Kuwait Are Hit - WSJ",
         "[World] Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
         "[World] Six members of Maradona's medical team guilty of contributing to his death",
         "[World] Serbia blast death toll rises to 20 as Russia continues to deny involvement",
@@ -64,8 +64,8 @@
         "US10Y 5.01% (+0.17pp 5d)",
         "Dollar +0.4% 5d",
         "Oil $84 (+5% 20d)",
-        "VIX 17.6",
-        "Nasdaq +6.6% 5d",
+        "VIX 17.1",
+        "Nasdaq +7.0% 5d",
         "Fear&Greed 12",
         "News: Geopolitics+: ceasefire, Geopolitics+: trade deal"
       ],
@@ -79,7 +79,7 @@
       ],
       "total": 0
     },
-    "fetched_utc": "2026-12-22T18:05:35.960922+00:00",
+    "fetched_utc": "2026-12-22T19:05:41.116794+00:00",
     "ok": true
   },
   "paused_until": "2026-12-18T23:05:34.768469+00:00"
