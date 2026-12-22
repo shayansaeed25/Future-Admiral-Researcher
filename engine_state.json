@@ -34,20 +34,16 @@
       "catalysts": [
         "Geopolitics-: strait of hormuz",
         "Geopolitics+: trade deal",
-        "Macro-: rate hike",
-        "Macro-: inflation surges"
+        "Macro-: inflation surges",
+        "Macro-: rate hike"
       ],
       "errors": [
         "FREDcsv T10YIE: ReadTimeout HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed "
       ],
       "fear_greed": 12,
       "headlines": [
-        "[Macro_CPI_PPI] Fate of Fed's rate-projection chart uncertain as Warsh retools public communications - Reuters",
-        "[Macro_CPI_PPI] Interest Rate Hikes, Cuts, or a Pause? What to Expect from the US Fed in 2027 - Morningstar",
-        "[Macro_CPI_PPI] Federal Reserve: Rates expected to peak at 4.50% in March 2027 - Rabobank - FXStreet",
-        "[Macro_CPI_PPI] Gold hits near three-week low; U.S. inflation data in focus - CNBC",
         "[Geopolitics_Iran_US] In Iran, war and U.S. sanctions lead to medicine shortages - NPR",
-        "[Geopolitics_Iran_US] 2026 Was The Year The Iran War Changed The Middle East Without Settling It - Forbes",
+        "[Geopolitics_Iran_US] Iran War 2026: What The Year Changed And What It Left Open - Forbes",
         "[Geopolitics_Iran_US] 2026 Year in Review: How the Iran war plunged the Middle East into prolonged instability - Arab News",
         "[Geopolitics_Iran_US] Rubio Says US Is Not Closer to Ending Iran War as Strait of Hormuz Tanker Attacks Continue - Military.com",
         "[World] US Congress passes AI chip export restrictions in wake of Nvidia scandal",
@@ -57,12 +53,16 @@
         "[CNBC_Economy] China's record-low bond yields are stoking worries of a Japan-style stagnation",
         "[CNBC_Economy] Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
         "[CNBC_Economy] European Central Bank follows Fed with rate hike after surprise UK hold",
-        "[CNBC_Economy] Modi\u2019s mega trade deals could turn India into a $2 trillion export powerhouse"
+        "[CNBC_Economy] Modi\u2019s mega trade deals could turn India into a $2 trillion export powerhouse",
+        "[Cointelegraph] Eclipse announces wind-down 2 years after mainnet launch",
+        "[Cointelegraph] Bitcoin rebounds above $45K as Asian stocks slide on US chip bill",
+        "[Cointelegraph] Ether ETFs notch 3-day inflow streak as Bitcoin outflows resume",
+        "[Cointelegraph] Ondo founder\u2019s mother plans to hire new CEO after court victory"
       ],
-      "news_sentiment": -0.607,
+      "news_sentiment": -0.51,
       "notes": [
         "US10Y 5.01% (+0.15pp 5d)",
-        "Dollar +0.3% 5d",
+        "Dollar +0.4% 5d",
         "Oil $83 (+3% 20d)",
         "VIX 17.7",
         "Nasdaq +7.3% 5d",
@@ -78,7 +78,7 @@
       ],
       "total": -1
     },
-    "fetched_utc": "2026-12-22T10:05:47.506008+00:00",
+    "fetched_utc": "2026-12-22T11:05:40.966638+00:00",
     "ok": true
   },
   "paused_until": "2026-12-18T23:05:34.768469+00:00"
