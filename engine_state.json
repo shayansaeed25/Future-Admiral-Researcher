@@ -43,26 +43,26 @@
       "headlines": [
         "[Macro_CPI_PPI] Interest Rate Hikes, Cuts, or a Pause? What to Expect from the US Fed in 2027 - Morningstar",
         "[Macro_CPI_PPI] Fate of Fed's rate-projection chart uncertain as Warsh retools public communications - Reuters",
-        "[Macro_CPI_PPI] Dollar holds ground ahead of key U.S. inflation reading - CNBC",
+        "[Macro_CPI_PPI] Gold hits near three-week low; U.S. inflation data in focus - CNBC",
         "[Macro_CPI_PPI] Why higher rates might pack less punch for corporate America - Axios",
         "[Geopolitics_Iran_US] In Iran, war and U.S. sanctions lead to medicine shortages - NPR",
-        "[Geopolitics_Iran_US] Iran War 2026: What The Year Changed And What It Left Open - Forbes",
+        "[Geopolitics_Iran_US] 2026 Was The Year The Iran War Changed The Middle East Without Settling It - Forbes",
         "[Geopolitics_Iran_US] What We Know About Iran\u2019s Military Budget - The New York Times",
-        "[Geopolitics_Iran_US] Iran will refer UAE to UN Security Council over role in US war - Middle East Eye",
+        "[Geopolitics_Iran_US] US Senate will probe how Trump took US to war in Iran, senior lawmaker says - Military Times",
         "[World] US Congress passes AI chip export restrictions in wake of Nvidia scandal",
         "[World] Ukrainians in 'tormented city' see life upended by Russian strikes",
         "[World] Large mosaic unearthed at school where Aristotle taught Alexander the Great",
         "[World] Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
+        "[CNBC_Economy] China's record-low bond yields are stoking worries of a Japan-style stagnation",
         "[CNBC_Economy] Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
         "[CNBC_Economy] European Central Bank follows Fed with rate hike after surprise UK hold",
-        "[CNBC_Economy] Modi\u2019s mega trade deals could turn India into a $2 trillion export powerhouse",
-        "[CNBC_Economy] Singapore non-oil exports growth plunges in November, missing expectations by a wide margin"
+        "[CNBC_Economy] Modi\u2019s mega trade deals could turn India into a $2 trillion export powerhouse"
       ],
       "news_sentiment": -0.5,
       "notes": [
         "US10Y 5.01% (+0.15pp 5d)",
-        "Dollar +0.3% 5d",
-        "Oil $81 (-3% 20d)",
+        "Dollar +0.5% 5d",
+        "Oil $82 (+2% 20d)",
         "VIX 17.0",
         "Nasdaq +7.3% 5d",
         "Fear&Greed 12",
@@ -78,7 +78,7 @@
       ],
       "total": -1
     },
-    "fetched_utc": "2026-12-22T02:06:14.005213+00:00",
+    "fetched_utc": "2026-12-22T03:05:39.157463+00:00",
     "ok": true
   },
   "paused_until": "2026-12-18T23:05:34.768469+00:00"
