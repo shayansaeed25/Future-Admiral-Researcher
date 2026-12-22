@@ -1,8 +1,8 @@
 {
   "cooldown": {
-    "SUI-USDT": "2026-12-22T14:05:45.915315+00:00"
+    "DOGE-USDT": "2026-12-23T08:05:41.219604+00:00"
   },
-  "last_briefing_slot": "2026-12-22-4",
+  "last_briefing_slot": "2026-12-22-5",
   "last_feed_alert_utc": "",
   "last_heartbeat_date": "2026-12-22",
   "last_signal_candle_ts": {
@@ -26,7 +26,7 @@
     "UNI-USDT": 1796731200000,
     "XRP-USDT": 1797454800000
   },
-  "loss_streak": 0,
+  "loss_streak": 1,
   "macro_cache": {
     "data": {
       "blackout": false,
@@ -42,7 +42,7 @@
       ],
       "fear_greed": 12,
       "headlines": [
-        "[Macro_CPI_PPI] Fate of Fed's rate-projection chart uncertain as Warsh retools public communications - Reuters",
+        "[Macro_CPI_PPI] Dollar slips ahead of inflation data - Reuters",
         "[Macro_CPI_PPI] Interest Rate Hikes, Cuts, or a Pause? What to Expect from the US Fed in 2027 - Morningstar",
         "[Macro_CPI_PPI] Kevin Warsh has staked the Fed's reputation on inflation at 2%\u2014Wall Street knows it may be impossible, but fears scrapping the target would be lethal - Fortune",
         "[Macro_CPI_PPI] Federal Reserve: Rates expected to peak at 4.50% in March 2027 - Rabobank - FXStreet",
@@ -61,11 +61,11 @@
       ],
       "news_sentiment": -0.2,
       "notes": [
-        "US10Y 5.01% (+0.17pp 5d)",
+        "US10Y 5.02% (+0.18pp 5d)",
         "Dollar +0.4% 5d",
         "Oil $84 (+5% 20d)",
-        "VIX 17.1",
-        "Nasdaq +7.0% 5d",
+        "VIX 17.6",
+        "Nasdaq +6.8% 5d",
         "Fear&Greed 12",
         "News: Geopolitics+: ceasefire, Geopolitics+: trade deal"
       ],
@@ -79,7 +79,7 @@
       ],
       "total": 0
     },
-    "fetched_utc": "2026-12-22T19:05:41.116794+00:00",
+    "fetched_utc": "2026-12-22T20:05:43.595883+00:00",
     "ok": true
   },
   "paused_until": "2026-12-18T23:05:34.768469+00:00"
