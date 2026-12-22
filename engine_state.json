@@ -2,7 +2,7 @@
   "cooldown": {
     "SUI-USDT": "2026-12-21T02:05:38.694528+00:00"
   },
-  "last_briefing_slot": "2026-12-21-5",
+  "last_briefing_slot": "2026-12-22-0",
   "last_feed_alert_utc": "",
   "last_heartbeat_date": "2026-12-21",
   "last_signal_candle_ts": {
@@ -39,7 +39,7 @@
       "errors": [
         "FREDcsv T10YIE: ReadTimeout HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed "
       ],
-      "fear_greed": 14,
+      "fear_greed": 12,
       "headlines": [
         "[Macro_CPI_PPI] Fate of Fed's rate-projection chart uncertain as Warsh retools public communications - Reuters",
         "[Macro_CPI_PPI] Interest Rate Hikes, Cuts, or a Pause? What to Expect from the US Fed in 2027 - Morningstar",
@@ -47,8 +47,8 @@
         "[Macro_CPI_PPI] The Fed is rethinking how it signals interest rates. What could replace the \u2018dot plot\u2019? - CNBC",
         "[Geopolitics_Iran_US] 2026 Was The Year The Iran War Changed The Middle East Without Settling It - Forbes",
         "[Geopolitics_Iran_US] In Iran, war and U.S. sanctions lead to medicine shortages - NPR",
-        "[Geopolitics_Iran_US] US Senate will probe how Trump took US to war in Iran, senior lawmaker says - Military Times",
         "[Geopolitics_Iran_US] Iran will refer UAE to UN Security Council over role in US war - Middle East Eye",
+        "[Geopolitics_Iran_US] US Senate will probe how Trump took US to war in Iran, senior lawmaker says - Military Times",
         "[World] US Congress passes AI chip export restrictions in wake of Nvidia scandal",
         "[World] Ukrainians in 'tormented city' see life upended by Russian strikes",
         "[World] Large mosaic unearthed at school where Aristotle taught Alexander the Great",
@@ -65,7 +65,7 @@
         "Oil $82 (-3% 20d)",
         "VIX 17.0",
         "Nasdaq +7.3% 5d",
-        "Fear&Greed 14",
+        "Fear&Greed 12",
         "News: Geopolitics+: trade deal, Macro-: rate hike"
       ],
       "risk": 0,
@@ -78,7 +78,7 @@
       ],
       "total": -1
     },
-    "fetched_utc": "2026-12-21T23:05:43.833665+00:00",
+    "fetched_utc": "2026-12-22T00:05:40.571658+00:00",
     "ok": true
   },
   "paused_until": "2026-12-18T23:05:34.768469+00:00"
