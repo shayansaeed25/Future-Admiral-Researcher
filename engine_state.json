@@ -2,7 +2,7 @@
   "cooldown": {
     "SUI-USDT": "2026-12-22T14:05:45.915315+00:00"
   },
-  "last_briefing_slot": "2026-12-22-2",
+  "last_briefing_slot": "2026-12-22-3",
   "last_feed_alert_utc": "",
   "last_heartbeat_date": "2026-12-22",
   "last_signal_candle_ts": {
@@ -32,20 +32,23 @@
       "blackout": false,
       "blackout_reason": "",
       "catalysts": [
-        "Geopolitics-: strait of hormuz",
         "Geopolitics+: trade deal",
-        "Macro-: inflation surges",
-        "Macro-: rate hike"
+        "Macro-: rate hike",
+        "Macro-: inflation surges"
       ],
       "errors": [
         "FREDcsv T10YIE: ReadTimeout HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed "
       ],
       "fear_greed": 12,
       "headlines": [
-        "[Geopolitics_Iran_US] In Iran, war and U.S. sanctions lead to medicine shortages - NPR",
+        "[Macro_CPI_PPI] Fate of Fed's rate-projection chart uncertain as Warsh retools public communications - Reuters",
+        "[Macro_CPI_PPI] Interest Rate Hikes, Cuts, or a Pause? What to Expect from the US Fed in 2027 - Morningstar",
+        "[Macro_CPI_PPI] Gold hits near three-week low; U.S. inflation data in focus - CNBC",
+        "[Macro_CPI_PPI] What the Fed will be watching in this week's inflation report - Marketplace.org",
+        "[Geopolitics_Iran_US] Iran Update, December 21, 2026 - Institute for the Study of War",
         "[Geopolitics_Iran_US] Iran War 2026: What The Year Changed And What It Left Open - Forbes",
-        "[Geopolitics_Iran_US] 2026 Year in Review: How the Iran war plunged the Middle East into prolonged instability - Arab News",
-        "[Geopolitics_Iran_US] Rubio Says US Is Not Closer to Ending Iran War as Strait of Hormuz Tanker Attacks Continue - Military.com",
+        "[Geopolitics_Iran_US] What We Know About Iran\u2019s Military Budget - The New York Times",
+        "[Geopolitics_Iran_US] In Iran, war and U.S. sanctions lead to medicine shortages - NPR",
         "[World] US Congress passes AI chip export restrictions in wake of Nvidia scandal",
         "[World] 'They want to traumatise a generation': Iranians tell of escalating torture and executions",
         "[World] Ukrainians in 'tormented city' see life upended by Russian strikes",
@@ -53,32 +56,29 @@
         "[CNBC_Economy] China's record-low bond yields are stoking worries of a Japan-style stagnation",
         "[CNBC_Economy] Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
         "[CNBC_Economy] European Central Bank follows Fed with rate hike after surprise UK hold",
-        "[CNBC_Economy] Modi\u2019s mega trade deals could turn India into a $2 trillion export powerhouse",
-        "[Cointelegraph] Eclipse announces wind-down 2 years after mainnet launch",
-        "[Cointelegraph] Bitcoin rebounds above $45K as Asian stocks slide on US chip bill",
-        "[Cointelegraph] Ether ETFs notch 3-day inflow streak as Bitcoin outflows resume",
-        "[Cointelegraph] Ondo founder\u2019s mother plans to hire new CEO after court victory"
+        "[CNBC_Economy] Modi\u2019s mega trade deals could turn India into a $2 trillion export powerhouse"
       ],
-      "news_sentiment": -0.51,
+      "news_sentiment": -0.5,
       "notes": [
         "US10Y 5.01% (+0.15pp 5d)",
         "Dollar +0.4% 5d",
         "Oil $83 (+3% 20d)",
-        "VIX 17.7",
+        "VIX 17.8",
         "Nasdaq +7.3% 5d",
         "Fear&Greed 12",
-        "News: Geopolitics-: strait of hormuz, Geopolitics+: trade deal"
+        "News: Geopolitics+: trade deal, Macro-: rate hike"
       ],
       "risk": 0,
       "story": [
         "yields rising -> tighter money",
         "US tech stocks rising",
         "extreme retail fear (contrarian whale accumulation zone)",
+        "geopolitical de-escalation / talks progress",
         "inflation/Fed headlines hawkish (CPI/PPI/rates pressure)"
       ],
       "total": -1
     },
-    "fetched_utc": "2026-12-22T11:05:40.966638+00:00",
+    "fetched_utc": "2026-12-22T12:05:40.671551+00:00",
     "ok": true
   },
   "paused_until": "2026-12-18T23:05:34.768469+00:00"
