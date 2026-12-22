@@ -1,5 +1,7 @@
 {
   "cooldown": {
+    "BNB-USDT": "2026-12-23T09:05:56.537656+00:00",
+    "BTC-USDT": "2026-12-23T09:05:54.456316+00:00",
     "DOGE-USDT": "2026-12-23T08:05:41.219604+00:00"
   },
   "last_briefing_slot": "2026-12-22-5",
@@ -42,7 +44,7 @@
       ],
       "fear_greed": 12,
       "headlines": [
-        "[Macro_CPI_PPI] Dollar slips ahead of inflation data - Reuters",
+        "[Macro_CPI_PPI] Dollar slips ahead of PCE inflation data - Reuters",
         "[Macro_CPI_PPI] Interest Rate Hikes, Cuts, or a Pause? What to Expect from the US Fed in 2027 - Morningstar",
         "[Macro_CPI_PPI] Kevin Warsh has staked the Fed's reputation on inflation at 2%\u2014Wall Street knows it may be impossible, but fears scrapping the target would be lethal - Fortune",
         "[Macro_CPI_PPI] Federal Reserve: Rates expected to peak at 4.50% in March 2027 - Rabobank - FXStreet",
@@ -50,10 +52,10 @@
         "[Geopolitics_Iran_US] Iran Update, December 21, 2026 - Institute for the Study of War",
         "[Geopolitics_Iran_US] What We Know About Iran\u2019s Military Budget - The New York Times",
         "[Geopolitics_Iran_US] Attacks Spread Across Persian Gulf, as Targets in Iraq and Kuwait Are Hit - WSJ",
+        "[World] Trump confirms deal to sell historic building near White House to his library foundation",
+        "[World] What we know about Ukraine's new ballistic missile",
         "[World] Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
         "[World] Six members of Maradona's medical team guilty of contributing to his death",
-        "[World] Serbia blast death toll rises to 20 as Russia continues to deny involvement",
-        "[World] China and EU criticise US move to restrict AI chip exports",
         "[CNBC_Economy] China's record-low bond yields are stoking worries of a Japan-style stagnation",
         "[CNBC_Economy] Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
         "[CNBC_Economy] European Central Bank follows Fed with rate hike after surprise UK hold",
@@ -61,11 +63,11 @@
       ],
       "news_sentiment": -0.2,
       "notes": [
-        "US10Y 5.02% (+0.18pp 5d)",
+        "US10Y 5.01% (+0.17pp 5d)",
         "Dollar +0.4% 5d",
         "Oil $84 (+5% 20d)",
-        "VIX 17.6",
-        "Nasdaq +6.8% 5d",
+        "VIX 17.3",
+        "Nasdaq +7.1% 5d",
         "Fear&Greed 12",
         "News: Geopolitics+: ceasefire, Geopolitics+: trade deal"
       ],
@@ -79,8 +81,8 @@
       ],
       "total": 0
     },
-    "fetched_utc": "2026-12-22T20:05:43.595883+00:00",
+    "fetched_utc": "2026-12-22T21:05:58.633448+00:00",
     "ok": true
   },
-  "paused_until": "2026-12-18T23:05:34.768469+00:00"
+  "paused_until": "2026-12-23T03:05:54.456316+00:00"
 }
