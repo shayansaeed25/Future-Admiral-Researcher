@@ -1,6 +1,6 @@
 {
   "cooldown": {
-    "OP-USDT": "2026-12-22T09:05:31.679130+00:00"
+    "SUI-USDT": "2026-12-22T14:05:45.915315+00:00"
   },
   "last_briefing_slot": "2026-12-22-2",
   "last_feed_alert_utc": "",
@@ -13,7 +13,7 @@
     "BCH-USDT": 1797346800000,
     "BNB-USDT": 1797872400000,
     "BTC-USDT": 1797840000000,
-    "DOGE-USDT": 1797454800000,
+    "DOGE-USDT": 1797930000000,
     "DOT-USDT": 1795305600000,
     "ETH-USDT": 1795842000000,
     "LINK-USDT": 1794880800000,
@@ -46,14 +46,14 @@
         "[Macro_CPI_PPI] Interest Rate Hikes, Cuts, or a Pause? What to Expect from the US Fed in 2027 - Morningstar",
         "[Macro_CPI_PPI] Federal Reserve: Rates expected to peak at 4.50% in March 2027 - Rabobank - FXStreet",
         "[Macro_CPI_PPI] Gold hits near three-week low; U.S. inflation data in focus - CNBC",
-        "[Geopolitics_Iran_US] 2026 Was The Year The Iran War Changed The Middle East Without Settling It - Forbes",
         "[Geopolitics_Iran_US] In Iran, war and U.S. sanctions lead to medicine shortages - NPR",
+        "[Geopolitics_Iran_US] 2026 Was The Year The Iran War Changed The Middle East Without Settling It - Forbes",
         "[Geopolitics_Iran_US] 2026 Year in Review: How the Iran war plunged the Middle East into prolonged instability - Arab News",
         "[Geopolitics_Iran_US] Rubio Says US Is Not Closer to Ending Iran War as Strait of Hormuz Tanker Attacks Continue - Military.com",
         "[World] US Congress passes AI chip export restrictions in wake of Nvidia scandal",
         "[World] 'They want to traumatise a generation': Iranians tell of escalating torture and executions",
         "[World] Ukrainians in 'tormented city' see life upended by Russian strikes",
-        "[World] Large mosaic unearthed at school where Aristotle taught Alexander the Great",
+        "[World] India bans foreigners from joining anti-government protests",
         "[CNBC_Economy] China's record-low bond yields are stoking worries of a Japan-style stagnation",
         "[CNBC_Economy] Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
         "[CNBC_Economy] European Central Bank follows Fed with rate hike after surprise UK hold",
@@ -62,9 +62,9 @@
       "news_sentiment": -0.607,
       "notes": [
         "US10Y 5.01% (+0.15pp 5d)",
-        "Dollar +0.4% 5d",
+        "Dollar +0.3% 5d",
         "Oil $83 (+3% 20d)",
-        "VIX 17.6",
+        "VIX 17.7",
         "Nasdaq +7.3% 5d",
         "Fear&Greed 12",
         "News: Geopolitics-: strait of hormuz, Geopolitics+: trade deal"
@@ -78,7 +78,7 @@
       ],
       "total": -1
     },
-    "fetched_utc": "2026-12-22T08:48:42.926612+00:00",
+    "fetched_utc": "2026-12-22T10:05:47.506008+00:00",
     "ok": true
   },
   "paused_until": "2026-12-18T23:05:34.768469+00:00"
