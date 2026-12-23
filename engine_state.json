@@ -49,8 +49,8 @@
         "[Macro_CPI_PPI] Inflation Is Expected to Cool, but Another Fed Rate Hike Looks Likely - Barron's",
         "[Macro_CPI_PPI] Kevin Warsh has staked the Fed's reputation on inflation at 2%\u2014Wall Street knows it may be impossible, but fears scrapping the target would be lethal - Fortune",
         "[Geopolitics_Iran_US] US-Iran 2027: Another round of war or a Trump deal? - Middle East Eye",
-        "[Geopolitics_Iran_US] Democrats plan to call Hegseth, other Pentagon officials to testify about the Iran war - PBS",
         "[Geopolitics_Iran_US] Attacks Spread Across Persian Gulf, as Targets in Iraq and Kuwait Are Hit - WSJ",
+        "[Geopolitics_Iran_US] Democrats plan to call Hegseth, other Pentagon officials to testify about the Iran war - PBS",
         "[Geopolitics_Iran_US] Trump backs Israel against Hamas, expects Israeli pullback from Syria - Reuters",
         "[World] Trump confirms deal to sell historic property near White House to his library foundation",
         "[World] SpaceX makes historic double catch of Starship rocket",
@@ -64,7 +64,7 @@
       "news_sentiment": -0.333,
       "notes": [
         "US10Y 5.01% (+0.17pp 5d)",
-        "Dollar +0.4% 5d",
+        "Dollar +0.5% 5d",
         "Oil $84 (+3% 20d)",
         "VIX 17.4",
         "Nasdaq +7.1% 5d",
@@ -81,7 +81,7 @@
       ],
       "total": -1
     },
-    "fetched_utc": "2026-12-23T02:05:43.576077+00:00",
+    "fetched_utc": "2026-12-23T03:05:34.610146+00:00",
     "ok": true
   },
   "paused_until": "2026-12-23T03:05:54.456316+00:00"
