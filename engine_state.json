@@ -35,7 +35,6 @@
       "blackout_reason": "",
       "catalysts": [
         "Geopolitics+: ceasefire",
-        "Geopolitics+: trade deal",
         "Macro-: rate hike",
         "Macro-: rate hike"
       ],
@@ -53,23 +52,23 @@
         "[Geopolitics_Iran_US] Attacks Spread Across Persian Gulf, as Targets in Iraq and Kuwait Are Hit - WSJ",
         "[Geopolitics_Iran_US] Democrats plan to call Hegseth, other Pentagon officials to testify about the Iran war - PBS",
         "[World] Trump confirms deal to sell historic property near White House to his library foundation",
-        "[World] SpaceX makes historic double catch of Starship rocket",
-        "[World] What we know about Ukraine's new ballistic missile",
-        "[World] Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
+        "[World] No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+        "[World] Russian air strikes kill at least seven in Ukraine on eve of Christmas ceasefire",
+        "[World] An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?",
+        "[CNBC_Economy] Japan\u2019s megabanks are betting billions on India\u2019s credit boom",
         "[CNBC_Economy] China's record-low bond yields are stoking worries of a Japan-style stagnation",
         "[CNBC_Economy] Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
-        "[CNBC_Economy] European Central Bank follows Fed with rate hike after surprise UK hold",
-        "[CNBC_Economy] Modi\u2019s mega trade deals could turn India into a $2 trillion export powerhouse"
+        "[CNBC_Economy] European Central Bank follows Fed with rate hike after surprise UK hold"
       ],
-      "news_sentiment": -0.333,
+      "news_sentiment": -0.6,
       "notes": [
-        "US10Y 5.01% (+0.17pp 5d)",
-        "Dollar +0.2% 5d",
-        "Oil $84 (+5% 20d)",
-        "VIX 17.4",
+        "US10Y 5.01% (+0.15pp 5d)",
+        "Dollar +0.6% 5d",
+        "Oil $84 (+2% 20d)",
+        "VIX 17.0",
         "Nasdaq +7.3% 5d",
         "Fear&Greed 10",
-        "News: Geopolitics+: ceasefire, Geopolitics+: trade deal"
+        "News: Geopolitics+: ceasefire, Macro-: rate hike"
       ],
       "risk": 0,
       "story": [
@@ -81,7 +80,7 @@
       ],
       "total": -1
     },
-    "fetched_utc": "2026-12-23T05:05:35.357785+00:00",
+    "fetched_utc": "2026-12-23T06:05:38.220588+00:00",
     "ok": true
   },
   "paused_until": "2026-12-23T03:05:54.456316+00:00"
