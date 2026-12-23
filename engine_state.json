@@ -44,13 +44,13 @@
       "fear_greed": 10,
       "headlines": [
         "[Macro_CPI_PPI] Interest Rate Hikes, Cuts, or a Pause? What to Expect from the US Fed in 2027 - Morningstar",
-        "[Macro_CPI_PPI] Fate of Fed's rate-projection chart uncertain as Warsh retools public communications - Reuters",
         "[Macro_CPI_PPI] Gold holds ground as markets await U.S. inflation data - CNBC",
+        "[Macro_CPI_PPI] Fate of Fed's rate-projection chart uncertain as Warsh retools public communications - Reuters",
         "[Macro_CPI_PPI] Inflation Is Expected to Cool, but Another Fed Rate Hike Looks Likely - Barron's",
         "[Geopolitics_Iran_US] US-Iran 2027: Another round of war or a Trump deal? - Middle East Eye",
         "[Geopolitics_Iran_US] Iran Update, December 22, 2026 - Institute for the Study of War",
-        "[Geopolitics_Iran_US] Attacks Spread Across Persian Gulf, as Targets in Iraq and Kuwait Are Hit - WSJ",
         "[Geopolitics_Iran_US] Democrats plan to call Hegseth, other Pentagon officials to testify about the Iran war - PBS",
+        "[Geopolitics_Iran_US] Trump backs Israel against Hamas, expects Israeli pullback from Syria - Reuters",
         "[World] Trump confirms deal to sell historic property near White House to his library foundation",
         "[World] No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
         "[World] Russian air strikes kill at least seven in Ukraine on eve of Christmas ceasefire",
@@ -64,7 +64,7 @@
       "notes": [
         "US10Y 5.01% (+0.15pp 5d)",
         "Dollar +0.6% 5d",
-        "Oil $84 (+2% 20d)",
+        "Oil $83 (+2% 20d)",
         "VIX 17.0",
         "Nasdaq +7.3% 5d",
         "Fear&Greed 10",
@@ -80,7 +80,7 @@
       ],
       "total": -1
     },
-    "fetched_utc": "2026-12-23T06:05:38.220588+00:00",
+    "fetched_utc": "2026-12-23T07:05:35.502565+00:00",
     "ok": true
   },
   "paused_until": "2026-12-23T03:05:54.456316+00:00"
