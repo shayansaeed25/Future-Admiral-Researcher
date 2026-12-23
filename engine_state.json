@@ -4,7 +4,7 @@
     "BTC-USDT": "2026-12-23T09:05:54.456316+00:00",
     "DOGE-USDT": "2026-12-23T08:05:41.219604+00:00"
   },
-  "last_briefing_slot": "2026-12-22-5",
+  "last_briefing_slot": "2026-12-23-0",
   "last_feed_alert_utc": "",
   "last_heartbeat_date": "2026-12-22",
   "last_signal_candle_ts": {
@@ -42,16 +42,16 @@
       "errors": [
         "FREDcsv T10YIE: ReadTimeout HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed "
       ],
-      "fear_greed": 12,
+      "fear_greed": 10,
       "headlines": [
-        "[Macro_CPI_PPI] Dollar slips ahead of PCE inflation data - Reuters",
         "[Macro_CPI_PPI] Interest Rate Hikes, Cuts, or a Pause? What to Expect from the US Fed in 2027 - Morningstar",
+        "[Macro_CPI_PPI] Dollar slips ahead of PCE inflation data - Reuters",
         "[Macro_CPI_PPI] Inflation Is Expected to Cool, but Another Fed Rate Hike Looks Likely - Barron's",
         "[Macro_CPI_PPI] Kevin Warsh has staked the Fed's reputation on inflation at 2%\u2014Wall Street knows it may be impossible, but fears scrapping the target would be lethal - Fortune",
         "[Geopolitics_Iran_US] US-Iran 2027: Another round of war or a Trump deal? - Middle East Eye",
         "[Geopolitics_Iran_US] Attacks Spread Across Persian Gulf, as Targets in Iraq and Kuwait Are Hit - WSJ",
-        "[Geopolitics_Iran_US] What We Know About Iran\u2019s Military Budget - The New York Times",
         "[Geopolitics_Iran_US] Iraq condemns U.S. strike that killed 3 Iranians and senior militia commander - NBC News",
+        "[Geopolitics_Iran_US] Trump, Israel's new leader to test ties in first talks on Iran, Gaza - Reuters",
         "[World] Trump confirms deal to sell historic building near White House to his library foundation",
         "[World] SpaceX makes historic double catch of Starship rocket",
         "[World] What we know about Ukraine's new ballistic missile",
@@ -65,10 +65,10 @@
       "notes": [
         "US10Y 5.01% (+0.17pp 5d)",
         "Dollar +0.4% 5d",
-        "Oil $85 (+5% 20d)",
+        "Oil $84 (+5% 20d)",
         "VIX 17.4",
         "Nasdaq +7.1% 5d",
-        "Fear&Greed 12",
+        "Fear&Greed 10",
         "News: Geopolitics+: ceasefire, Geopolitics+: trade deal"
       ],
       "risk": 0,
@@ -81,7 +81,7 @@
       ],
       "total": -1
     },
-    "fetched_utc": "2026-12-22T23:05:33.911639+00:00",
+    "fetched_utc": "2026-12-23T00:05:38.933911+00:00",
     "ok": true
   },
   "paused_until": "2026-12-23T03:05:54.456316+00:00"
