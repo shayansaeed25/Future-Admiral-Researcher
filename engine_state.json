@@ -47,10 +47,10 @@
         "[Macro_CPI_PPI] Federal Reserve raises interest rates for the 1st time since 2023 - ABC News - Breaking News, Latest News and Videos",
         "[Macro_CPI_PPI] Core inflation accelerated to a three-year high, Fed\u2019s preferred measure shows - CNBC",
         "[Macro_CPI_PPI] Sticky US inflation keeps Fed on track for 2027 rate hikes - Virginia Business",
+        "[Geopolitics_Iran_US] U.S. Chips Powered Iranian Drones That Attacked American Forces - The New York Times",
         "[Geopolitics_Iran_US] Iran war dilemmas confront key regional players - Atlantic Council",
         "[Geopolitics_Iran_US] US-Iran 2027: Another round of war or a Trump deal? - Middle East Eye",
-        "[Geopolitics_Iran_US] Iran Update, December 22, 2026 - Institute for the Study of War",
-        "[Geopolitics_Iran_US] Trump says he and Israel's Eisenkot have 'no immediate plan' for new military action against Iran - NPR",
+        "[Geopolitics_Iran_US] Trump backs Israel against Hamas, expects Israeli pullback from Syria - Reuters",
         "[World] Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
         "[World] Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
         "[World] Hezbollah supporters disrupt Beirut airport access as protests intensify",
@@ -66,7 +66,7 @@
         "Dollar +0.6% 5d",
         "Oil $81 (-1% 20d)",
         "VIX 15.9",
-        "Nasdaq +8.1% 5d",
+        "Nasdaq +8.3% 5d",
         "Fear&Greed 10",
         "News: Geopolitics+: ceasefire, Macro-: rate hike"
       ],
@@ -80,7 +80,7 @@
       ],
       "total": 0
     },
-    "fetched_utc": "2026-12-23T20:05:35.738561+00:00",
+    "fetched_utc": "2026-12-23T21:05:39.439025+00:00",
     "ok": true
   },
   "paused_until": "2026-12-23T03:05:54.456316+00:00"
