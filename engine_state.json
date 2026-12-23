@@ -4,7 +4,7 @@
     "BTC-USDT": "2026-12-23T09:05:54.456316+00:00",
     "DOGE-USDT": "2026-12-23T08:05:41.219604+00:00"
   },
-  "last_briefing_slot": "2026-12-23-2",
+  "last_briefing_slot": "2026-12-23-3",
   "last_feed_alert_utc": "",
   "last_heartbeat_date": "2026-12-23",
   "last_signal_candle_ts": {
@@ -46,11 +46,11 @@
         "[Macro_CPI_PPI] Interest Rate Hikes, Cuts, or a Pause? What to Expect from the US Fed in 2027 - Morningstar",
         "[Macro_CPI_PPI] Fate of Fed's rate-projection chart uncertain as Warsh retools public communications - Reuters",
         "[Macro_CPI_PPI] Gold holds ground as markets await U.S. inflation data - CNBC",
-        "[Macro_CPI_PPI] Why is the US Fed raising interest rates and will it curb inflation? - Al Jazeera",
+        "[Macro_CPI_PPI] Federal Reserve gets set for a bumpy 2027 - mpamag.com",
         "[Geopolitics_Iran_US] Trump says he and Israel's Eisenkot have 'no immediate plan' for new military action against Iran - NPR",
         "[Geopolitics_Iran_US] US-Iran 2027: Another round of war or a Trump deal? - Middle East Eye",
         "[Geopolitics_Iran_US] Iran Update, December 22, 2026 - Institute for the Study of War",
-        "[Geopolitics_Iran_US] Trump backs Israel against Hamas, expects Israeli pullback from Syria - Reuters",
+        "[Geopolitics_Iran_US] No immediate plan for further military action in Iran, says Trump after Eisenkot meeting - BBC",
         "[World] Trump confirms deal to sell historic property near White House to his library foundation",
         "[World] No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
         "[World] Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
@@ -63,7 +63,7 @@
       "news_sentiment": -0.5,
       "notes": [
         "US10Y 5.01% (+0.15pp 5d)",
-        "Dollar +0.5% 5d",
+        "Dollar +0.6% 5d",
         "Oil $82 (-1% 20d)",
         "VIX 17.2",
         "Nasdaq +7.3% 5d",
@@ -80,7 +80,7 @@
       ],
       "total": -1
     },
-    "fetched_utc": "2026-12-23T11:05:35.299598+00:00",
+    "fetched_utc": "2026-12-23T12:05:42.055623+00:00",
     "ok": true
   },
   "paused_until": "2026-12-23T03:05:54.456316+00:00"
