@@ -43,8 +43,8 @@
       ],
       "fear_greed": 10,
       "headlines": [
-        "[Macro_CPI_PPI] Sticky US inflation keeps Fed on track for 2027 rate hikes - Virginia Business",
         "[Macro_CPI_PPI] Sticky US inflation keeps Fed on track for 2027 rate hikes - Reuters",
+        "[Macro_CPI_PPI] Sticky US inflation keeps Fed on track for 2027 rate hikes - Virginia Business",
         "[Macro_CPI_PPI] Federal Reserve raises interest rates for the 1st time since 2023 - ABC News - Breaking News, Latest News and Videos",
         "[Macro_CPI_PPI] Interest Rate Hikes, Cuts, or a Pause? What to Expect from the US Fed in 2027 - Morningstar",
         "[Geopolitics_Iran_US] U.S. Chips Powered Iranian Drones That Attacked American Forces - The New York Times",
@@ -52,9 +52,9 @@
         "[Geopolitics_Iran_US] Iran war dilemmas confront key regional players - Atlantic Council",
         "[Geopolitics_Iran_US] Trump says he and Israel's Eisenkot have 'no immediate plan' for new military action against Iran - NPR",
         "[World] Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
+        "[World] Severe weather sweeps across US on busiest travel day before Christmas",
         "[World] Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
         "[World] Hezbollah supporters disrupt Beirut airport access as protests intensify",
-        "[World] Anthropic's internal AI agents could cheat safety controls, report says",
         "[CNBC_Economy] Core inflation accelerated to a three-year high, Fed\u2019s preferred measure shows",
         "[CNBC_Economy] Japan\u2019s megabanks are betting billions on India\u2019s credit boom",
         "[CNBC_Economy] China's record-low bond yields are stoking worries of a Japan-style stagnation",
@@ -80,7 +80,7 @@
       ],
       "total": 0
     },
-    "fetched_utc": "2026-12-23T22:05:37.444945+00:00",
+    "fetched_utc": "2026-12-23T23:05:44.137859+00:00",
     "ok": true
   },
   "paused_until": "2026-12-23T03:05:54.456316+00:00"
