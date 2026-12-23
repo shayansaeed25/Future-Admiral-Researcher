@@ -4,7 +4,7 @@
     "BTC-USDT": "2026-12-23T09:05:54.456316+00:00",
     "DOGE-USDT": "2026-12-23T08:05:41.219604+00:00"
   },
-  "last_briefing_slot": "2026-12-23-3",
+  "last_briefing_slot": "2026-12-23-4",
   "last_feed_alert_utc": "",
   "last_heartbeat_date": "2026-12-23",
   "last_signal_candle_ts": {
@@ -35,44 +35,44 @@
       "blackout_reason": "",
       "catalysts": [
         "Geopolitics+: ceasefire",
-        "Macro-: inflation surges"
+        "Macro-: rate hike",
+        "Macro-: rate hike"
       ],
       "errors": [
         "FREDcsv T10YIE: ReadTimeout HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed "
       ],
       "fear_greed": 10,
       "headlines": [
-        "[Geopolitics_Iran_US] Iran Update, December 22, 2026 - Institute for the Study of War",
-        "[Geopolitics_Iran_US] Trump backs Israel against Hamas, expects Israeli pullback from Syria - Reuters",
+        "[Macro_CPI_PPI] Sticky US inflation keeps Fed on track for 2027 rate hikes - Reuters",
+        "[Macro_CPI_PPI] Higher U.S. Interest Rates Present Challenges for South Korea\u2019s Economy - Korea Economic Institute of America -",
+        "[Macro_CPI_PPI] Federal Reserve raises interest rates for the 1st time since 2023 - ABC News - Breaking News, Latest News and Videos",
+        "[Macro_CPI_PPI] Interest Rate Hikes, Cuts, or a Pause? What to Expect from the US Fed in 2027 - Morningstar",
+        "[Geopolitics_Iran_US] Iran war dilemmas confront key regional players - Atlantic Council",
         "[Geopolitics_Iran_US] Trump says he and Israel's Eisenkot have 'no immediate plan' for new military action against Iran - NPR",
+        "[Geopolitics_Iran_US] Iran Update, December 22, 2026 - Institute for the Study of War",
         "[Geopolitics_Iran_US] US-Iran 2027: Another round of war or a Trump deal? - Middle East Eye",
-        "[World] Trump confirms deal to sell historic property near White House to his library foundation",
-        "[World] No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
-        "[World] Russian strikes kill at least 14 in Ukraine on eve of Christmas ceasefire",
+        "[World] Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
+        "[World] Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
+        "[World] Hezbollah supporters disrupt Beirut airport access as protests intensify",
         "[World] Anthropic's internal AI agents could cheat safety controls, report says",
         "[CNBC_Economy] Core inflation accelerated to a three-year high, Fed\u2019s preferred measure shows",
         "[CNBC_Economy] Japan\u2019s megabanks are betting billions on India\u2019s credit boom",
         "[CNBC_Economy] China's record-low bond yields are stoking worries of a Japan-style stagnation",
-        "[CNBC_Economy] Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
-        "[Cointelegraph] UAE investor exits 49% WLFI stake ahead of US probes: Report",
-        "[Cointelegraph] Ethereum devs back PQ Orbit for post-quantum consensus upgrade",
-        "[Cointelegraph] Paribu puts hot wallet theft at $13.6M as withdrawals resume",
-        "[Cointelegraph] How to survive a merry little crypto interrogation this Christmas"
+        "[CNBC_Economy] Japan raises rates to fresh 31-year high as core inflation surges to highest in a year"
       ],
-      "news_sentiment": 0.0,
+      "news_sentiment": -0.5,
       "notes": [
         "US10Y 5.02% (+0.18pp 5d)",
-        "Dollar +0.7% 5d",
+        "Dollar +0.6% 5d",
         "Oil $81 (-1% 20d)",
-        "VIX 16.7",
-        "Nasdaq +7.5% 5d",
+        "VIX 16.8",
+        "Nasdaq +7.3% 5d",
         "Fear&Greed 10",
-        "News: Geopolitics+: ceasefire, Macro-: inflation surges"
+        "News: Geopolitics+: ceasefire, Macro-: rate hike"
       ],
       "risk": 0,
       "story": [
         "yields rising -> tighter money",
-        "dollar strengthening",
         "US tech stocks rising",
         "extreme retail fear (contrarian whale accumulation zone)",
         "geopolitical de-escalation / talks progress",
@@ -80,7 +80,7 @@
       ],
       "total": -1
     },
-    "fetched_utc": "2026-12-23T15:05:51.099946+00:00",
+    "fetched_utc": "2026-12-23T16:05:36.531300+00:00",
     "ok": true
   },
   "paused_until": "2026-12-23T03:05:54.456316+00:00"
