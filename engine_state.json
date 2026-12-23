@@ -43,14 +43,14 @@
       ],
       "fear_greed": 10,
       "headlines": [
-        "[Macro_CPI_PPI] Sticky US inflation keeps Fed on track for 2027 rate hikes - Reuters",
         "[Macro_CPI_PPI] Higher U.S. Interest Rates Present Challenges for South Korea\u2019s Economy - Korea Economic Institute of America -",
+        "[Macro_CPI_PPI] Sticky US inflation keeps Fed on track for 2027 rate hikes - Reuters",
         "[Macro_CPI_PPI] Sticky US inflation keeps Fed on track for 2027 rate hikes - Virginia Business",
         "[Macro_CPI_PPI] Federal Reserve raises interest rates for the 1st time since 2023 - ABC News - Breaking News, Latest News and Videos",
         "[Geopolitics_Iran_US] Iran war dilemmas confront key regional players - Atlantic Council",
-        "[Geopolitics_Iran_US] Trump says he and Israel's Eisenkot have 'no immediate plan' for new military action against Iran - NPR",
         "[Geopolitics_Iran_US] Iran Update, December 22, 2026 - Institute for the Study of War",
         "[Geopolitics_Iran_US] US-Iran 2027: Another round of war or a Trump deal? - Middle East Eye",
+        "[Geopolitics_Iran_US] Trump says he and Israel's Eisenkot have 'no immediate plan' for new military action against Iran - NPR",
         "[World] Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
         "[World] Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
         "[World] Hezbollah supporters disrupt Beirut airport access as protests intensify",
@@ -64,8 +64,8 @@
       "notes": [
         "US10Y 5.04% (+0.20pp 5d)",
         "Dollar +0.7% 5d",
-        "Oil $81 (-1% 20d)",
-        "VIX 16.6",
+        "Oil $82 (-1% 20d)",
+        "VIX 16.4",
         "Nasdaq +7.5% 5d",
         "Fear&Greed 10",
         "News: Geopolitics+: ceasefire, Macro-: rate hike"
@@ -80,7 +80,7 @@
       ],
       "total": -1
     },
-    "fetched_utc": "2026-12-23T16:32:22.481633+00:00",
+    "fetched_utc": "2026-12-23T17:05:33.561089+00:00",
     "ok": true
   },
   "paused_until": "2026-12-23T03:05:54.456316+00:00"
