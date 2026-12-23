@@ -36,36 +36,36 @@
       "catalysts": [
         "Geopolitics+: ceasefire",
         "Macro-: rate hike",
-        "Macro-: inflation surges"
+        "Macro+: inflation slows"
       ],
       "errors": [
         "FREDcsv T10YIE: ReadTimeout HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed "
       ],
       "fear_greed": 10,
       "headlines": [
-        "[Macro_CPI_PPI] Federal Reserve raises rates again, with 2 more hikes expected in 2027 - ABC News - Breaking News, Latest News and Videos",
+        "[Macro_CPI_PPI] Federal Reserve raises interest rates for the 1st time since 2023 - ABC News - Breaking News, Latest News and Videos",
         "[Macro_CPI_PPI] Interest Rate Hikes, Cuts, or a Pause? What to Expect from the US Fed in 2027 - Morningstar",
+        "[Macro_CPI_PPI] Monthly US inflation slows as expected in November - Yahoo Finance",
         "[Macro_CPI_PPI] Fate of Fed's rate-projection chart uncertain as Warsh retools public communications - Reuters",
-        "[Macro_CPI_PPI] Gold holds ground as markets await U.S. inflation data - CNBC",
         "[Geopolitics_Iran_US] Iran Update, December 22, 2026 - Institute for the Study of War",
-        "[Geopolitics_Iran_US] US-Iran 2027: Another round of war or a Trump deal? - Middle East Eye",
         "[Geopolitics_Iran_US] Trump says he and Israel's Eisenkot have 'no immediate plan' for new military action against Iran - NPR",
+        "[Geopolitics_Iran_US] US-Iran 2027: Another round of war or a Trump deal? - Middle East Eye",
         "[Geopolitics_Iran_US] No immediate plan for further military action in Iran, says Trump after Eisenkot meeting - BBC",
         "[World] Trump confirms deal to sell historic property near White House to his library foundation",
         "[World] No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
-        "[World] Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
+        "[World] Russian strikes kill at least 14 in Ukraine on eve of Christmas ceasefire",
         "[World] Serbia's student movement finally agrees choice for PM two months after ousting Vu\u010di\u0107",
+        "[CNBC_Economy] Core inflation accelerated to a three-year high, Fed\u2019s preferred measure shows",
         "[CNBC_Economy] Japan\u2019s megabanks are betting billions on India\u2019s credit boom",
         "[CNBC_Economy] China's record-low bond yields are stoking worries of a Japan-style stagnation",
-        "[CNBC_Economy] Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
-        "[CNBC_Economy] European Central Bank follows Fed with rate hike after surprise UK hold"
+        "[CNBC_Economy] Japan raises rates to fresh 31-year high as core inflation surges to highest in a year"
       ],
-      "news_sentiment": -0.5,
+      "news_sentiment": 0.0,
       "notes": [
-        "US10Y 5.01% (+0.15pp 5d)",
-        "Dollar +0.6% 5d",
-        "Oil $82 (+0% 20d)",
-        "VIX 17.2",
+        "US10Y 5.02% (+0.18pp 5d)",
+        "Dollar +0.7% 5d",
+        "Oil $82 (-0% 20d)",
+        "VIX 17.3",
         "Nasdaq +7.3% 5d",
         "Fear&Greed 10",
         "News: Geopolitics+: ceasefire, Macro-: rate hike"
@@ -78,9 +78,9 @@
         "geopolitical de-escalation / talks progress",
         "inflation/Fed headlines hawkish (CPI/PPI/rates pressure)"
       ],
-      "total": -1
+      "total": 0
     },
-    "fetched_utc": "2026-12-23T13:05:35.713431+00:00",
+    "fetched_utc": "2026-12-23T14:05:33.752731+00:00",
     "ok": true
   },
   "paused_until": "2026-12-23T03:05:54.456316+00:00"
