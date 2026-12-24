@@ -47,9 +47,9 @@
         "[Macro_CPI_PPI] Sticky US inflation keeps Fed on track for 2027 rate hikes - Virginia Business",
         "[Macro_CPI_PPI] Federal Reserve raises interest rates for the 1st time since 2023 - ABC News - Breaking News, Latest News and Videos",
         "[Macro_CPI_PPI] Interest Rate Hikes, Cuts, or a Pause? What to Expect from the US Fed in 2027 - Morningstar",
+        "[Geopolitics_Iran_US] Troops say morale has reached new lows in Middle East under Trump and Hegseth - The Independent",
         "[Geopolitics_Iran_US] U.S. Chips Powered Iranian Drones That Attacked American Forces - The New York Times",
         "[Geopolitics_Iran_US] US-Iran 2027: Another round of war or a Trump deal? - Middle East Eye",
-        "[Geopolitics_Iran_US] Troops say morale has reached new lows in Middle East under Trump and Hegseth - The Independent",
         "[Geopolitics_Iran_US] Iran war dilemmas confront key regional players - Atlantic Council",
         "[World] Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
         "[World] Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
@@ -60,27 +60,26 @@
         "[CNBC_Economy] China's record-low bond yields are stoking worries of a Japan-style stagnation",
         "[CNBC_Economy] Japan raises rates to fresh 31-year high as core inflation surges to highest in a year"
       ],
-      "news_sentiment": -0.667,
+      "news_sentiment": -0.6,
       "notes": [
-        "US10Y 5.03% (+0.19pp 5d)",
-        "Dollar +0.6% 5d",
+        "US10Y 5.03% (+0.13pp 5d)",
+        "Dollar -0.3% 5d",
         "Oil $81 (-1% 20d)",
         "VIX 15.7",
-        "Nasdaq +8.3% 5d",
+        "Nasdaq +6.7% 5d",
         "Fear&Greed 13",
         "News: Geopolitics+: ceasefire, Macro-: rate hike"
       ],
       "risk": 0,
       "story": [
-        "yields rising -> tighter money",
         "US tech stocks rising",
         "extreme retail fear (contrarian whale accumulation zone)",
         "geopolitical de-escalation / talks progress",
         "inflation/Fed headlines hawkish (CPI/PPI/rates pressure)"
       ],
-      "total": 0
+      "total": 1
     },
-    "fetched_utc": "2026-12-24T00:05:38.859518+00:00",
+    "fetched_utc": "2026-12-24T01:05:33.715256+00:00",
     "ok": true
   },
   "paused_until": "2026-12-23T03:05:54.456316+00:00"
