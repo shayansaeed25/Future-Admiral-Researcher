@@ -53,21 +53,21 @@
         "[Geopolitics_Iran_US] Troops say morale has reached new lows in Middle East under Trump and Hegseth - The Independent",
         "[Geopolitics_Iran_US] U.S. Chips Powered Iranian Drones That Attacked American Forces - The New York Times",
         "[World] Ukraine and European allies call for 48-hour truce to extend into January",
-        "[World] US and China agree to extend trade truce by six months",
         "[World] Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
         "[World] Sale of Meta smart glasses banned in Netherlands",
+        "[World] A stormy Christmas Eve and more travel disruption ahead for millions of Americans",
         "[CNBC_Economy] From a KOSPI boom to K-pop AI: How the technology reshaped South Korea in 2026",
         "[CNBC_Economy] Core inflation accelerated to a three-year high, Fed\u2019s preferred measure shows",
         "[CNBC_Economy] Japan\u2019s megabanks are betting billions on India\u2019s credit boom",
         "[CNBC_Economy] China's record-low bond yields are stoking worries of a Japan-style stagnation"
       ],
-      "news_sentiment": 0.0,
+      "news_sentiment": -0.2,
       "notes": [
         "US10Y 5.03% (+0.06pp 5d)",
-        "Dollar +0.1% 5d",
+        "Dollar +0.0% 5d",
         "Oil $81 (-4% 20d)",
-        "VIX 15.4",
-        "Nasdaq +6.7% 5d",
+        "VIX 15.3",
+        "Nasdaq +3.3% 5d",
         "Fear&Greed 13",
         "News: Geopolitics+: truce, Geopolitics+: truce"
       ],
@@ -80,7 +80,7 @@
       ],
       "total": 2
     },
-    "fetched_utc": "2026-12-24T14:05:36.414290+00:00",
+    "fetched_utc": "2026-12-24T15:05:32.456195+00:00",
     "ok": true
   },
   "paused_until": "2026-12-23T03:05:54.456316+00:00"
