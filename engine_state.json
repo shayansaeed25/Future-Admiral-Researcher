@@ -37,7 +37,7 @@
         "Geopolitics+: ceasefire",
         "Geopolitics+: truce",
         "Macro-: rate hike",
-        "Macro-: rate hike"
+        "Macro-: sticky inflation"
       ],
       "errors": [
         "FREDcsv T10YIE: ReadTimeout HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed "
@@ -45,42 +45,42 @@
       "fear_greed": 13,
       "headlines": [
         "[Macro_CPI_PPI] Sticky US inflation keeps Fed on track for 2027 rate hikes - Reuters",
-        "[Macro_CPI_PPI] Sticky US inflation keeps Fed on track for 2027 rate hikes - Yahoo Finance",
-        "[Macro_CPI_PPI] Despite higher inflation than expected, experts say economy is growing at healthy clip - NPR",
-        "[Macro_CPI_PPI] Federal Reserve raises interest rates for the 1st time since 2023 - ABC News - Breaking News, Latest News and Videos",
-        "[Geopolitics_Iran_US] Iran Update, December 23, 2026 - Critical Threats",
+        "[Macro_CPI_PPI] Gold lacklustre as sticky inflation reinforces Fed rate-hike bets - CNBC",
+        "[Macro_CPI_PPI] Interest Rate Hikes, Cuts, or a Pause? What to Expect from the US Fed in 2027 - Morningstar",
+        "[Macro_CPI_PPI] Sticky US inflation keeps Fed on track for 2027 rate hikes - Virginia Business",
+        "[Geopolitics_Iran_US] Iran Update, December 23, 2026 - Institute for the Study of War",
         "[Geopolitics_Iran_US] Troops say morale has reached new lows in Middle East under Trump and Hegseth - The Independent",
         "[Geopolitics_Iran_US] US-Iran 2027: Another round of war or a Trump deal? - Middle East Eye",
-        "[Geopolitics_Iran_US] U.S. Chips Powered Iranian Drones That Attacked American Forces - The New York Times",
-        "[World] Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
+        "[Geopolitics_Iran_US] Russia, China, and the Iran War - Atlantic Council",
+        "[World] Two-day Christmas ceasefire between Ukraine and Russia appears to hold",
         "[World] US and China agree to extend trade truce by six months",
         "[World] Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
         "[World] Severe weather sweeps across US on busiest travel day before Christmas",
+        "[CNBC_Economy] From a KOSPI boom to K-pop AI: How the technology reshaped South Korea in 2026",
         "[CNBC_Economy] Core inflation accelerated to a three-year high, Fed\u2019s preferred measure shows",
         "[CNBC_Economy] Japan\u2019s megabanks are betting billions on India\u2019s credit boom",
-        "[CNBC_Economy] China's record-low bond yields are stoking worries of a Japan-style stagnation",
-        "[CNBC_Economy] Japan raises rates to fresh 31-year high as core inflation surges to highest in a year"
+        "[CNBC_Economy] China's record-low bond yields are stoking worries of a Japan-style stagnation"
       ],
-      "news_sentiment": -0.2,
+      "news_sentiment": -0.333,
       "notes": [
         "US10Y 5.03% (+0.13pp 5d)",
         "Dollar +0.2% 5d",
-        "Oil $81 (-3% 20d)",
+        "Oil $81 (-4% 20d)",
         "VIX 15.7",
         "Nasdaq +6.7% 5d",
         "Fear&Greed 13",
         "News: Geopolitics+: ceasefire, Geopolitics+: truce"
       ],
-      "risk": 1,
+      "risk": 0,
       "story": [
         "US tech stocks rising",
         "extreme retail fear (contrarian whale accumulation zone)",
         "geopolitical de-escalation / talks progress",
         "inflation/Fed headlines hawkish (CPI/PPI/rates pressure)"
       ],
-      "total": 2
+      "total": 1
     },
-    "fetched_utc": "2026-12-24T05:05:38.555285+00:00",
+    "fetched_utc": "2026-12-24T06:05:34.479606+00:00",
     "ok": true
   },
   "paused_until": "2026-12-23T03:05:54.456316+00:00"
