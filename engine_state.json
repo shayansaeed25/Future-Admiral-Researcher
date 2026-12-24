@@ -4,7 +4,7 @@
     "BTC-USDT": "2026-12-23T09:05:54.456316+00:00",
     "DOGE-USDT": "2026-12-23T08:05:41.219604+00:00"
   },
-  "last_briefing_slot": "2026-12-24-1",
+  "last_briefing_slot": "2026-12-24-2",
   "last_feed_alert_utc": "",
   "last_heartbeat_date": "2026-12-24",
   "last_signal_candle_ts": {
@@ -48,10 +48,6 @@
         "[Macro_CPI_PPI] Sticky US inflation keeps Fed on track for 2027 rate hikes - Reuters",
         "[Macro_CPI_PPI] Federal Reserve raises interest rates for the 1st time since 2023 - ABC News - Breaking News, Latest News and Videos",
         "[Macro_CPI_PPI] Interest Rate Hikes, Cuts, or a Pause? What to Expect from the US Fed in 2027 - Morningstar",
-        "[Geopolitics_Iran_US] Iran Update, December 23, 2026 - Institute for the Study of War",
-        "[Geopolitics_Iran_US] Troops say morale has reached new lows in Middle East under Trump and Hegseth - The Independent",
-        "[Geopolitics_Iran_US] US-Iran 2027: Another round of war or a Trump deal? - Middle East Eye",
-        "[Geopolitics_Iran_US] U.S. Chips Powered Iranian Drones That Attacked American Forces - The New York Times",
         "[World] Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
         "[World] US and China agree to extend trade truce by six months",
         "[World] Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
@@ -59,7 +55,11 @@
         "[CNBC_Economy] From a KOSPI boom to K-pop AI: How the technology reshaped South Korea in 2026",
         "[CNBC_Economy] Core inflation accelerated to a three-year high, Fed\u2019s preferred measure shows",
         "[CNBC_Economy] Japan\u2019s megabanks are betting billions on India\u2019s credit boom",
-        "[CNBC_Economy] China's record-low bond yields are stoking worries of a Japan-style stagnation"
+        "[CNBC_Economy] China's record-low bond yields are stoking worries of a Japan-style stagnation",
+        "[Cointelegraph] Here\u2019s what happened in crypto today",
+        "[Cointelegraph] Over 70% of surveyed Korean banks, brokers eye stablecoin deals",
+        "[Cointelegraph] Singapore police, Tether recover $3.8M in stolen crypto in 6 hours",
+        "[Cointelegraph] Evernode to shut down and relaunch after hack, warns against buying EVR"
       ],
       "news_sentiment": -0.2,
       "notes": [
@@ -80,7 +80,7 @@
       ],
       "total": 2
     },
-    "fetched_utc": "2026-12-24T07:05:35.095523+00:00",
+    "fetched_utc": "2026-12-24T08:05:53.910904+00:00",
     "ok": true
   },
   "paused_until": "2026-12-23T03:05:54.456316+00:00"
