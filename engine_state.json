@@ -35,6 +35,7 @@
       "blackout_reason": "",
       "catalysts": [
         "Geopolitics+: ceasefire",
+        "Geopolitics+: truce",
         "Macro-: rate hike",
         "Macro-: rate hike"
       ],
@@ -43,32 +44,32 @@
       ],
       "fear_greed": 13,
       "headlines": [
+        "[Macro_CPI_PPI] Sticky US inflation keeps Fed on track for 2027 rate hikes - Yahoo Finance",
         "[Macro_CPI_PPI] Sticky US inflation keeps Fed on track for 2027 rate hikes - Reuters",
-        "[Macro_CPI_PPI] Sticky US inflation keeps Fed on track for 2027 rate hikes - Virginia Business",
         "[Macro_CPI_PPI] Federal Reserve raises interest rates for the 1st time since 2023 - ABC News - Breaking News, Latest News and Videos",
-        "[Macro_CPI_PPI] Interest Rate Hikes, Cuts, or a Pause? What to Expect from the US Fed in 2027 - Morningstar",
+        "[Macro_CPI_PPI] Sticky US inflation keeps Fed on track for 2027 rate hikes - Virginia Business",
         "[Geopolitics_Iran_US] Troops say morale has reached new lows in Middle East under Trump and Hegseth - The Independent",
         "[Geopolitics_Iran_US] U.S. Chips Powered Iranian Drones That Attacked American Forces - The New York Times",
         "[Geopolitics_Iran_US] US-Iran 2027: Another round of war or a Trump deal? - Middle East Eye",
         "[Geopolitics_Iran_US] Iran war dilemmas confront key regional players - Atlantic Council",
         "[World] Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
+        "[World] US and China agree to extend trade truce by six months",
         "[World] Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
         "[World] Severe weather sweeps across US on busiest travel day before Christmas",
-        "[World] Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
         "[CNBC_Economy] Core inflation accelerated to a three-year high, Fed\u2019s preferred measure shows",
         "[CNBC_Economy] Japan\u2019s megabanks are betting billions on India\u2019s credit boom",
         "[CNBC_Economy] China's record-low bond yields are stoking worries of a Japan-style stagnation",
         "[CNBC_Economy] Japan raises rates to fresh 31-year high as core inflation surges to highest in a year"
       ],
-      "news_sentiment": -0.6,
+      "news_sentiment": -0.333,
       "notes": [
         "US10Y 5.03% (+0.13pp 5d)",
         "Dollar -0.3% 5d",
-        "Oil $81 (-1% 20d)",
+        "Oil $81 (-3% 20d)",
         "VIX 15.7",
         "Nasdaq +6.7% 5d",
         "Fear&Greed 13",
-        "News: Geopolitics+: ceasefire, Macro-: rate hike"
+        "News: Geopolitics+: ceasefire, Geopolitics+: truce"
       ],
       "risk": 0,
       "story": [
@@ -79,7 +80,7 @@
       ],
       "total": 1
     },
-    "fetched_utc": "2026-12-24T01:05:33.715256+00:00",
+    "fetched_utc": "2026-12-24T01:52:18.838526+00:00",
     "ok": true
   },
   "paused_until": "2026-12-23T03:05:54.456316+00:00"
