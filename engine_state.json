@@ -4,7 +4,7 @@
     "BTC-USDT": "2026-12-23T09:05:54.456316+00:00",
     "DOGE-USDT": "2026-12-23T08:05:41.219604+00:00"
   },
-  "last_briefing_slot": "2026-12-24-4",
+  "last_briefing_slot": "2026-12-24-5",
   "last_feed_alert_utc": "",
   "last_heartbeat_date": "2026-12-24",
   "last_signal_candle_ts": {
@@ -46,11 +46,11 @@
         "[Macro_CPI_PPI] Sticky US inflation keeps Fed on track for 2027 rate hikes - Reuters",
         "[Macro_CPI_PPI] Federal Reserve raises interest rates for the 1st time since 2023 - ABC News - Breaking News, Latest News and Videos",
         "[Macro_CPI_PPI] Interest Rate Hikes, Cuts, or a Pause? What to Expect from the US Fed in 2027 - Morningstar",
-        "[Macro_CPI_PPI] Despite higher inflation than expected, experts say economy is growing at healthy clip - NPR",
+        "[Macro_CPI_PPI] Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts - CNBC",
         "[Geopolitics_Iran_US] US-Iran 2027: Another round of war or a Trump deal? - Middle East Eye",
-        "[Geopolitics_Iran_US] Iran Update, December 23, 2026 - Institute for the Study of War",
         "[Geopolitics_Iran_US] How has the US-Israel war with Iran changed the Middle East? - BBC",
         "[Geopolitics_Iran_US] Troops say morale has reached new lows in Middle East under Trump and Hegseth - The Independent",
+        "[Geopolitics_Iran_US] Iran Update, December 23, 2026 - Critical Threats",
         "[World] Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
         "[World] Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
         "[World] At least 19 people killed in suicide bombing at Pakistan funeral",
@@ -60,7 +60,7 @@
         "[CNBC_Economy] Japan\u2019s megabanks are betting billions on India\u2019s credit boom",
         "[CNBC_Economy] China's record-low bond yields are stoking worries of a Japan-style stagnation"
       ],
-      "news_sentiment": -0.333,
+      "news_sentiment": 0.0,
       "notes": [
         "US10Y 5.03% (+0.06pp 5d)",
         "Dollar +0.0% 5d",
@@ -70,16 +70,16 @@
         "Fear&Greed 13",
         "News: Geopolitics+: truce, Macro-: rate hike"
       ],
-      "risk": 0,
+      "risk": 1,
       "story": [
         "US tech stocks rising",
         "extreme retail fear (contrarian whale accumulation zone)",
         "geopolitical de-escalation / talks progress",
         "inflation/Fed headlines hawkish (CPI/PPI/rates pressure)"
       ],
-      "total": 1
+      "total": 2
     },
-    "fetched_utc": "2026-12-24T19:05:30.886687+00:00",
+    "fetched_utc": "2026-12-24T20:05:35.426325+00:00",
     "ok": true
   },
   "paused_until": "2026-12-23T03:05:54.456316+00:00"
