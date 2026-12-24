@@ -4,7 +4,7 @@
     "BTC-USDT": "2026-12-23T09:05:54.456316+00:00",
     "DOGE-USDT": "2026-12-23T08:05:41.219604+00:00"
   },
-  "last_briefing_slot": "2026-12-24-3",
+  "last_briefing_slot": "2026-12-24-4",
   "last_feed_alert_utc": "",
   "last_heartbeat_date": "2026-12-24",
   "last_signal_candle_ts": {
@@ -35,38 +35,32 @@
       "blackout_reason": "",
       "catalysts": [
         "Geopolitics+: truce",
-        "Geopolitics+: truce",
-        "Macro-: rate hike",
-        "Macro-: rate hike"
+        "Geopolitics+: truce"
       ],
       "errors": [
         "FREDcsv T10YIE: ReadTimeout HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed "
       ],
       "fear_greed": 13,
       "headlines": [
-        "[Macro_CPI_PPI] Sticky US inflation keeps Fed on track for 2027 rate hikes - Reuters",
-        "[Macro_CPI_PPI] Federal Reserve raises interest rates for the 1st time since 2023 - ABC News - Breaking News, Latest News and Videos",
-        "[Macro_CPI_PPI] Interest Rate Hikes, Cuts, or a Pause? What to Expect from the US Fed in 2027 - Morningstar",
-        "[Macro_CPI_PPI] Sticky US inflation keeps Fed on track for 2027 rate hikes - Yahoo Finance",
-        "[Geopolitics_Iran_US] Iran Update, December 23, 2026 - Institute for the Study of War",
-        "[Geopolitics_Iran_US] US-Iran 2027: Another round of war or a Trump deal? - Middle East Eye",
-        "[Geopolitics_Iran_US] Troops say morale has reached new lows in Middle East under Trump and Hegseth - The Independent",
-        "[Geopolitics_Iran_US] U.S. Chips Powered Iranian Drones That Attacked American Forces - The New York Times",
         "[World] Ukraine and European allies call for 48-hour truce to extend into January",
         "[World] Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
+        "[World] At least 19 people killed in suicide bombing at Pakistan funeral",
         "[World] Sale of Meta smart glasses banned in Netherlands",
-        "[World] A stormy Christmas Eve and more travel disruption ahead for millions of Americans",
         "[CNBC_Economy] From a KOSPI boom to K-pop AI: How the technology reshaped South Korea in 2026",
         "[CNBC_Economy] Core inflation accelerated to a three-year high, Fed\u2019s preferred measure shows",
         "[CNBC_Economy] Japan\u2019s megabanks are betting billions on India\u2019s credit boom",
-        "[CNBC_Economy] China's record-low bond yields are stoking worries of a Japan-style stagnation"
+        "[CNBC_Economy] China's record-low bond yields are stoking worries of a Japan-style stagnation",
+        "[Cointelegraph] Here\u2019s what happened in crypto today",
+        "[Cointelegraph] Russia\u2019s largest bank Sberbank rolls out crypto trading",
+        "[Cointelegraph] US Treasury finalizes rules for state oversight of stablecoins",
+        "[Cointelegraph] Bitcoin, Asian stocks find Christmas cheer in US-China trade truce"
       ],
-      "news_sentiment": -0.2,
+      "news_sentiment": 0.96,
       "notes": [
-        "US10Y 5.03% (+0.06pp 5d)",
-        "Dollar +0.0% 5d",
-        "Oil $81 (-4% 20d)",
-        "VIX 15.3",
+        "US10Y 5.02% (+0.05pp 5d)",
+        "Dollar +0.1% 5d",
+        "Oil $81 (-3% 20d)",
+        "VIX 15.1",
         "Nasdaq +3.3% 5d",
         "Fear&Greed 13",
         "News: Geopolitics+: truce, Geopolitics+: truce"
@@ -75,12 +69,11 @@
       "story": [
         "US tech stocks rising",
         "extreme retail fear (contrarian whale accumulation zone)",
-        "geopolitical de-escalation / talks progress",
-        "inflation/Fed headlines hawkish (CPI/PPI/rates pressure)"
+        "geopolitical de-escalation / talks progress"
       ],
-      "total": 2
+      "total": 3
     },
-    "fetched_utc": "2026-12-24T15:05:32.456195+00:00",
+    "fetched_utc": "2026-12-24T16:05:55.438563+00:00",
     "ok": true
   },
   "paused_until": "2026-12-23T03:05:54.456316+00:00"
