@@ -34,7 +34,7 @@
       "blackout": false,
       "blackout_reason": "",
       "catalysts": [
-        "Geopolitics+: ceasefire",
+        "Geopolitics+: truce",
         "Geopolitics+: truce",
         "Macro-: rate hike",
         "Macro-: rate hike"
@@ -52,7 +52,7 @@
         "[Geopolitics_Iran_US] US-Iran 2027: Another round of war or a Trump deal? - Middle East Eye",
         "[Geopolitics_Iran_US] Troops say morale has reached new lows in Middle East under Trump and Hegseth - The Independent",
         "[Geopolitics_Iran_US] U.S. Chips Powered Iranian Drones That Attacked American Forces - The New York Times",
-        "[World] Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
+        "[World] Ukraine and European allies call for 48-hour truce to be extended",
         "[World] US and China agree to extend trade truce by six months",
         "[World] Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
         "[World] Severe weather sweeps across US on busiest travel day before Christmas",
@@ -69,7 +69,7 @@
         "VIX 15.6",
         "Nasdaq +6.7% 5d",
         "Fear&Greed 13",
-        "News: Geopolitics+: ceasefire, Geopolitics+: truce"
+        "News: Geopolitics+: truce, Geopolitics+: truce"
       ],
       "risk": 1,
       "story": [
@@ -80,7 +80,7 @@
       ],
       "total": 2
     },
-    "fetched_utc": "2026-12-24T10:05:33.670280+00:00",
+    "fetched_utc": "2026-12-24T11:05:32.240305+00:00",
     "ok": true
   },
   "paused_until": "2026-12-23T03:05:54.456316+00:00"
