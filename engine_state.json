@@ -47,7 +47,7 @@
         "[Macro_CPI_PPI] Sticky US inflation keeps Fed on track for 2027 rate hikes - Reuters",
         "[Macro_CPI_PPI] Federal Reserve raises interest rates for the 1st time since 2023 - ABC News - Breaking News, Latest News and Videos",
         "[Macro_CPI_PPI] Interest Rate Hikes, Cuts, or a Pause? What to Expect from the US Fed in 2027 - Morningstar",
-        "[Macro_CPI_PPI] Gold lackluster as sticky inflation reinforces Fed rate-hike bets - CNBC",
+        "[Macro_CPI_PPI] Sticky US inflation keeps Fed on track for 2027 rate hikes - Yahoo Finance",
         "[Geopolitics_Iran_US] Iran Update, December 23, 2026 - Institute for the Study of War",
         "[Geopolitics_Iran_US] US-Iran 2027: Another round of war or a Trump deal? - Middle East Eye",
         "[Geopolitics_Iran_US] Troops say morale has reached new lows in Middle East under Trump and Hegseth - The Independent",
@@ -63,10 +63,10 @@
       ],
       "news_sentiment": 0.0,
       "notes": [
-        "US10Y 5.03% (+0.13pp 5d)",
-        "Dollar +0.2% 5d",
-        "Oil $81 (-3% 20d)",
-        "VIX 15.6",
+        "US10Y 5.03% (+0.06pp 5d)",
+        "Dollar +0.1% 5d",
+        "Oil $81 (-4% 20d)",
+        "VIX 15.4",
         "Nasdaq +6.7% 5d",
         "Fear&Greed 13",
         "News: Geopolitics+: truce, Geopolitics+: truce"
@@ -80,7 +80,7 @@
       ],
       "total": 2
     },
-    "fetched_utc": "2026-12-24T13:05:34.307229+00:00",
+    "fetched_utc": "2026-12-24T14:05:36.414290+00:00",
     "ok": true
   },
   "paused_until": "2026-12-23T03:05:54.456316+00:00"
