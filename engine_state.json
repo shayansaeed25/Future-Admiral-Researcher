@@ -44,8 +44,8 @@
       ],
       "fear_greed": 13,
       "headlines": [
-        "[Macro_CPI_PPI] Sticky US inflation keeps Fed on track for 2027 rate hikes - Yahoo Finance",
         "[Macro_CPI_PPI] Sticky US inflation keeps Fed on track for 2027 rate hikes - Reuters",
+        "[Macro_CPI_PPI] Sticky US inflation keeps Fed on track for 2027 rate hikes - Yahoo Finance",
         "[Macro_CPI_PPI] Federal Reserve raises interest rates for the 1st time since 2023 - ABC News - Breaking News, Latest News and Videos",
         "[Macro_CPI_PPI] Interest Rate Hikes, Cuts, or a Pause? What to Expect from the US Fed in 2027 - Morningstar",
         "[Geopolitics_Iran_US] Iran Update, December 23, 2026 - Institute for the Study of War",
@@ -61,10 +61,10 @@
         "[CNBC_Economy] Japan\u2019s megabanks are betting billions on India\u2019s credit boom",
         "[CNBC_Economy] China's record-low bond yields are stoking worries of a Japan-style stagnation"
       ],
-      "news_sentiment": -0.2,
+      "news_sentiment": 0.0,
       "notes": [
         "US10Y 5.03% (+0.13pp 5d)",
-        "Dollar +0.3% 5d",
+        "Dollar +0.2% 5d",
         "Oil $81 (-3% 20d)",
         "VIX 15.6",
         "Nasdaq +6.7% 5d",
@@ -80,7 +80,7 @@
       ],
       "total": 2
     },
-    "fetched_utc": "2026-12-24T08:45:14.210691+00:00",
+    "fetched_utc": "2026-12-24T10:05:33.670280+00:00",
     "ok": true
   },
   "paused_until": "2026-12-23T03:05:54.456316+00:00"
