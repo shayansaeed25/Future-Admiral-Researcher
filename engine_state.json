@@ -49,13 +49,13 @@
         "[Macro_CPI_PPI] Interest Rate Hikes, Cuts, or a Pause? What to Expect from the US Fed in 2027 - Morningstar",
         "[Macro_CPI_PPI] Gold lackluster as sticky inflation reinforces Fed rate-hike bets - CNBC",
         "[Geopolitics_Iran_US] Iran Update, December 23, 2026 - Institute for the Study of War",
-        "[Geopolitics_Iran_US] Troops say morale has reached new lows in Middle East under Trump and Hegseth - The Independent",
         "[Geopolitics_Iran_US] US-Iran 2027: Another round of war or a Trump deal? - Middle East Eye",
+        "[Geopolitics_Iran_US] Troops say morale has reached new lows in Middle East under Trump and Hegseth - The Independent",
         "[Geopolitics_Iran_US] U.S. Chips Powered Iranian Drones That Attacked American Forces - The New York Times",
         "[World] Ukraine and European allies call for 48-hour truce to extend into January",
         "[World] US and China agree to extend trade truce by six months",
         "[World] Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
-        "[World] A stormy Christmas Eve and more travel disruption ahead for millions of Americans",
+        "[World] Sale of Meta smart glasses banned in Netherlands",
         "[CNBC_Economy] From a KOSPI boom to K-pop AI: How the technology reshaped South Korea in 2026",
         "[CNBC_Economy] Core inflation accelerated to a three-year high, Fed\u2019s preferred measure shows",
         "[CNBC_Economy] Japan\u2019s megabanks are betting billions on India\u2019s credit boom",
@@ -66,7 +66,7 @@
         "US10Y 5.03% (+0.13pp 5d)",
         "Dollar +0.2% 5d",
         "Oil $81 (-3% 20d)",
-        "VIX 15.5",
+        "VIX 15.6",
         "Nasdaq +6.7% 5d",
         "Fear&Greed 13",
         "News: Geopolitics+: truce, Geopolitics+: truce"
@@ -80,7 +80,7 @@
       ],
       "total": 2
     },
-    "fetched_utc": "2026-12-24T12:05:38.895301+00:00",
+    "fetched_utc": "2026-12-24T13:05:34.307229+00:00",
     "ok": true
   },
   "paused_until": "2026-12-23T03:05:54.456316+00:00"
