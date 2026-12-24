@@ -21,7 +21,7 @@
     "LINK-USDT": 1794880800000,
     "LTC-USDT": 1796940000000,
     "NEAR-USDT": 1797591600000,
-    "OP-USDT": 1797829200000,
+    "OP-USDT": 1798149600000,
     "SOL-USDT": 1797084000000,
     "SUI-USDT": 1797912000000,
     "TRX-USDT": 1796731200000,
@@ -36,6 +36,7 @@
       "catalysts": [
         "Geopolitics+: truce",
         "Geopolitics+: ceasefire",
+        "Macro-: rate hike",
         "Macro-: rate hike"
       ],
       "errors": [
@@ -43,14 +44,14 @@
       ],
       "fear_greed": 13,
       "headlines": [
-        "[Macro_CPI_PPI] Price Increases Kept Pressure on U.S. Consumers in November - The New York Times",
-        "[Macro_CPI_PPI] Federal Reserve raises interest rates for the 1st time since 2023 - ABC News - Breaking News, Latest News and Videos",
         "[Macro_CPI_PPI] Fate of Fed's rate-projection chart uncertain as Warsh retools public communications - Reuters",
+        "[Macro_CPI_PPI] Federal Reserve raises interest rates for the 1st time since 2023 - ABC News - Breaking News, Latest News and Videos",
         "[Macro_CPI_PPI] Interest Rate Hikes, Cuts, or a Pause? What to Expect from the US Fed in 2027 - Morningstar",
+        "[Macro_CPI_PPI] PCE Inflation Today: New Data Make Another Fed Rate Hike Look Likely - Barron's",
         "[Geopolitics_Iran_US] US-Iran 2027: Another round of war or a Trump deal? - Middle East Eye",
         "[Geopolitics_Iran_US] How has the US-Israel war with Iran changed the Middle East? | 2026/04/17 15:32 GMT - BBC",
         "[Geopolitics_Iran_US] Iran war dilemmas confront key regional players - Atlantic Council",
-        "[Geopolitics_Iran_US] Iran Update, December 23, 2026 - Critical Threats",
+        "[Geopolitics_Iran_US] Opinion | Thomas L. Friedman on the \u2018Shock and Dread\u2019 Gripping the Gulf - The New York Times",
         "[World] Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
         "[World] 'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
         "[World] Christmas Eve storms bring flight chaos and flood warnings to US",
@@ -60,7 +61,7 @@
         "[CNBC_Economy] Japan\u2019s megabanks are betting billions on India\u2019s credit boom",
         "[CNBC_Economy] China's record-low bond yields are stoking worries of a Japan-style stagnation"
       ],
-      "news_sentiment": 0.333,
+      "news_sentiment": 0.0,
       "notes": [
         "US10Y 5.03% (+0.06pp 5d)",
         "Dollar +0.0% 5d",
@@ -77,9 +78,9 @@
         "geopolitical de-escalation / talks progress",
         "inflation/Fed headlines hawkish (CPI/PPI/rates pressure)"
       ],
-      "total": 3
+      "total": 2
     },
-    "fetched_utc": "2026-12-24T22:05:55.196665+00:00",
+    "fetched_utc": "2026-12-24T23:05:35.055788+00:00",
     "ok": true
   },
   "paused_until": "2026-12-23T03:05:54.456316+00:00"
