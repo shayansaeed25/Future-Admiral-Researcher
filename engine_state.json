@@ -4,7 +4,7 @@
     "BTC-USDT": "2026-12-23T09:05:54.456316+00:00",
     "DOGE-USDT": "2026-12-23T08:05:41.219604+00:00"
   },
-  "last_briefing_slot": "2026-12-25-1",
+  "last_briefing_slot": "2026-12-25-2",
   "last_feed_alert_utc": "",
   "last_heartbeat_date": "2026-12-25",
   "last_signal_candle_ts": {
@@ -35,13 +35,23 @@
       "blackout_reason": "",
       "catalysts": [
         "Geopolitics+: truce",
-        "Geopolitics+: ceasefire"
+        "Geopolitics+: ceasefire",
+        "Macro-: rate hike",
+        "Macro-: rate hike"
       ],
       "errors": [
         "FREDcsv T10YIE: ReadTimeout HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed "
       ],
       "fear_greed": 15,
       "headlines": [
+        "[Macro_CPI_PPI] Sticky US inflation keeps Fed on track for 2027 rate hikes - Reuters",
+        "[Macro_CPI_PPI] Interest Rate Hikes, Cuts, or a Pause? What to Expect from the US Fed in 2027 - Morningstar",
+        "[Macro_CPI_PPI] Traders bet on further Fed rate hikes in 2027 - Yahoo Finance",
+        "[Macro_CPI_PPI] Fed holds interest rates steady as inflation hits 3-year high - ABC News - Breaking News, Latest News and Videos",
+        "[Geopolitics_Iran_US] US-Iran 2027: Another round of war or a Trump deal? - Middle East Eye",
+        "[Geopolitics_Iran_US] Iran Update, December 24, 2026 - Critical Threats",
+        "[Geopolitics_Iran_US] Iran war dilemmas confront key regional players - Atlantic Council",
+        "[Geopolitics_Iran_US] Troops say morale has reached new lows in Middle East under Trump and Hegseth - The Independent",
         "[World] Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
         "[World] 'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
         "[World] Christmas Eve storms bring flight chaos and flood warnings to US",
@@ -49,13 +59,9 @@
         "[CNBC_Economy] From a KOSPI boom to K-pop AI: How the technology reshaped South Korea in 2026",
         "[CNBC_Economy] Core inflation accelerated to a three-year high, Fed\u2019s preferred measure shows",
         "[CNBC_Economy] Japan\u2019s megabanks are betting billions on India\u2019s credit boom",
-        "[CNBC_Economy] China's record-low bond yields are stoking worries of a Japan-style stagnation",
-        "[Cointelegraph] Here\u2019s what happened in crypto today",
-        "[Cointelegraph] 6 of the biggest crypto security questions this year",
-        "[Cointelegraph] AI advances put banks\u2019 quantum security plans on a 2027 fast track: Danny Ryan",
-        "[Cointelegraph] Butter Network urges users to revoke token approvals as exploit losses top $3 million"
+        "[CNBC_Economy] China's record-low bond yields are stoking worries of a Japan-style stagnation"
       ],
-      "news_sentiment": 0.96,
+      "news_sentiment": -0.2,
       "notes": [
         "US10Y 5.03% (+0.06pp 5d)",
         "Dollar +0.0% 5d",
@@ -69,11 +75,12 @@
       "story": [
         "US tech stocks rising",
         "extreme retail fear (contrarian whale accumulation zone)",
-        "geopolitical de-escalation / talks progress"
+        "geopolitical de-escalation / talks progress",
+        "inflation/Fed headlines hawkish (CPI/PPI/rates pressure)"
       ],
-      "total": 3
+      "total": 2
     },
-    "fetched_utc": "2026-12-25T07:05:55.822020+00:00",
+    "fetched_utc": "2026-12-25T08:05:38.456584+00:00",
     "ok": true
   },
   "paused_until": "2026-12-23T03:05:54.456316+00:00"
