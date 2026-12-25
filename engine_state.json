@@ -34,7 +34,6 @@
       "blackout": false,
       "blackout_reason": "",
       "catalysts": [
-        "Geopolitics-: strait of hormuz",
         "Geopolitics+: truce",
         "Macro-: rate hike",
         "Macro-: rate hike"
@@ -48,20 +47,20 @@
         "[Macro_CPI_PPI] Sticky US inflation keeps Fed on track for 2027 rate hikes - Reuters",
         "[Macro_CPI_PPI] Sticky US inflation keeps Fed on track for 2027 rate hikes - Yahoo Finance",
         "[Macro_CPI_PPI] PCE Inflation Today: New Data Make Another Fed Rate Hike Look Likely - Barron's",
+        "[Geopolitics_Iran_US] As Trump again threatens Iran, what are the war\u2019s prospects in 2027? - Al Jazeera",
         "[Geopolitics_Iran_US] US-Iran 2027: Another round of war or a Trump deal? - Middle East Eye",
+        "[Geopolitics_Iran_US] While Fighting the U.S. Abroad, Iran Wages a Relentless War on Dissent at Home - WSJ",
         "[Geopolitics_Iran_US] Iran war dilemmas confront key regional players - Atlantic Council",
-        "[Geopolitics_Iran_US] 2026 Iran war | Oil, Explained, United States, Israel, Strait of Hormuz, Map, & Conflict - Britannica",
-        "[Geopolitics_Iran_US] Troops say morale has reached new lows in Middle East under Trump and Hegseth - The Independent",
         "[World] Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
-        "[World] 'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
         "[World] China warns of global economic chaos over US chip law",
         "[World] US storms leave over 200,000 without power and travel disrupted on Christmas Day",
+        "[World] Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
         "[CNBC_Economy] From a KOSPI boom to K-pop AI: How the technology reshaped South Korea in 2026",
         "[CNBC_Economy] Core inflation accelerated to a three-year high, Fed\u2019s preferred measure shows",
         "[CNBC_Economy] Japan\u2019s megabanks are betting billions on India\u2019s credit boom",
         "[CNBC_Economy] China's record-low bond yields are stoking worries of a Japan-style stagnation"
       ],
-      "news_sentiment": -0.342,
+      "news_sentiment": -0.5,
       "notes": [
         "US10Y 5.03% (+0.06pp 5d)",
         "Dollar +0.0% 5d",
@@ -69,7 +68,7 @@
         "VIX 14.8",
         "Nasdaq +3.1% 5d",
         "Fear&Greed 15",
-        "News: Geopolitics-: strait of hormuz, Geopolitics+: truce"
+        "News: Geopolitics+: truce, Macro-: rate hike"
       ],
       "risk": 0,
       "story": [
@@ -80,7 +79,7 @@
       ],
       "total": 1
     },
-    "fetched_utc": "2026-12-25T20:05:51.236451+00:00",
+    "fetched_utc": "2026-12-25T21:05:37.476572+00:00",
     "ok": true
   },
   "paused_until": "2026-12-23T03:05:54.456316+00:00"
