@@ -4,9 +4,9 @@
     "BTC-USDT": "2026-12-23T09:05:54.456316+00:00",
     "DOGE-USDT": "2026-12-23T08:05:41.219604+00:00"
   },
-  "last_briefing_slot": "2026-12-25-0",
+  "last_briefing_slot": "2026-12-25-1",
   "last_feed_alert_utc": "",
-  "last_heartbeat_date": "2026-12-24",
+  "last_heartbeat_date": "2026-12-25",
   "last_signal_candle_ts": {
     "ADA-USDT": 1796036400000,
     "APT-USDT": 1794988800000,
@@ -44,15 +44,15 @@
       ],
       "fear_greed": 15,
       "headlines": [
-        "[Macro_CPI_PPI] Federal Reserve raises interest rates for the 1st time since 2023 - ABC News - Breaking News, Latest News and Videos",
         "[Macro_CPI_PPI] Fate of Fed's rate-projection chart uncertain as Warsh retools public communications - Reuters",
         "[Macro_CPI_PPI] Interest Rate Hikes, Cuts, or a Pause? What to Expect from the US Fed in 2027 - Morningstar",
-        "[Macro_CPI_PPI] PCE Inflation Today: New Data Make Another Fed Rate Hike Look Likely - Barron's",
-        "[Geopolitics_Iran_US] Iran Update, December 24, 2026 - Critical Threats",
+        "[Macro_CPI_PPI] Traders bet on further Fed rate hikes in 2027 - Yahoo Finance",
+        "[Macro_CPI_PPI] Fed holds interest rates steady as inflation hits 3-year high - ABC News - Breaking News, Latest News and Videos",
         "[Geopolitics_Iran_US] US-Iran 2027: Another round of war or a Trump deal? - Middle East Eye",
-        "[Geopolitics_Iran_US] How has the US-Israel war with Iran changed the Middle East? | 2026/04/17 15:32 GMT - BBC",
+        "[Geopolitics_Iran_US] Iran Update, December 24, 2026 - Critical Threats",
         "[Geopolitics_Iran_US] Iran war dilemmas confront key regional players - Atlantic Council",
-        "[World] Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
+        "[Geopolitics_Iran_US] How has the US-Israel war with Iran changed the Middle East? | 2026/04/17 15:32 GMT - BBC",
+        "[World] Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
         "[World] 'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
         "[World] Christmas Eve storm bring flight chaos and flood warnings to US",
         "[World] At least 19 people killed in suicide bombing at Pakistan funeral",
@@ -80,7 +80,7 @@
       ],
       "total": 2
     },
-    "fetched_utc": "2026-12-25T03:05:33.441054+00:00",
+    "fetched_utc": "2026-12-25T04:05:34.881800+00:00",
     "ok": true
   },
   "paused_until": "2026-12-23T03:05:54.456316+00:00"
