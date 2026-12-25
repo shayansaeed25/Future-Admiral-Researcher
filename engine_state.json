@@ -48,14 +48,14 @@
         "[Macro_CPI_PPI] Interest Rate Hikes, Cuts, or a Pause? What to Expect from the US Fed in 2027 - Morningstar",
         "[Macro_CPI_PPI] Sticky US inflation keeps Fed on track for 2027 rate hikes - Yahoo Finance",
         "[Macro_CPI_PPI] PCE Inflation Today: New Data Make Another Fed Rate Hike Look Likely - Barron's",
-        "[Geopolitics_Iran_US] U.S. Chips Powered Iranian Drones That Attacked American Forces - The New York Times",
         "[Geopolitics_Iran_US] US-Iran 2027: Another round of war or a Trump deal? - Middle East Eye",
         "[Geopolitics_Iran_US] Iran Update, December 24, 2026 - Institute for the Study of War",
         "[Geopolitics_Iran_US] Iran war dilemmas confront key regional players - Atlantic Council",
+        "[Geopolitics_Iran_US] Qatar, Sitting on Its Own Massive Reservoir of Gas, Is Buying From America - The New York Times",
         "[World] Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
         "[World] 'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
-        "[World] Christmas Eve storms bring flight chaos and flood warnings to US",
-        "[World] At least 19 people killed in suicide bombing at Pakistan funeral",
+        "[World] China warns of global economic chaos over US chip law",
+        "[World] US storms leave over 200,000 without power and travel disrupted on Christmas Day",
         "[CNBC_Economy] From a KOSPI boom to K-pop AI: How the technology reshaped South Korea in 2026",
         "[CNBC_Economy] Core inflation accelerated to a three-year high, Fed\u2019s preferred measure shows",
         "[CNBC_Economy] Japan\u2019s megabanks are betting billions on India\u2019s credit boom",
@@ -80,7 +80,7 @@
       ],
       "total": 1
     },
-    "fetched_utc": "2026-12-25T14:05:53.480185+00:00",
+    "fetched_utc": "2026-12-25T15:05:34.517989+00:00",
     "ok": true
   },
   "paused_until": "2026-12-23T03:05:54.456316+00:00"
