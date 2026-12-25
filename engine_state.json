@@ -34,7 +34,6 @@
       "blackout": false,
       "blackout_reason": "",
       "catalysts": [
-        "Geopolitics-: strait of hormuz",
         "Geopolitics+: truce",
         "Macro-: rate hike",
         "Macro-: rate hike"
@@ -49,9 +48,9 @@
         "[Macro_CPI_PPI] Sticky US inflation keeps Fed on track for 2027 rate hikes - Yahoo Finance",
         "[Macro_CPI_PPI] PCE Inflation Today: New Data Make Another Fed Rate Hike Look Likely - Barron's",
         "[Geopolitics_Iran_US] As Trump again threatens Iran, what are the war\u2019s prospects in 2027? - Al Jazeera",
-        "[Geopolitics_Iran_US] Iran war dilemmas confront key regional players - Atlantic Council",
         "[Geopolitics_Iran_US] Iran threatens to turn US AI infrastructure \u2018into ashes\u2019 if war resumes - Middle East Eye",
-        "[Geopolitics_Iran_US] 2026 Iran war | Oil, Explained, United States, Israel, Strait of Hormuz, Map, & Conflict - Britannica",
+        "[Geopolitics_Iran_US] Iran war dilemmas confront key regional players - Atlantic Council",
+        "[Geopolitics_Iran_US] Troops say morale has reached new lows in Middle East under Trump and Hegseth - The Independent",
         "[World] Christmas truce between Russia and Ukraine ends with no reports of major strikes",
         "[World] China warns of global economic chaos over US chip law",
         "[World] US storms leave thousands without power and travel disrupted on Christmas Day",
@@ -61,7 +60,7 @@
         "[CNBC_Economy] Japan\u2019s megabanks are betting billions on India\u2019s credit boom",
         "[CNBC_Economy] China's record-low bond yields are stoking worries of a Japan-style stagnation"
       ],
-      "news_sentiment": -0.607,
+      "news_sentiment": -0.5,
       "notes": [
         "US10Y 5.03% (+0.06pp 5d)",
         "Dollar +0.0% 5d",
@@ -69,17 +68,18 @@
         "VIX 14.8",
         "Nasdaq +3.1% 5d",
         "Fear&Greed 15",
-        "News: Geopolitics-: strait of hormuz, Geopolitics+: truce"
+        "News: Geopolitics+: truce, Macro-: rate hike"
       ],
       "risk": 0,
       "story": [
         "US tech stocks rising",
         "extreme retail fear (contrarian whale accumulation zone)",
+        "geopolitical de-escalation / talks progress",
         "inflation/Fed headlines hawkish (CPI/PPI/rates pressure)"
       ],
       "total": 1
     },
-    "fetched_utc": "2026-12-25T21:34:44.256754+00:00",
+    "fetched_utc": "2026-12-25T22:05:36.595595+00:00",
     "ok": true
   },
   "paused_until": "2026-12-23T03:05:54.456316+00:00"
