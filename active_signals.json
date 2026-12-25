@@ -61,14 +61,14 @@
     "paper_initial_qty": 1531.6281206922959,
     "paper_remaining_qty": 1531.6281206922959,
     "paper_realized_pnl_usdt": 0.0,
-    "paper_unrealized_pnl_usdt": 1.700107213968448,
-    "paper_total_pnl_usdt": 1.700107213968448,
-    "paper_return_pct": 0.017001072139684482,
+    "paper_unrealized_pnl_usdt": 1.3784653086230632,
+    "paper_total_pnl_usdt": 1.3784653086230632,
+    "paper_return_pct": 0.013784653086230631,
     "paper_pnl_method": "$100 paper notional; equal 1/3 exits at TP1/TP2/TP3; gross, fees excluded",
     "created_at_utc": "2026-12-24T23:06:21.059097+00:00",
-    "last_checked_utc": "2026-12-25T09:05:56.895473+00:00",
+    "last_checked_utc": "2026-12-25T10:05:33.153864+00:00",
     "tp": 0.06684,
-    "last_price": 0.0664,
+    "last_price": 0.06619,
     "sl_at_breakeven": false
   }
 }
