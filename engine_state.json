@@ -34,8 +34,8 @@
       "blackout": false,
       "blackout_reason": "",
       "catalysts": [
+        "Geopolitics-: strait of hormuz",
         "Geopolitics+: truce",
-        "Geopolitics+: ceasefire",
         "Macro-: rate hike",
         "Macro-: rate hike"
       ],
@@ -51,7 +51,7 @@
         "[Geopolitics_Iran_US] US-Iran 2027: Another round of war or a Trump deal? - Middle East Eye",
         "[Geopolitics_Iran_US] Iran war dilemmas confront key regional players - Atlantic Council",
         "[Geopolitics_Iran_US] Iran Update, December 24, 2026 - Institute for the Study of War",
-        "[Geopolitics_Iran_US] Former commander criticises US 'hubris' over Iran war - The National",
+        "[Geopolitics_Iran_US] 2026 Iran war | Oil, Explained, United States, Israel, Strait of Hormuz, Map, & Conflict - Britannica",
         "[World] Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
         "[World] 'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
         "[World] China warns of global economic chaos over US chip law",
@@ -61,7 +61,7 @@
         "[CNBC_Economy] Japan\u2019s megabanks are betting billions on India\u2019s credit boom",
         "[CNBC_Economy] China's record-low bond yields are stoking worries of a Japan-style stagnation"
       ],
-      "news_sentiment": -0.333,
+      "news_sentiment": -0.435,
       "notes": [
         "US10Y 5.03% (+0.06pp 5d)",
         "Dollar +0.0% 5d",
@@ -69,7 +69,7 @@
         "VIX 14.8",
         "Nasdaq +3.1% 5d",
         "Fear&Greed 15",
-        "News: Geopolitics+: truce, Geopolitics+: ceasefire"
+        "News: Geopolitics-: strait of hormuz, Geopolitics+: truce"
       ],
       "risk": 0,
       "story": [
@@ -80,7 +80,7 @@
       ],
       "total": 1
     },
-    "fetched_utc": "2026-12-25T16:05:40.991151+00:00",
+    "fetched_utc": "2026-12-25T17:05:44.548742+00:00",
     "ok": true
   },
   "paused_until": "2026-12-23T03:05:54.456316+00:00"
