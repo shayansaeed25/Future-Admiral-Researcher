@@ -3,7 +3,7 @@
     "OP-USDT": "2026-12-26T17:05:56.900750+00:00",
     "SOL-USDT": "2026-12-26T16:05:34.758922+00:00"
   },
-  "last_briefing_slot": "2026-12-26-3",
+  "last_briefing_slot": "2026-12-26-4",
   "last_feed_alert_utc": "",
   "last_heartbeat_date": "2026-12-26",
   "last_signal_candle_ts": {
@@ -79,7 +79,7 @@
       ],
       "total": 2
     },
-    "fetched_utc": "2026-12-26T15:05:34.676260+00:00",
+    "fetched_utc": "2026-12-26T16:05:34.818564+00:00",
     "ok": true
   },
   "paused_until": "2026-12-26T10:05:34.758922+00:00"
