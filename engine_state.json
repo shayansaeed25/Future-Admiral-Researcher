@@ -43,15 +43,15 @@
       ],
       "fear_greed": 15,
       "headlines": [
+        "[Macro_CPI_PPI] Federal Reserve minutes dominate a holiday-shortened week, providing insight into inflation fight - The Washington Post",
         "[Macro_CPI_PPI] Trump and Federal Reserve set for confrontation in 2027 - The Hill",
         "[Macro_CPI_PPI] Sticky US inflation keeps Fed on track for 2027 rate hikes - Reuters",
         "[Macro_CPI_PPI] Sticky US inflation keeps Fed on track for 2027 rate hikes - Yahoo Finance",
-        "[Macro_CPI_PPI] Stock Market Investors Just Got a Rare Warning From the Federal Reserve. History Says This Could Happen in 2027. - The Motley Fool",
-        "[Geopolitics_Iran_US] While Fighting the U.S. Abroad, Iran Wages a Relentless War on Dissent at Home - WSJ",
         "[Geopolitics_Iran_US] Araghchi says Iran not engaging in any 'serious' ceasefire talks with US - Middle East Eye",
         "[Geopolitics_Iran_US] Troops say morale has reached new lows in Middle East under Trump and Hegseth - The Independent",
+        "[Geopolitics_Iran_US] Iran threatens to turn US\u2019s AI infrastructure \u2018into ashes\u2019 if more attacks are launched - The Hill",
         "[Geopolitics_Iran_US] 2026 Iran war | Oil, Explained, United States, Israel, Strait of Hormuz, Map, & Conflict - Britannica",
-        "[World] Russia resumes strikes across Ukraine after ceasefire ends",
+        "[World] Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
         "[World] Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
         "[World] Boko Haram kills 56 Chad soldiers near Niger border, army says",
         "[World] Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
@@ -79,7 +79,7 @@
       ],
       "total": 2
     },
-    "fetched_utc": "2026-12-26T17:05:38.745910+00:00",
+    "fetched_utc": "2026-12-26T18:05:41.183389+00:00",
     "ok": true
   },
   "paused_until": "2026-12-26T10:05:34.758922+00:00"
