@@ -33,13 +33,23 @@
       "blackout": false,
       "blackout_reason": "",
       "catalysts": [
-        "Geopolitics+: ceasefire"
+        "Geopolitics+: ceasefire",
+        "Geopolitics+: ceasefire",
+        "Macro-: rate hike"
       ],
       "errors": [
         "FREDcsv T10YIE: ReadTimeout HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed "
       ],
       "fear_greed": 15,
       "headlines": [
+        "[Macro_CPI_PPI] Federal Reserve minutes dominate a holiday-shortened week, providing insight into inflation fight - The Washington Post",
+        "[Macro_CPI_PPI] US Federal Reserve Expected to Raise Rates in January and March - www.jordannews.jo",
+        "[Macro_CPI_PPI] Sticky US inflation keeps Fed on track for 2027 rate hikes - Reuters",
+        "[Macro_CPI_PPI] Trump and Federal Reserve set for confrontation in 2027 - The Hill",
+        "[Geopolitics_Iran_US] Araghchi says Iran not engaging in any 'serious' ceasefire talks with US - Middle East Eye",
+        "[Geopolitics_Iran_US] Iran Threatens US AI Centers in the Middle East if War Resumes: What Was Said - Around Prague",
+        "[Geopolitics_Iran_US] Troops say morale has reached new lows in Middle East under Trump and Hegseth - The Independent",
+        "[Geopolitics_Iran_US] Iran threatens to turn US\u2019s AI infrastructure \u2018into ashes\u2019 if more attacks are launched - The Hill",
         "[World] Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
         "[World] Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
         "[World] Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
@@ -47,13 +57,9 @@
         "[CNBC_Economy] From a KOSPI boom to K-pop AI: How the technology reshaped South Korea in 2026",
         "[CNBC_Economy] Core inflation accelerated to a three-year high, Fed\u2019s preferred measure shows",
         "[CNBC_Economy] Japan\u2019s megabanks are betting billions on India\u2019s credit boom",
-        "[CNBC_Economy] China's record-low bond yields are stoking worries of a Japan-style stagnation",
-        "[Cointelegraph] US crypto regulation: The year in review and what\u2019s at stake in 2027",
-        "[Cointelegraph] EU\u2019s MiCA crypto register shows cracks 2 years after rollout",
-        "[Cointelegraph] Lido operator Launchnodes to exit Ethereum validators following security breach",
-        "[Cointelegraph] Bitcoin went mainstream, but can it stay revolutionary?"
+        "[CNBC_Economy] China's record-low bond yields are stoking worries of a Japan-style stagnation"
       ],
-      "news_sentiment": 0.48,
+      "news_sentiment": 0.333,
       "notes": [
         "US10Y 5.03% (+0.06pp 5d)",
         "Dollar +0.0% 5d",
@@ -61,17 +67,18 @@
         "VIX 14.8",
         "Nasdaq +3.1% 5d",
         "Fear&Greed 15",
-        "News: Geopolitics+: ceasefire"
+        "News: Geopolitics+: ceasefire, Geopolitics+: ceasefire"
       ],
       "risk": 1,
       "story": [
         "US tech stocks rising",
         "extreme retail fear (contrarian whale accumulation zone)",
-        "geopolitical de-escalation / talks progress"
+        "geopolitical de-escalation / talks progress",
+        "inflation/Fed headlines hawkish (CPI/PPI/rates pressure)"
       ],
       "total": 3
     },
-    "fetched_utc": "2026-12-26T19:41:32.025441+00:00",
+    "fetched_utc": "2026-12-26T21:05:36.514688+00:00",
     "ok": true
   },
   "paused_until": "2026-12-26T10:05:34.758922+00:00"
