@@ -1,12 +1,10 @@
 {
   "cooldown": {
-    "BNB-USDT": "2026-12-23T09:05:56.537656+00:00",
-    "BTC-USDT": "2026-12-23T09:05:54.456316+00:00",
-    "DOGE-USDT": "2026-12-23T08:05:41.219604+00:00"
+    "SOL-USDT": "2026-12-26T16:05:34.758922+00:00"
   },
-  "last_briefing_slot": "2026-12-26-0",
+  "last_briefing_slot": "2026-12-26-1",
   "last_feed_alert_utc": "",
-  "last_heartbeat_date": "2026-12-25",
+  "last_heartbeat_date": "2026-12-26",
   "last_signal_candle_ts": {
     "ADA-USDT": 1796036400000,
     "APT-USDT": 1794988800000,
@@ -28,7 +26,7 @@
     "UNI-USDT": 1796731200000,
     "XRP-USDT": 1797454800000
   },
-  "loss_streak": 1,
+  "loss_streak": 0,
   "macro_cache": {
     "data": {
       "blackout": false,
@@ -51,7 +49,7 @@
         "[Geopolitics_Iran_US] As Trump again threatens Iran, what are the war\u2019s prospects in 2027? - Al Jazeera",
         "[Geopolitics_Iran_US] While Fighting the U.S. Abroad, Iran Wages a Relentless War on Dissent at Home - WSJ",
         "[Geopolitics_Iran_US] Iran war dilemmas confront key regional players - Atlantic Council",
-        "[Geopolitics_Iran_US] Iran threatens to turn US AI infrastructure \u2018into ashes\u2019 if war resumes - Middle East Eye",
+        "[Geopolitics_Iran_US] Troops say morale has reached new lows in Middle East under Trump and Hegseth - The Independent",
         "[World] Russia launches missile attack on Kyiv after Christmas ceasefire expires",
         "[World] China warns of global economic chaos over US chip law",
         "[World] US storms leave thousands without power and travel disrupted on Christmas Day",
@@ -79,8 +77,8 @@
       ],
       "total": 1
     },
-    "fetched_utc": "2026-12-26T03:05:40.621511+00:00",
+    "fetched_utc": "2026-12-26T04:05:35.900484+00:00",
     "ok": true
   },
-  "paused_until": "2026-12-23T03:05:54.456316+00:00"
+  "paused_until": "2026-12-26T10:05:34.758922+00:00"
 }
