@@ -3,7 +3,7 @@
     "OP-USDT": "2026-12-26T17:05:56.900750+00:00",
     "SOL-USDT": "2026-12-26T16:05:34.758922+00:00"
   },
-  "last_briefing_slot": "2026-12-26-1",
+  "last_briefing_slot": "2026-12-26-2",
   "last_feed_alert_utc": "",
   "last_heartbeat_date": "2026-12-26",
   "last_signal_candle_ts": {
@@ -34,7 +34,7 @@
       "blackout_reason": "",
       "catalysts": [
         "Geopolitics+: ceasefire",
-        "Geopolitics+: truce",
+        "Geopolitics-: strait of hormuz",
         "Macro-: rate hike",
         "Macro-: rate hike"
       ],
@@ -47,10 +47,10 @@
         "[Macro_CPI_PPI] Sticky US inflation keeps Fed on track for 2027 rate hikes - Reuters",
         "[Macro_CPI_PPI] Sticky US inflation keeps Fed on track for 2027 rate hikes - Yahoo Finance",
         "[Macro_CPI_PPI] US Federal Reserve raises interest rates in final meeting of the year - Al Jazeera",
-        "[Geopolitics_Iran_US] While Fighting the U.S. Abroad, Iran Wages a Relentless War on Dissent at Home - WSJ",
         "[Geopolitics_Iran_US] Araghchi says Iran not engaging in any 'serious' ceasefire talks with US - Middle East Eye",
-        "[Geopolitics_Iran_US] Iran war dilemmas confront key regional players - Atlantic Council",
         "[Geopolitics_Iran_US] Troops say morale has reached new lows in Middle East under Trump and Hegseth - The Independent",
+        "[Geopolitics_Iran_US] Iran vows to destroy US artificial intelligence infrastructure if war resumes - Fox News",
+        "[Geopolitics_Iran_US] 2026 Iran war | Oil, Explained, United States, Israel, Strait of Hormuz, Map, & Conflict - Britannica",
         "[World] Russia strikes leave much of Kyiv without water after Christmas truce ends, says mayor",
         "[World] China warns of global economic chaos over US chip law",
         "[World] US storms leave thousands without power and travel disrupted on Christmas Day",
@@ -60,7 +60,7 @@
         "[CNBC_Economy] Japan\u2019s megabanks are betting billions on India\u2019s credit boom",
         "[CNBC_Economy] China's record-low bond yields are stoking worries of a Japan-style stagnation"
       ],
-      "news_sentiment": 0.0,
+      "news_sentiment": -0.213,
       "notes": [
         "US10Y 5.03% (+0.06pp 5d)",
         "Dollar +0.0% 5d",
@@ -68,7 +68,7 @@
         "VIX 14.8",
         "Nasdaq +3.1% 5d",
         "Fear&Greed 15",
-        "News: Geopolitics+: ceasefire, Geopolitics+: truce"
+        "News: Geopolitics+: ceasefire, Geopolitics-: strait of hormuz"
       ],
       "risk": 1,
       "story": [
@@ -79,7 +79,7 @@
       ],
       "total": 2
     },
-    "fetched_utc": "2026-12-26T07:05:34.368096+00:00",
+    "fetched_utc": "2026-12-26T08:05:34.572224+00:00",
     "ok": true
   },
   "paused_until": "2026-12-26T10:05:34.758922+00:00"
