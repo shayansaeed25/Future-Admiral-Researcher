@@ -34,7 +34,7 @@
       "blackout_reason": "",
       "catalysts": [
         "Geopolitics+: ceasefire",
-        "Geopolitics-: strait of hormuz",
+        "Geopolitics+: ceasefire",
         "Macro-: rate hike",
         "Macro-: rate hike"
       ],
@@ -44,23 +44,23 @@
       "fear_greed": 15,
       "headlines": [
         "[Macro_CPI_PPI] Federal Reserve minutes dominate a holiday-shortened week, providing insight into inflation fight - The Washington Post",
-        "[Macro_CPI_PPI] Trump and Federal Reserve set for confrontation in 2027 - The Hill",
         "[Macro_CPI_PPI] Sticky US inflation keeps Fed on track for 2027 rate hikes - Reuters",
         "[Macro_CPI_PPI] Sticky US inflation keeps Fed on track for 2027 rate hikes - Yahoo Finance",
+        "[Macro_CPI_PPI] Trump and Federal Reserve set for confrontation in 2027 - The Hill",
+        "[Geopolitics_Iran_US] While Fighting the U.S. Abroad, Iran Wages a Relentless War on Dissent at Home - WSJ",
         "[Geopolitics_Iran_US] Araghchi says Iran not engaging in any 'serious' ceasefire talks with US - Middle East Eye",
         "[Geopolitics_Iran_US] Troops say morale has reached new lows in Middle East under Trump and Hegseth - The Independent",
         "[Geopolitics_Iran_US] Iran threatens to turn US\u2019s AI infrastructure \u2018into ashes\u2019 if more attacks are launched - The Hill",
-        "[Geopolitics_Iran_US] 2026 Iran war | Oil, Explained, United States, Israel, Strait of Hormuz, Map, & Conflict - Britannica",
         "[World] Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
         "[World] Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
-        "[World] Boko Haram kills 56 Chad soldiers near Niger border, army says",
-        "[World] Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
+        "[World] Hezbollah protests hit airport again after Christmas pause in Beirut",
+        "[World] Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
         "[CNBC_Economy] From a KOSPI boom to K-pop AI: How the technology reshaped South Korea in 2026",
         "[CNBC_Economy] Core inflation accelerated to a three-year high, Fed\u2019s preferred measure shows",
         "[CNBC_Economy] Japan\u2019s megabanks are betting billions on India\u2019s credit boom",
         "[CNBC_Economy] China's record-low bond yields are stoking worries of a Japan-style stagnation"
       ],
-      "news_sentiment": -0.213,
+      "news_sentiment": 0.0,
       "notes": [
         "US10Y 5.03% (+0.06pp 5d)",
         "Dollar +0.0% 5d",
@@ -68,7 +68,7 @@
         "VIX 14.8",
         "Nasdaq +3.1% 5d",
         "Fear&Greed 15",
-        "News: Geopolitics+: ceasefire, Geopolitics-: strait of hormuz"
+        "News: Geopolitics+: ceasefire, Geopolitics+: ceasefire"
       ],
       "risk": 1,
       "story": [
@@ -79,7 +79,7 @@
       ],
       "total": 2
     },
-    "fetched_utc": "2026-12-26T18:05:41.183389+00:00",
+    "fetched_utc": "2026-12-26T19:05:34.877785+00:00",
     "ok": true
   },
   "paused_until": "2026-12-26T10:05:34.758922+00:00"
