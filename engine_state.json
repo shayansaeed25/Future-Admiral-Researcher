@@ -1,5 +1,6 @@
 {
   "cooldown": {
+    "OP-USDT": "2026-12-26T17:05:56.900750+00:00",
     "SOL-USDT": "2026-12-26T16:05:34.758922+00:00"
   },
   "last_briefing_slot": "2026-12-26-1",
@@ -26,14 +27,14 @@
     "UNI-USDT": 1796731200000,
     "XRP-USDT": 1797454800000
   },
-  "loss_streak": 0,
+  "loss_streak": 1,
   "macro_cache": {
     "data": {
       "blackout": false,
       "blackout_reason": "",
       "catalysts": [
+        "Geopolitics-: strait of hormuz",
         "Geopolitics+: ceasefire",
-        "Geopolitics-: missile attack",
         "Macro-: rate hike",
         "Macro-: rate hike"
       ],
@@ -46,11 +47,11 @@
         "[Macro_CPI_PPI] Sticky US inflation keeps Fed on track for 2027 rate hikes - Reuters",
         "[Macro_CPI_PPI] Traders bet on further Fed rate hikes in 2027 - Yahoo Finance",
         "[Macro_CPI_PPI] PCE Inflation Today: New Data Make Another Fed Rate Hike Look Likely - Barron's",
-        "[Geopolitics_Iran_US] As Trump again threatens Iran, what are the war\u2019s prospects in 2027? - Al Jazeera",
         "[Geopolitics_Iran_US] While Fighting the U.S. Abroad, Iran Wages a Relentless War on Dissent at Home - WSJ",
         "[Geopolitics_Iran_US] Iran war dilemmas confront key regional players - Atlantic Council",
         "[Geopolitics_Iran_US] Troops say morale has reached new lows in Middle East under Trump and Hegseth - The Independent",
-        "[World] Russia launches missile attack on Kyiv after Christmas ceasefire expires",
+        "[Geopolitics_Iran_US] 2026 Iran war | Oil, Explained, United States, Israel, Strait of Hormuz, Map, & Conflict - Britannica",
+        "[World] Russia strikes leave much of Kyiv without water after Christmas ceasefire ends, says city mayor",
         "[World] China warns of global economic chaos over US chip law",
         "[World] US storms leave thousands without power and travel disrupted on Christmas Day",
         "[World] Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
@@ -67,7 +68,7 @@
         "VIX 14.8",
         "Nasdaq +3.1% 5d",
         "Fear&Greed 15",
-        "News: Geopolitics+: ceasefire, Geopolitics-: missile attack"
+        "News: Geopolitics-: strait of hormuz, Geopolitics+: ceasefire"
       ],
       "risk": 0,
       "story": [
@@ -77,7 +78,7 @@
       ],
       "total": 1
     },
-    "fetched_utc": "2026-12-26T04:05:35.900484+00:00",
+    "fetched_utc": "2026-12-26T05:05:59.247928+00:00",
     "ok": true
   },
   "paused_until": "2026-12-26T10:05:34.758922+00:00"
