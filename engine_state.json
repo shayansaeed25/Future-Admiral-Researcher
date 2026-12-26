@@ -33,34 +33,27 @@
       "blackout": false,
       "blackout_reason": "",
       "catalysts": [
-        "Geopolitics+: ceasefire",
-        "Geopolitics-: strait of hormuz",
-        "Macro-: rate hike",
-        "Macro-: rate hike"
+        "Geopolitics+: ceasefire"
       ],
       "errors": [
         "FREDcsv T10YIE: ReadTimeout HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed "
       ],
       "fear_greed": 15,
       "headlines": [
-        "[Macro_CPI_PPI] Trump and Federal Reserve set for confrontation in 2027 - The Hill",
-        "[Macro_CPI_PPI] Sticky US inflation keeps Fed on track for 2027 rate hikes - Yahoo Finance",
-        "[Macro_CPI_PPI] Sticky US inflation keeps Fed on track for 2027 rate hikes - Reuters",
-        "[Macro_CPI_PPI] Stock Market Investors Just Got a Rare Warning From the Federal Reserve. History Says This Could Happen in 2027. - The Motley Fool",
-        "[Geopolitics_Iran_US] Araghchi says Iran not engaging in any 'serious' ceasefire talks with US - Middle East Eye",
-        "[Geopolitics_Iran_US] While Fighting the U.S. Abroad, Iran Wages a Relentless War on Dissent at Home - WSJ",
-        "[Geopolitics_Iran_US] Troops say morale has reached new lows in Middle East under Trump and Hegseth - The Independent",
-        "[Geopolitics_Iran_US] 2026 Iran war | Oil, Explained, United States, Israel, Strait of Hormuz, Map, & Conflict - Britannica",
         "[World] Russia resumes strikes across Ukraine after ceasefire ends",
+        "[World] Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
         "[World] Boko Haram kills 56 Chad soldiers near Niger border, army says",
-        "[World] Japan's defence minister admits failures over soldier's death",
-        "[World] US storms leave thousands without power and travel disrupted on Christmas Day",
+        "[World] At least 14 elderly people killed in retirement home fire in Brazil",
         "[CNBC_Economy] From a KOSPI boom to K-pop AI: How the technology reshaped South Korea in 2026",
         "[CNBC_Economy] Core inflation accelerated to a three-year high, Fed\u2019s preferred measure shows",
         "[CNBC_Economy] Japan\u2019s megabanks are betting billions on India\u2019s credit boom",
-        "[CNBC_Economy] China's record-low bond yields are stoking worries of a Japan-style stagnation"
+        "[CNBC_Economy] China's record-low bond yields are stoking worries of a Japan-style stagnation",
+        "[Cointelegraph] EU\u2019s MiCA crypto register shows cracks 2 years after rollout",
+        "[Cointelegraph] Lido operator Launchnodes to exit Ethereum validators following security breach",
+        "[Cointelegraph] Bitcoin went mainstream, but can it stay revolutionary?",
+        "[Cointelegraph] Bitcoin taps $50K, but Glassnode warns the market bottom may not be in"
       ],
-      "news_sentiment": -0.213,
+      "news_sentiment": 0.48,
       "notes": [
         "US10Y 5.03% (+0.06pp 5d)",
         "Dollar +0.0% 5d",
@@ -68,18 +61,17 @@
         "VIX 14.8",
         "Nasdaq +3.1% 5d",
         "Fear&Greed 15",
-        "News: Geopolitics+: ceasefire, Geopolitics-: strait of hormuz"
+        "News: Geopolitics+: ceasefire"
       ],
       "risk": 1,
       "story": [
         "US tech stocks rising",
         "extreme retail fear (contrarian whale accumulation zone)",
-        "geopolitical de-escalation / talks progress",
-        "inflation/Fed headlines hawkish (CPI/PPI/rates pressure)"
+        "geopolitical de-escalation / talks progress"
       ],
-      "total": 2
+      "total": 3
     },
-    "fetched_utc": "2026-12-26T13:05:36.359132+00:00",
+    "fetched_utc": "2026-12-26T14:05:48.268790+00:00",
     "ok": true
   },
   "paused_until": "2026-12-26T10:05:34.758922+00:00"
