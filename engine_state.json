@@ -49,9 +49,9 @@
         "[Macro_CPI_PPI] Traders bet on further Fed rate hikes in 2027 - Yahoo Finance",
         "[Macro_CPI_PPI] PCE Inflation Today: New Data Make Another Fed Rate Hike Look Likely - Barron's",
         "[Geopolitics_Iran_US] As Trump again threatens Iran, what are the war\u2019s prospects in 2027? - Al Jazeera",
+        "[Geopolitics_Iran_US] While Fighting the U.S. Abroad, Iran Wages a Relentless War on Dissent at Home - WSJ",
         "[Geopolitics_Iran_US] Iran war dilemmas confront key regional players - Atlantic Council",
         "[Geopolitics_Iran_US] Iran threatens to turn US AI infrastructure \u2018into ashes\u2019 if war resumes - Middle East Eye",
-        "[Geopolitics_Iran_US] Troops say morale has reached new lows in Middle East under Trump and Hegseth - The Independent",
         "[World] Russia launches missile attack on Kyiv after Christmas ceasefire expires",
         "[World] China warns of global economic chaos over US chip law",
         "[World] US storms leave thousands without power and travel disrupted on Christmas Day",
@@ -79,7 +79,7 @@
       ],
       "total": 1
     },
-    "fetched_utc": "2026-12-26T01:45:17.325603+00:00",
+    "fetched_utc": "2026-12-26T03:05:40.621511+00:00",
     "ok": true
   },
   "paused_until": "2026-12-23T03:05:54.456316+00:00"
