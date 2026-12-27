@@ -32,19 +32,12 @@
     "data": {
       "blackout": false,
       "blackout_reason": "",
-      "catalysts": [
-        "Macro-: rate hike",
-        "Macro-: rate hike"
-      ],
+      "catalysts": [],
       "errors": [
         "FREDcsv T10YIE: ReadTimeout HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed "
       ],
       "fear_greed": 16,
       "headlines": [
-        "[Macro_CPI_PPI] Fed holds interest rates steady as inflation hits 3-year high - ABC News - Breaking News, Latest News and Videos",
-        "[Macro_CPI_PPI] Sticky US inflation keeps Fed on track for 2027 rate hikes - Reuters",
-        "[Macro_CPI_PPI] Sticky US inflation keeps Fed on track for 2027 rate hikes - Yahoo Finance",
-        "[Macro_CPI_PPI] Federal Reserve minutes dominate a holiday-shortened week, providing insight into inflation fight - AP News",
         "[Geopolitics_Iran_US] Iran prioritizes military spending as war squeezes finances - Al Arabiya English",
         "[Geopolitics_Iran_US] Iran prioritizes military spending as war with US strains finances - The Jerusalem Post",
         "[Geopolitics_Iran_US] Iran-allied Militia Warns Residents Near U.S. Embassy in Iraq to Evacuate - The New York Times",
@@ -56,27 +49,29 @@
         "[CNBC_Economy] From a KOSPI boom to K-pop AI: How the technology reshaped South Korea in 2026",
         "[CNBC_Economy] Core inflation accelerated to a three-year high, Fed\u2019s preferred measure shows",
         "[CNBC_Economy] Japan\u2019s megabanks are betting billions on India\u2019s credit boom",
-        "[CNBC_Economy] China's record-low bond yields are stoking worries of a Japan-style stagnation"
+        "[CNBC_Economy] China's record-low bond yields are stoking worries of a Japan-style stagnation",
+        "[Cointelegraph] The West is building walls. Build your plan B first",
+        "[Cointelegraph] Bitcoin\u2019s government adoption came with a hefty price tag in 2026",
+        "[Cointelegraph] US crypto regulation: The year in review and what\u2019s at stake in 2027",
+        "[Cointelegraph] EU\u2019s MiCA crypto register shows cracks 2 years after rollout"
       ],
-      "news_sentiment": -0.96,
+      "news_sentiment": 0.0,
       "notes": [
         "US10Y 5.03% (+0.06pp 5d)",
         "Dollar +0.0% 5d",
         "Oil $81 (-4% 20d)",
         "VIX 14.8",
         "Nasdaq +3.1% 5d",
-        "Fear&Greed 16",
-        "News: Macro-: rate hike, Macro-: rate hike"
+        "Fear&Greed 16"
       ],
-      "risk": 0,
+      "risk": 1,
       "story": [
         "US tech stocks rising",
-        "extreme retail fear (contrarian whale accumulation zone)",
-        "inflation/Fed headlines hawkish (CPI/PPI/rates pressure)"
+        "extreme retail fear (contrarian whale accumulation zone)"
       ],
-      "total": 1
+      "total": 2
     },
-    "fetched_utc": "2026-12-27T14:05:48.215564+00:00",
+    "fetched_utc": "2026-12-27T15:05:49.782682+00:00",
     "ok": true
   },
   "paused_until": "2026-12-26T10:05:34.758922+00:00"
