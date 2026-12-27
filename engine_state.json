@@ -3,7 +3,7 @@
     "OP-USDT": "2026-12-26T17:05:56.900750+00:00",
     "SOL-USDT": "2026-12-26T16:05:34.758922+00:00"
   },
-  "last_briefing_slot": "2026-12-26-5",
+  "last_briefing_slot": "2026-12-27-0",
   "last_feed_alert_utc": "",
   "last_heartbeat_date": "2026-12-26",
   "last_signal_candle_ts": {
@@ -41,7 +41,7 @@
       "errors": [
         "FREDcsv T10YIE: ReadTimeout HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed "
       ],
-      "fear_greed": 15,
+      "fear_greed": 16,
       "headlines": [
         "[Macro_CPI_PPI] Sticky US inflation keeps Fed on track for 2027 rate hikes - Reuters",
         "[Macro_CPI_PPI] US Federal Reserve Expected to Raise Rates in January and March - www.jordannews.jo",
@@ -67,7 +67,7 @@
         "Oil $81 (-3% 20d)",
         "VIX 14.8",
         "Nasdaq +3.1% 5d",
-        "Fear&Greed 15",
+        "Fear&Greed 16",
         "News: Geopolitics+: ceasefire, Geopolitics+: ceasefire"
       ],
       "risk": 1,
@@ -79,7 +79,7 @@
       ],
       "total": 2
     },
-    "fetched_utc": "2026-12-26T23:37:17.192934+00:00",
+    "fetched_utc": "2026-12-27T00:05:40.114841+00:00",
     "ok": true
   },
   "paused_until": "2026-12-26T10:05:34.758922+00:00"
