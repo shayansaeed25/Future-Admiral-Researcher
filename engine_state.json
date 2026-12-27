@@ -47,10 +47,10 @@
         "[Macro_CPI_PPI] US Federal Reserve Expected to Raise Rates in January and March - www.jordannews.jo",
         "[Macro_CPI_PPI] Sticky US inflation keeps Fed on track for 2027 rate hikes - Yahoo Finance",
         "[Macro_CPI_PPI] Trump and Federal Reserve set for confrontation in 2027 - The Hill",
+        "[Geopolitics_Iran_US] While Fighting the U.S. Abroad, Iran Wages a Relentless War on Dissent at Home - WSJ",
         "[Geopolitics_Iran_US] Iran-allied Militia Warns Residents Near U.S. Embassy in Iraq to Evacuate - The New York Times",
         "[Geopolitics_Iran_US] Araghchi says Iran not engaging in any 'serious' ceasefire talks with US - Middle East Eye",
-        "[Geopolitics_Iran_US] Troops say morale has reached new lows in Middle East under Trump and Hegseth - The Independent",
-        "[Geopolitics_Iran_US] Iran Threatens US AI Centers in the Middle East if War Resumes: What Was Said - Around Prague",
+        "[Geopolitics_Iran_US] Live - Iraq on alert over Iran-backed militia threats, Israel targets Hezbollah military chief - Iran International",
         "[World] Hezbollah's top military commander targeted in air strike, Israel says",
         "[World] Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
         "[World] Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
@@ -79,7 +79,7 @@
       ],
       "total": 2
     },
-    "fetched_utc": "2026-12-27T00:05:40.114841+00:00",
+    "fetched_utc": "2026-12-27T01:05:37.735849+00:00",
     "ok": true
   },
   "paused_until": "2026-12-26T10:05:34.758922+00:00"
