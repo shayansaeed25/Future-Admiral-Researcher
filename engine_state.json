@@ -3,7 +3,7 @@
     "OP-USDT": "2026-12-26T17:05:56.900750+00:00",
     "SOL-USDT": "2026-12-26T16:05:34.758922+00:00"
   },
-  "last_briefing_slot": "2026-12-27-4",
+  "last_briefing_slot": "2026-12-27-5",
   "last_feed_alert_utc": "",
   "last_heartbeat_date": "2026-12-27",
   "last_signal_candle_ts": {
@@ -33,7 +33,6 @@
       "blackout": false,
       "blackout_reason": "",
       "catalysts": [
-        "Geopolitics+: ceasefire",
         "Macro-: rate hike"
       ],
       "errors": [
@@ -46,9 +45,9 @@
         "[Macro_CPI_PPI] Federal Reserve minutes dominate a holiday-shortened week, providing insight into inflation fight - AP News",
         "[Macro_CPI_PPI] US Federal Reserve raises interest rates in final meeting of the year - Al Jazeera",
         "[Geopolitics_Iran_US] US commanders kept in dark ahead of Donald Trump, Netanyahu\u2019s Iran war - The Jerusalem Post",
+        "[Geopolitics_Iran_US] Secret study finds major planning, communications failures left US unprepared for Iran war: Report - Anadolu Ajans\u0131",
         "[Geopolitics_Iran_US] Iran prioritises military spending as war squeezes finances - Reuters",
-        "[Geopolitics_Iran_US] Shafaq News..Iran\u2019s Araghchi: No serious ceasefire talks with US - \u0634\u0641\u0642 \u0646\u064a\u0648\u0632",
-        "[Geopolitics_Iran_US] Iran Update, December 24, 2026 - Institute for the Study of War",
+        "[Geopolitics_Iran_US] Secret report exposes US failures in Iran war, warns military is unprepared for war with China - Ynetnews",
         "[World] Funeral held for Hezbollah commander killed in Israeli strike",
         "[World] US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
         "[World] El Ni\u00f1o-linked heatwave in Bolivia kills 13, president says",
@@ -58,7 +57,7 @@
         "[CNBC_Economy] Japan\u2019s megabanks are betting billions on India\u2019s credit boom",
         "[CNBC_Economy] China's record-low bond yields are stoking worries of a Japan-style stagnation"
       ],
-      "news_sentiment": 0.0,
+      "news_sentiment": -0.48,
       "notes": [
         "US10Y 5.03% (+0.06pp 5d)",
         "Dollar +0.0% 5d",
@@ -66,18 +65,17 @@
         "VIX 14.8",
         "Nasdaq +3.1% 5d",
         "Fear&Greed 16",
-        "News: Geopolitics+: ceasefire, Macro-: rate hike"
+        "News: Macro-: rate hike"
       ],
-      "risk": 1,
+      "risk": 0,
       "story": [
         "US tech stocks rising",
         "extreme retail fear (contrarian whale accumulation zone)",
-        "geopolitical de-escalation / talks progress",
         "inflation/Fed headlines hawkish (CPI/PPI/rates pressure)"
       ],
-      "total": 2
+      "total": 1
     },
-    "fetched_utc": "2026-12-27T19:05:38.192139+00:00",
+    "fetched_utc": "2026-12-27T20:05:38.001375+00:00",
     "ok": true
   },
   "paused_until": "2026-12-26T10:05:34.758922+00:00"
