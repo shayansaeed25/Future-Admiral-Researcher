@@ -3,9 +3,9 @@
     "OP-USDT": "2026-12-26T17:05:56.900750+00:00",
     "SOL-USDT": "2026-12-26T16:05:34.758922+00:00"
   },
-  "last_briefing_slot": "2026-12-27-0",
+  "last_briefing_slot": "2026-12-27-1",
   "last_feed_alert_utc": "",
-  "last_heartbeat_date": "2026-12-26",
+  "last_heartbeat_date": "2026-12-27",
   "last_signal_candle_ts": {
     "ADA-USDT": 1796036400000,
     "APT-USDT": 1794988800000,
@@ -43,14 +43,14 @@
       ],
       "fear_greed": 16,
       "headlines": [
+        "[Macro_CPI_PPI] Fed holds interest rates steady as inflation hits 3-year high - ABC News - Breaking News, Latest News and Videos",
         "[Macro_CPI_PPI] Sticky US inflation keeps Fed on track for 2027 rate hikes - Reuters",
         "[Macro_CPI_PPI] Sticky US inflation keeps Fed on track for 2027 rate hikes - Yahoo Finance",
         "[Macro_CPI_PPI] US Federal Reserve Expected to Raise Rates in January and March - www.jordannews.jo",
-        "[Macro_CPI_PPI] Trump and Federal Reserve set for confrontation in 2027 - The Hill",
         "[Geopolitics_Iran_US] While Fighting the U.S. Abroad, Iran Wages a Relentless War on Dissent at Home - WSJ",
         "[Geopolitics_Iran_US] Iran-allied Militia Warns Residents Near U.S. Embassy in Iraq to Evacuate - The New York Times",
+        "[Geopolitics_Iran_US] Troops say morale has reached new lows in Middle East under Trump and Hegseth - The Independent",
         "[Geopolitics_Iran_US] Araghchi says Iran not engaging in any 'serious' ceasefire talks with US - Middle East Eye",
-        "[Geopolitics_Iran_US] Live - Iraq on alert over Iran-backed militia threats, Israel targets Hezbollah military chief - Iran International",
         "[World] Hezbollah's top military commander targeted in air strike, Israel says",
         "[World] Scores injured as Pro-Netanyahu protesters clash with Israeli police",
         "[World] Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
@@ -79,7 +79,7 @@
       ],
       "total": 2
     },
-    "fetched_utc": "2026-12-27T02:52:11.349835+00:00",
+    "fetched_utc": "2026-12-27T04:05:38.725265+00:00",
     "ok": true
   },
   "paused_until": "2026-12-26T10:05:34.758922+00:00"
