@@ -33,7 +33,7 @@
       "blackout": false,
       "blackout_reason": "",
       "catalysts": [
-        "Geopolitics+: ceasefire",
+        "Geopolitics-: strait of hormuz",
         "Macro-: rate hike",
         "Macro-: rate hike"
       ],
@@ -45,21 +45,21 @@
         "[Macro_CPI_PPI] Fed holds interest rates steady as inflation hits 3-year high - ABC News - Breaking News, Latest News and Videos",
         "[Macro_CPI_PPI] Sticky US inflation keeps Fed on track for 2027 rate hikes - Reuters",
         "[Macro_CPI_PPI] Sticky US inflation keeps Fed on track for 2027 rate hikes - Yahoo Finance",
-        "[Macro_CPI_PPI] US Federal Reserve raises interest rates in final meeting of the year - Al Jazeera",
-        "[Geopolitics_Iran_US] Middle East Tensions Surge as Iran Blames US for Fatal Iraq Drone Strike \u2014 TrendKia - Howl.link",
+        "[Macro_CPI_PPI] Federal Reserve minutes dominate a holiday-shortened week, providing insight into inflation fight - AP News",
         "[Geopolitics_Iran_US] Iran-allied Militia Warns Residents Near U.S. Embassy in Iraq to Evacuate - The New York Times",
-        "[Geopolitics_Iran_US] Iran Threatens US AI Centers in the Middle East if War Resumes: What Was Said - Around Prague",
         "[Geopolitics_Iran_US] Iran Update, December 24, 2026 - Institute for the Study of War",
-        "[World] Hezbollah's top military commander killed in Israeli air strike",
+        "[Geopolitics_Iran_US] Iran Threatens US AI Centers in the Middle East if War Resumes: What Was Said - Around Prague",
+        "[Geopolitics_Iran_US] 2026 Iran war | Oil, Explained, United States, Israel, Strait of Hormuz, Map, & Conflict - Britannica",
+        "[World] Funeral procession taking place for Hezbollah commander killed in Israeli strike",
         "[World] Scores injured as pro-Netanyahu protesters clash with Israeli police",
         "[World] US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
-        "[World] Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
+        "[World] Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
         "[CNBC_Economy] From a KOSPI boom to K-pop AI: How the technology reshaped South Korea in 2026",
         "[CNBC_Economy] Core inflation accelerated to a three-year high, Fed\u2019s preferred measure shows",
         "[CNBC_Economy] Japan\u2019s megabanks are betting billions on India\u2019s credit boom",
         "[CNBC_Economy] China's record-low bond yields are stoking worries of a Japan-style stagnation"
       ],
-      "news_sentiment": -0.333,
+      "news_sentiment": -1.0,
       "notes": [
         "US10Y 5.03% (+0.06pp 5d)",
         "Dollar +0.0% 5d",
@@ -67,18 +67,18 @@
         "VIX 14.8",
         "Nasdaq +3.1% 5d",
         "Fear&Greed 16",
-        "News: Geopolitics+: ceasefire, Macro-: rate hike"
+        "News: Geopolitics-: strait of hormuz, Macro-: rate hike"
       ],
       "risk": 0,
       "story": [
         "US tech stocks rising",
         "extreme retail fear (contrarian whale accumulation zone)",
-        "geopolitical de-escalation / talks progress",
+        "geopolitical tension elevated (US/Iran/conflict headlines)",
         "inflation/Fed headlines hawkish (CPI/PPI/rates pressure)"
       ],
       "total": 1
     },
-    "fetched_utc": "2026-12-27T12:05:46.285161+00:00",
+    "fetched_utc": "2026-12-27T13:05:42.179288+00:00",
     "ok": true
   },
   "paused_until": "2026-12-26T10:05:34.758922+00:00"
