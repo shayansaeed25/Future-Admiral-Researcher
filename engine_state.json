@@ -34,7 +34,6 @@
       "blackout_reason": "",
       "catalysts": [
         "Geopolitics+: ceasefire",
-        "Geopolitics+: ceasefire",
         "Macro-: rate hike",
         "Macro-: rate hike"
       ],
@@ -50,7 +49,7 @@
         "[Geopolitics_Iran_US] While Fighting the U.S. Abroad, Iran Wages a Relentless War on Dissent at Home - WSJ",
         "[Geopolitics_Iran_US] Iran-allied Militia Warns Residents Near U.S. Embassy in Iraq to Evacuate - The New York Times",
         "[Geopolitics_Iran_US] Troops say morale has reached new lows in Middle East under Trump and Hegseth - The Independent",
-        "[Geopolitics_Iran_US] Araghchi says Iran not engaging in any 'serious' ceasefire talks with US - Middle East Eye",
+        "[Geopolitics_Iran_US] Iran Update, December 24, 2026 - Institute for the Study of War",
         "[World] Hezbollah's top military commander targeted in air strike, Israel says",
         "[World] Scores injured as Pro-Netanyahu protesters clash with Israeli police",
         "[World] Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
@@ -60,26 +59,26 @@
         "[CNBC_Economy] Japan\u2019s megabanks are betting billions on India\u2019s credit boom",
         "[CNBC_Economy] China's record-low bond yields are stoking worries of a Japan-style stagnation"
       ],
-      "news_sentiment": 0.0,
+      "news_sentiment": -0.333,
       "notes": [
         "US10Y 5.03% (+0.06pp 5d)",
         "Dollar +0.0% 5d",
-        "Oil $81 (-3% 20d)",
+        "Oil $81 (-4% 20d)",
         "VIX 14.8",
         "Nasdaq +3.1% 5d",
         "Fear&Greed 16",
-        "News: Geopolitics+: ceasefire, Geopolitics+: ceasefire"
+        "News: Geopolitics+: ceasefire, Macro-: rate hike"
       ],
-      "risk": 1,
+      "risk": 0,
       "story": [
         "US tech stocks rising",
         "extreme retail fear (contrarian whale accumulation zone)",
         "geopolitical de-escalation / talks progress",
         "inflation/Fed headlines hawkish (CPI/PPI/rates pressure)"
       ],
-      "total": 2
+      "total": 1
     },
-    "fetched_utc": "2026-12-27T04:05:38.725265+00:00",
+    "fetched_utc": "2026-12-27T05:05:37.498649+00:00",
     "ok": true
   },
   "paused_until": "2026-12-26T10:05:34.758922+00:00"
