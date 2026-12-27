@@ -34,7 +34,6 @@
       "blackout_reason": "",
       "catalysts": [
         "Geopolitics+: ceasefire",
-        "Macro-: rate hike",
         "Macro-: rate hike"
       ],
       "errors": [
@@ -42,24 +41,24 @@
       ],
       "fear_greed": 16,
       "headlines": [
-        "[Macro_CPI_PPI] Fed holds interest rates steady as inflation hits 3-year high - ABC News - Breaking News, Latest News and Videos",
         "[Macro_CPI_PPI] Sticky US inflation keeps Fed on track for 2027 rate hikes - Reuters",
-        "[Macro_CPI_PPI] Sticky US inflation keeps Fed on track for 2027 rate hikes - Yahoo Finance",
+        "[Macro_CPI_PPI] Fed holds interest rates steady as inflation hits 3-year high - ABC News - Breaking News, Latest News and Videos",
         "[Macro_CPI_PPI] Federal Reserve minutes dominate a holiday-shortened week, providing insight into inflation fight - AP News",
+        "[Macro_CPI_PPI] US Federal Reserve raises interest rates in final meeting of the year - Al Jazeera",
         "[Geopolitics_Iran_US] US commanders kept in dark ahead of Donald Trump, Netanyahu\u2019s Iran war - The Jerusalem Post",
-        "[Geopolitics_Iran_US] A secret Air Force study identified a series of planning, targeting and communications failures in the initial stages of the Iran war that the report concluded would leave the U.S. at risk in future conflicts. https://nyti.ms/49D0GVp - Facebook",
+        "[Geopolitics_Iran_US] Iran prioritises military spending as war squeezes finances - Reuters",
         "[Geopolitics_Iran_US] Shafaq News..Iran\u2019s Araghchi: No serious ceasefire talks with US - \u0634\u0641\u0642 \u0646\u064a\u0648\u0632",
         "[Geopolitics_Iran_US] Iran Update, December 24, 2026 - Institute for the Study of War",
-        "[World] Funeral taking place for Hezbollah commander killed in Israeli strike",
+        "[World] Funeral held for Hezbollah commander killed in Israeli strike",
         "[World] US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
-        "[World] Scores injured as pro-Netanyahu protesters clash with Israeli police",
         "[World] El Ni\u00f1o-linked heatwave in Bolivia kills 13, president says",
+        "[World] Record Himalayan snow and rain raises threat of avalanches and landslides",
         "[CNBC_Economy] From a KOSPI boom to K-pop AI: How the technology reshaped South Korea in 2026",
         "[CNBC_Economy] Core inflation accelerated to a three-year high, Fed\u2019s preferred measure shows",
         "[CNBC_Economy] Japan\u2019s megabanks are betting billions on India\u2019s credit boom",
         "[CNBC_Economy] China's record-low bond yields are stoking worries of a Japan-style stagnation"
       ],
-      "news_sentiment": -0.333,
+      "news_sentiment": 0.0,
       "notes": [
         "US10Y 5.03% (+0.06pp 5d)",
         "Dollar +0.0% 5d",
@@ -69,16 +68,16 @@
         "Fear&Greed 16",
         "News: Geopolitics+: ceasefire, Macro-: rate hike"
       ],
-      "risk": 0,
+      "risk": 1,
       "story": [
         "US tech stocks rising",
         "extreme retail fear (contrarian whale accumulation zone)",
         "geopolitical de-escalation / talks progress",
         "inflation/Fed headlines hawkish (CPI/PPI/rates pressure)"
       ],
-      "total": 1
+      "total": 2
     },
-    "fetched_utc": "2026-12-27T16:58:00.157156+00:00",
+    "fetched_utc": "2026-12-27T18:05:39.249074+00:00",
     "ok": true
   },
   "paused_until": "2026-12-26T10:05:34.758922+00:00"
