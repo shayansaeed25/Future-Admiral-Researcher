@@ -41,8 +41,8 @@
       ],
       "fear_greed": 16,
       "headlines": [
+        "[Macro_CPI_PPI] Federal Reserve raises interest rates for the 1st time since 2023 - ABC News - Breaking News, Latest News and Videos",
         "[Macro_CPI_PPI] Sticky US inflation keeps Fed on track for 2027 rate hikes - Reuters",
-        "[Macro_CPI_PPI] Fed holds interest rates steady as inflation hits 3-year high - ABC News - Breaking News, Latest News and Videos",
         "[Macro_CPI_PPI] Federal Reserve minutes dominate a holiday-shortened week, providing insight into inflation fight - AP News",
         "[Macro_CPI_PPI] US Federal Reserve raises interest rates in final meeting of the year - Al Jazeera",
         "[Geopolitics_Iran_US] US commanders kept in dark ahead of Donald Trump, Netanyahu\u2019s Iran war - The Jerusalem Post",
@@ -77,7 +77,7 @@
       ],
       "total": 2
     },
-    "fetched_utc": "2026-12-27T18:05:39.249074+00:00",
+    "fetched_utc": "2026-12-27T19:05:38.192139+00:00",
     "ok": true
   },
   "paused_until": "2026-12-26T10:05:34.758922+00:00"
