@@ -31,7 +31,10 @@
     "data": {
       "blackout": false,
       "blackout_reason": "",
-      "catalysts": [],
+      "catalysts": [
+        "Geopolitics+: sanctions lifted",
+        "Geopolitics+: diplomacy"
+      ],
       "errors": [
         "FREDcsv T10YIE: ReadTimeout HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed "
       ],
@@ -41,10 +44,10 @@
         "[Macro_CPI_PPI] Trump says US Federal Reserve more \u2018dangerous\u2019 enemy than China or Russia - Al Jazeera",
         "[Macro_CPI_PPI] Federal Reserve raises rates again, with 2 more hikes expected in 2027 - ABC News - Breaking News, Latest News and Videos",
         "[Macro_CPI_PPI] Trump calls Federal Reserve the US\u2019 \u2018biggest and most dangerous enemy\u2019 - Anadolu Ajans\u0131",
+        "[Geopolitics_Iran_US] Iran says no talks with US unless sanctions lifted, naval blockade ended - Reuters",
+        "[Geopolitics_Iran_US] Oil falls as U.S. push for direct talks with Iran reduces Middle East tensions - CNBC",
         "[Geopolitics_Iran_US] J.D. Vance, Scott Bessent sent Iran fresh proposal for talks \"within days,\" reports say, but Tehran hasn't responded - CBS News",
-        "[Geopolitics_Iran_US] US asked Iran for direct talks, says senior Iranian official - Reuters",
-        "[Geopolitics_Iran_US] Iran prioritizes military spending as war with US strains finances - The Jerusalem Post",
-        "[Geopolitics_Iran_US] Trump's secret letter to Iran: Tehran rejects offer of direct talks to avert renewed war - www.thenationalnews.com",
+        "[Geopolitics_Iran_US] US push for diplomacy goes unanswered amid Iran\u2019s taboo on direct talks - Iran International",
         "[World] Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
         "[World] Trump says he will not sign bill that puts tight limits on AI chip exports",
         "[World] Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
@@ -54,23 +57,25 @@
         "[CNBC_Economy] Japan\u2019s megabanks are betting billions on India\u2019s credit boom",
         "[CNBC_Economy] China's record-low bond yields are stoking worries of a Japan-style stagnation"
       ],
-      "news_sentiment": 0.0,
+      "news_sentiment": 0.96,
       "notes": [
         "US10Y 5.03% (+0.06pp 5d)",
         "Dollar +0.1% 5d",
-        "Oil $81 (-2% 20d)",
+        "Oil $81 (-3% 20d)",
         "VIX 17.2",
         "Nasdaq +3.1% 5d",
-        "Fear&Greed 13"
+        "Fear&Greed 13",
+        "News: Geopolitics+: sanctions lifted, Geopolitics+: diplomacy"
       ],
-      "risk": 0,
+      "risk": 1,
       "story": [
         "US tech stocks rising",
-        "extreme retail fear (contrarian whale accumulation zone)"
+        "extreme retail fear (contrarian whale accumulation zone)",
+        "geopolitical de-escalation / talks progress"
       ],
-      "total": 1
+      "total": 2
     },
-    "fetched_utc": "2026-12-28T12:05:40.281750+00:00",
+    "fetched_utc": "2026-12-28T13:05:36.444312+00:00",
     "ok": true
   },
   "paused_until": "2026-12-26T10:05:34.758922+00:00"
