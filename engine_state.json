@@ -31,9 +31,7 @@
     "data": {
       "blackout": false,
       "blackout_reason": "",
-      "catalysts": [
-        "Macro-: rate hike"
-      ],
+      "catalysts": [],
       "errors": [
         "FREDcsv T10YIE: ReadTimeout HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed "
       ],
@@ -41,12 +39,12 @@
       "headlines": [
         "[Macro_CPI_PPI] Trump calls Federal Reserve the US\u2019 \u2018biggest and most dangerous enemy\u2019 - Anadolu Ajans\u0131",
         "[Macro_CPI_PPI] Federal Reserve raises interest rates for the 1st time since 2023 - ABC News - Breaking News, Latest News and Videos",
-        "[Macro_CPI_PPI] Sticky US inflation keeps Fed on track for 2027 rate hikes - Reuters",
         "[Macro_CPI_PPI] Trump Calls Federal Reserve America\u2019s \u2018Most Dangerous Enemy\u2019 - Newsweek",
+        "[Macro_CPI_PPI] Wall St Week Ahead Investors eye Fed minutes to close out volatile US stocks year - Reuters",
         "[Geopolitics_Iran_US] Secret study finds major planning, communications failures left US unprepared for Iran war: Report - Anadolu Ajans\u0131",
         "[Geopolitics_Iran_US] Secret Air Force study found Iran war exposed US military vulnerabilities against China: Report - The Hill",
-        "[Geopolitics_Iran_US] US commanders kept in dark ahead of Donald Trump, Netanyahu\u2019s Iran war - The Jerusalem Post",
         "[Geopolitics_Iran_US] Iran prioritises military spending as war squeezes finances - Reuters",
+        "[Geopolitics_Iran_US] US commanders kept in dark ahead of Donald Trump, Netanyahu\u2019s Iran war - The Jerusalem Post",
         "[World] Funeral held for Hezbollah commander killed in Israeli strike",
         "[World] Serbia's student-led movement declares victory in presidential election",
         "[World] US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
@@ -56,25 +54,23 @@
         "[CNBC_Economy] Japan\u2019s megabanks are betting billions on India\u2019s credit boom",
         "[CNBC_Economy] China's record-low bond yields are stoking worries of a Japan-style stagnation"
       ],
-      "news_sentiment": -0.48,
+      "news_sentiment": 0.0,
       "notes": [
         "US10Y 5.03% (+0.06pp 5d)",
-        "Dollar -0.2% 5d",
-        "Oil $80 (-4% 20d)",
+        "Dollar -0.1% 5d",
+        "Oil $80 (-3% 20d)",
         "VIX 14.8",
         "Nasdaq +3.1% 5d",
-        "Fear&Greed 13",
-        "News: Macro-: rate hike"
+        "Fear&Greed 13"
       ],
-      "risk": 0,
+      "risk": 1,
       "story": [
         "US tech stocks rising",
-        "extreme retail fear (contrarian whale accumulation zone)",
-        "inflation/Fed headlines hawkish (CPI/PPI/rates pressure)"
+        "extreme retail fear (contrarian whale accumulation zone)"
       ],
-      "total": 1
+      "total": 2
     },
-    "fetched_utc": "2026-12-28T01:05:36.224420+00:00",
+    "fetched_utc": "2026-12-28T01:40:33.948777+00:00",
     "ok": true
   },
   "paused_until": "2026-12-26T10:05:34.758922+00:00"
