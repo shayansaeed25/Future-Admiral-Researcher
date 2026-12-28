@@ -41,10 +41,10 @@
         "[Macro_CPI_PPI] Trump says US Federal Reserve more \u2018dangerous\u2019 enemy than China or Russia - Al Jazeera",
         "[Macro_CPI_PPI] Federal Reserve raises rates again, with 2 more hikes expected in 2027 - ABC News - Breaking News, Latest News and Videos",
         "[Macro_CPI_PPI] Trump calls Federal Reserve the US\u2019 \u2018biggest and most dangerous enemy\u2019 - Anadolu Ajans\u0131",
-        "[Geopolitics_Iran_US] Iran rejects direct talks with Washington, confirms US proposed meeting - The Times of Israel",
+        "[Geopolitics_Iran_US] J.D. Vance, Scott Bessent sent Iran fresh proposal for talks \"within days,\" reports say, but Tehran hasn't responded - CBS News",
         "[Geopolitics_Iran_US] US asked Iran for direct talks, says senior Iranian official - Reuters",
-        "[Geopolitics_Iran_US] Vance's message to Iran: Direct talks needed \u2018within days\u2019 to avoid escalation - Ynetnews",
-        "[Geopolitics_Iran_US] Trump's secret letter to Iran: Tehran rejects offer of direct talks to avert renewed war - www.thenationalnews.com",
+        "[Geopolitics_Iran_US] Iran rejects direct talks with Washington, confirms US proposed meeting - The Times of Israel",
+        "[Geopolitics_Iran_US] Iran says received \u2018message\u2019 from US regarding direct negotiations - Arab News",
         "[World] Trump says he will not sign bill that puts tight limits on AI chip exports",
         "[World] Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
         "[World] Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
@@ -59,7 +59,7 @@
         "US10Y 5.03% (+0.06pp 5d)",
         "Dollar +0.1% 5d",
         "Oil $81 (-2% 20d)",
-        "VIX 17.0",
+        "VIX 17.1",
         "Nasdaq +3.1% 5d",
         "Fear&Greed 13"
       ],
@@ -70,7 +70,7 @@
       ],
       "total": 1
     },
-    "fetched_utc": "2026-12-28T09:05:34.617838+00:00",
+    "fetched_utc": "2026-12-28T09:42:15.912641+00:00",
     "ok": true
   },
   "paused_until": "2026-12-26T10:05:34.758922+00:00"
