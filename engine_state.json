@@ -2,7 +2,7 @@
   "cooldown": {
     "BTC-USDT": "2026-12-28T03:05:39.371056+00:00"
   },
-  "last_briefing_slot": "2026-12-28-2",
+  "last_briefing_slot": "2026-12-28-3",
   "last_feed_alert_utc": "",
   "last_heartbeat_date": "2026-12-28",
   "last_signal_candle_ts": {
@@ -43,12 +43,12 @@
         "[Macro_CPI_PPI] Trump calls Federal Reserve the US\u2019 \u2018biggest and most dangerous enemy\u2019 - Anadolu Ajans\u0131",
         "[Geopolitics_Iran_US] J.D. Vance, Scott Bessent sent Iran fresh proposal for talks \"within days,\" reports say, but Tehran hasn't responded - CBS News",
         "[Geopolitics_Iran_US] US asked Iran for direct talks, says senior Iranian official - Reuters",
-        "[Geopolitics_Iran_US] Iran rejects direct talks with Washington, confirms US proposed meeting - The Times of Israel",
-        "[Geopolitics_Iran_US] Iran says received \u2018message\u2019 from US regarding direct negotiations - Arab News",
+        "[Geopolitics_Iran_US] Iran prioritizes military spending as war with US strains finances - The Jerusalem Post",
+        "[Geopolitics_Iran_US] Trump's secret letter to Iran: Tehran rejects offer of direct talks to avert renewed war - www.thenationalnews.com",
+        "[World] Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
         "[World] Trump says he will not sign bill that puts tight limits on AI chip exports",
         "[World] Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
         "[World] Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
-        "[World] Serbia's student-led movement declares victory in presidential election",
         "[CNBC_Economy] From a Kospi boom to K-pop AI: How the technology reshaped South Korea in 2026",
         "[CNBC_Economy] Core inflation accelerated to a three-year high, Fed\u2019s preferred measure shows",
         "[CNBC_Economy] Japan\u2019s megabanks are betting billions on India\u2019s credit boom",
@@ -57,9 +57,9 @@
       "news_sentiment": 0.0,
       "notes": [
         "US10Y 5.03% (+0.06pp 5d)",
-        "Dollar +0.0% 5d",
+        "Dollar +0.1% 5d",
         "Oil $81 (-2% 20d)",
-        "VIX 17.1",
+        "VIX 17.2",
         "Nasdaq +3.1% 5d",
         "Fear&Greed 13"
       ],
@@ -70,7 +70,7 @@
       ],
       "total": 1
     },
-    "fetched_utc": "2026-12-28T11:05:35.256487+00:00",
+    "fetched_utc": "2026-12-28T12:05:40.281750+00:00",
     "ok": true
   },
   "paused_until": "2026-12-26T10:05:34.758922+00:00"
