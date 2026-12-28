@@ -39,14 +39,14 @@
       ],
       "fear_greed": 13,
       "headlines": [
+        "[Macro_CPI_PPI] Trump calls Federal Reserve the US\u2019 \u2018biggest and most dangerous enemy\u2019 - Anadolu Ajans\u0131",
         "[Macro_CPI_PPI] Federal Reserve raises interest rates for the 1st time since 2023 - ABC News - Breaking News, Latest News and Videos",
         "[Macro_CPI_PPI] Sticky US inflation keeps Fed on track for 2027 rate hikes - Reuters",
         "[Macro_CPI_PPI] Trump Calls Federal Reserve America\u2019s \u2018Most Dangerous Enemy\u2019 - Newsweek",
-        "[Macro_CPI_PPI] Federal Reserve minutes dominate a holiday-shortened week, providing insight into inflation fight - AP News",
-        "[Geopolitics_Iran_US] US asked Iran for direct talks, says senior Iranian official - Reuters",
-        "[Geopolitics_Iran_US] Live - Iran received US request for direct talks but left it unanswered, IRGC media says - Iran International",
-        "[Geopolitics_Iran_US] US sent secret letter to Iran proposing direct talks within days to avert war; Tehran ignored it \u2013 reports - The Times of Israel",
-        "[Geopolitics_Iran_US] Iran prioritizes military spending as war with US strains finances - The Jerusalem Post",
+        "[Geopolitics_Iran_US] Secret study finds major planning, communications failures left US unprepared for Iran war: Report - Anadolu Ajans\u0131",
+        "[Geopolitics_Iran_US] Secret Air Force study found Iran war exposed US military vulnerabilities against China: Report - The Hill",
+        "[Geopolitics_Iran_US] US commanders kept in dark ahead of Donald Trump, Netanyahu\u2019s Iran war - The Jerusalem Post",
+        "[Geopolitics_Iran_US] Iran prioritises military spending as war squeezes finances - Reuters",
         "[World] Funeral held for Hezbollah commander killed in Israeli strike",
         "[World] Serbia's student-led movement declares victory in presidential election",
         "[World] US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
@@ -59,8 +59,8 @@
       "news_sentiment": -0.48,
       "notes": [
         "US10Y 5.03% (+0.06pp 5d)",
-        "Dollar -0.1% 5d",
-        "Oil $80 (-3% 20d)",
+        "Dollar -0.2% 5d",
+        "Oil $80 (-4% 20d)",
         "VIX 14.8",
         "Nasdaq +3.1% 5d",
         "Fear&Greed 13",
@@ -74,7 +74,7 @@
       ],
       "total": 1
     },
-    "fetched_utc": "2026-12-28T00:05:36.540430+00:00",
+    "fetched_utc": "2026-12-28T01:05:36.224420+00:00",
     "ok": true
   },
   "paused_until": "2026-12-26T10:05:34.758922+00:00"
