@@ -2,9 +2,9 @@
   "cooldown": {
     "BTC-USDT": "2026-12-28T03:05:39.371056+00:00"
   },
-  "last_briefing_slot": "2026-12-28-0",
+  "last_briefing_slot": "2026-12-28-1",
   "last_feed_alert_utc": "",
-  "last_heartbeat_date": "2026-12-27",
+  "last_heartbeat_date": "2026-12-28",
   "last_signal_candle_ts": {
     "ADA-USDT": 1796036400000,
     "APT-USDT": 1794988800000,
@@ -38,18 +38,18 @@
       "fear_greed": 13,
       "headlines": [
         "[Macro_CPI_PPI] The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates - CNBC",
+        "[Macro_CPI_PPI] Trump says US Federal Reserve more \u2018dangerous\u2019 enemy than China or Russia - Al Jazeera",
+        "[Macro_CPI_PPI] Federal Reserve raises rates again, with 2 more hikes expected in 2027 - ABC News - Breaking News, Latest News and Videos",
         "[Macro_CPI_PPI] Trump calls Federal Reserve the US\u2019 \u2018biggest and most dangerous enemy\u2019 - Anadolu Ajans\u0131",
-        "[Macro_CPI_PPI] Federal Reserve raises interest rates for the 1st time since 2023 - ABC News - Breaking News, Latest News and Videos",
-        "[Macro_CPI_PPI] Trump Calls Federal Reserve America\u2019s \u2018Most Dangerous Enemy\u2019 - Newsweek",
-        "[Geopolitics_Iran_US] Secret Air Force study found Iran war exposed US military vulnerabilities against China: Report - The Hill",
-        "[Geopolitics_Iran_US] Secret study finds major planning, communications failures left US unprepared for Iran war: Report - Anadolu Ajans\u0131",
         "[Geopolitics_Iran_US] US asked Iran for direct talks, says senior Iranian official - Reuters",
-        "[Geopolitics_Iran_US] Vance and Bessent Sent Letter to Iran\u2019s Leaders Seeking Direct Talks - The New York Times",
+        "[Geopolitics_Iran_US] Live - Trump warns Iran over nuclear program, US offer of direct talks still unanswered - Iran International",
+        "[Geopolitics_Iran_US] Iran vows to destroy US artificial intelligence infrastructure if war resumes - Fox News",
+        "[Geopolitics_Iran_US] US-Iran War Live Updates: Oil falls as US push for direct talks with Tehran reduces Middle East tensions - The Indian Express",
         "[World] Trump says he will not sign bill that puts tight limits on AI chip exports",
         "[World] Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
         "[World] Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
         "[World] Serbia's student-led movement declares victory in presidential election",
-        "[CNBC_Economy] From a KOSPI boom to K-pop AI: How the technology reshaped South Korea in 2026",
+        "[CNBC_Economy] From a Kospi boom to K-pop AI: How the technology reshaped South Korea in 2026",
         "[CNBC_Economy] Core inflation accelerated to a three-year high, Fed\u2019s preferred measure shows",
         "[CNBC_Economy] Japan\u2019s megabanks are betting billions on India\u2019s credit boom",
         "[CNBC_Economy] China's record-low bond yields are stoking worries of a Japan-style stagnation"
@@ -57,7 +57,7 @@
       "news_sentiment": 0.0,
       "notes": [
         "US10Y 5.03% (+0.06pp 5d)",
-        "Dollar -0.0% 5d",
+        "Dollar +0.0% 5d",
         "Oil $81 (-2% 20d)",
         "VIX 14.8",
         "Nasdaq +3.1% 5d",
@@ -70,7 +70,7 @@
       ],
       "total": 2
     },
-    "fetched_utc": "2026-12-28T03:05:36.331951+00:00",
+    "fetched_utc": "2026-12-28T04:05:36.662343+00:00",
     "ok": true
   },
   "paused_until": "2026-12-26T10:05:34.758922+00:00"
