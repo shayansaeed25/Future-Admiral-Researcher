@@ -42,9 +42,9 @@
         "[Macro_CPI_PPI] Federal Reserve raises rates again, with 2 more hikes expected in 2027 - ABC News - Breaking News, Latest News and Videos",
         "[Macro_CPI_PPI] Trump calls Federal Reserve the US\u2019 \u2018biggest and most dangerous enemy\u2019 - Anadolu Ajans\u0131",
         "[Geopolitics_Iran_US] US asked Iran for direct talks, says senior Iranian official - Reuters",
-        "[Geopolitics_Iran_US] US Air Force Was Unprepared for Iran War, Secret RAND Study Found: Report - The Defense Post",
-        "[Geopolitics_Iran_US] Secret Air Force study found Iran war exposed US military vulnerabilities against China: Report - The Hill",
-        "[Geopolitics_Iran_US] Secret study finds major planning, communications failures left US unprepared for Iran war: Report - Anadolu Ajans\u0131",
+        "[Geopolitics_Iran_US] Oil falls as U.S. push for direct talks with Iran reduces Middle East tensions - CNBC",
+        "[Geopolitics_Iran_US] Iran vows to destroy US artificial intelligence infrastructure if war resumes - Fox News",
+        "[Geopolitics_Iran_US] Vance's message to Iran: Direct talks needed \u2018within days\u2019 to avoid escalation - Ynetnews",
         "[World] Trump says he will not sign bill that puts tight limits on AI chip exports",
         "[World] Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
         "[World] Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
@@ -57,7 +57,7 @@
       "news_sentiment": 0.0,
       "notes": [
         "US10Y 5.03% (+0.06pp 5d)",
-        "Dollar +0.1% 5d",
+        "Dollar -0.0% 5d",
         "Oil $81 (-2% 20d)",
         "VIX 14.8",
         "Nasdaq +3.1% 5d",
@@ -70,7 +70,7 @@
       ],
       "total": 2
     },
-    "fetched_utc": "2026-12-28T06:05:35.905415+00:00",
+    "fetched_utc": "2026-12-28T07:05:34.966414+00:00",
     "ok": true
   },
   "paused_until": "2026-12-26T10:05:34.758922+00:00"
