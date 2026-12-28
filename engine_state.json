@@ -61,21 +61,20 @@
       "notes": [
         "US10Y 5.02% (+0.04pp 5d)",
         "Dollar +0.1% 5d",
-        "Oil $81 (-2% 20d)",
-        "VIX 17.0",
-        "Nasdaq +3.1% 5d",
+        "Oil $80 (-3% 20d)",
+        "VIX 16.8",
+        "Nasdaq +0.3% 5d",
         "Fear&Greed 13",
         "News: Geopolitics+: sanctions lifted, Geopolitics+: diplomacy"
       ],
-      "risk": 1,
+      "risk": 0,
       "story": [
-        "US tech stocks rising",
         "extreme retail fear (contrarian whale accumulation zone)",
         "geopolitical de-escalation / talks progress"
       ],
-      "total": 2
+      "total": 1
     },
-    "fetched_utc": "2026-12-28T14:05:55.541311+00:00",
+    "fetched_utc": "2026-12-28T15:05:35.580603+00:00",
     "ok": true
   },
   "paused_until": "2026-12-26T10:05:34.758922+00:00"
