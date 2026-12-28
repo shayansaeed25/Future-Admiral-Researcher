@@ -39,12 +39,12 @@
       "headlines": [
         "[Macro_CPI_PPI] The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates - CNBC",
         "[Macro_CPI_PPI] Trump says US Federal Reserve more \u2018dangerous\u2019 enemy than China or Russia - Al Jazeera",
-        "[Macro_CPI_PPI] Federal Reserve raises rates again, with 2 more hikes expected in 2027 - ABC News - Breaking News, Latest News and Videos",
         "[Macro_CPI_PPI] Trump calls Federal Reserve the US\u2019 \u2018biggest and most dangerous enemy\u2019 - Anadolu Ajans\u0131",
+        "[Macro_CPI_PPI] Federal Reserve raises rates again, with 2 more hikes expected in 2027 - ABC News - Breaking News, Latest News and Videos",
         "[Geopolitics_Iran_US] US asked Iran for direct talks, says senior Iranian official - Reuters",
         "[Geopolitics_Iran_US] Live - Trump warns Iran over nuclear program, US offer of direct talks still unanswered - Iran International",
         "[Geopolitics_Iran_US] Iran vows to destroy US artificial intelligence infrastructure if war resumes - Fox News",
-        "[Geopolitics_Iran_US] US-Iran War Live Updates: Oil falls as US push for direct talks with Tehran reduces Middle East tensions - The Indian Express",
+        "[Geopolitics_Iran_US] US-Iran War Live Updates: Israeli officer indicted for using classified information to bet on strikes against Iran - The Indian Express",
         "[World] Trump says he will not sign bill that puts tight limits on AI chip exports",
         "[World] Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
         "[World] Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
@@ -58,7 +58,7 @@
       "notes": [
         "US10Y 5.03% (+0.06pp 5d)",
         "Dollar +0.0% 5d",
-        "Oil $81 (-2% 20d)",
+        "Oil $81 (-3% 20d)",
         "VIX 14.8",
         "Nasdaq +3.1% 5d",
         "Fear&Greed 13"
@@ -70,7 +70,7 @@
       ],
       "total": 2
     },
-    "fetched_utc": "2026-12-28T04:05:36.662343+00:00",
+    "fetched_utc": "2026-12-28T05:05:38.082155+00:00",
     "ok": true
   },
   "paused_until": "2026-12-26T10:05:34.758922+00:00"
