@@ -31,7 +31,9 @@
     "data": {
       "blackout": false,
       "blackout_reason": "",
-      "catalysts": [],
+      "catalysts": [
+        "Geopolitics+: sanctions lifted"
+      ],
       "errors": [
         "FREDcsv T10YIE: ReadTimeout HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed "
       ],
@@ -41,7 +43,7 @@
         "[Macro_CPI_PPI] The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates - CNBC",
         "[Macro_CPI_PPI] Trump says US Federal Reserve more \u2018dangerous\u2019 enemy than China or Russia - Al Jazeera",
         "[Macro_CPI_PPI] Trump says Fed a bigger enemy to US than China, Russia - The Hill",
-        "[Geopolitics_Iran_US] Iran war live: Araghchi calls US a threat to global peace; Hormuz ships hit - Al Jazeera",
+        "[Geopolitics_Iran_US] Iran says no talks with US unless sanctions lifted, naval blockade ended - Yahoo",
         "[Geopolitics_Iran_US] Iran Update, December 28, 2026 - Institute for the Study of War",
         "[Geopolitics_Iran_US] Iran Rejects U.S. Move for Direct Negotiations Over War - WSJ",
         "[Geopolitics_Iran_US] Iran dismisses leaked US talks proposal as spin before \u2018another attack\u2019 - The Guardian",
@@ -54,22 +56,24 @@
         "[CNBC_Economy] Japan\u2019s megabanks are betting billions on India\u2019s credit boom",
         "[CNBC_Economy] China's record-low bond yields are stoking worries of a Japan-style stagnation"
       ],
-      "news_sentiment": 0.0,
+      "news_sentiment": 0.48,
       "notes": [
-        "US10Y 5.06% (+0.05pp 5d)",
+        "US10Y 5.07% (+0.06pp 5d)",
         "Dollar +0.2% 5d",
         "Oil $80 (-3% 20d)",
-        "VIX 15.8",
-        "Nasdaq +0.8% 5d",
-        "Fear&Greed 12"
+        "VIX 15.5",
+        "Nasdaq +0.2% 5d",
+        "Fear&Greed 12",
+        "News: Geopolitics+: sanctions lifted"
       ],
-      "risk": 0,
+      "risk": 1,
       "story": [
-        "extreme retail fear (contrarian whale accumulation zone)"
+        "extreme retail fear (contrarian whale accumulation zone)",
+        "geopolitical de-escalation / talks progress"
       ],
-      "total": 1
+      "total": 2
     },
-    "fetched_utc": "2026-12-29T14:05:43.567027+00:00",
+    "fetched_utc": "2026-12-29T15:05:36.734435+00:00",
     "ok": true
   },
   "paused_until": "2026-12-26T10:05:34.758922+00:00"
