@@ -32,8 +32,7 @@
       "blackout": false,
       "blackout_reason": "",
       "catalysts": [
-        "Geopolitics+: sanctions lifted",
-        "Geopolitics+: diplomacy"
+        "Geopolitics+: sanctions lifted"
       ],
       "errors": [
         "FREDcsv T10YIE: ReadTimeout HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed "
@@ -43,11 +42,11 @@
         "[Macro_CPI_PPI] Trump says Federal Reserve is the 'biggest and most dangerous enemy' of the US - ABC News - Breaking News, Latest News and Videos",
         "[Macro_CPI_PPI] The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates - CNBC",
         "[Macro_CPI_PPI] Trump says Fed a bigger enemy to US than China, Russia - The Hill",
-        "[Macro_CPI_PPI] Trump calls Federal Reserve the US's 'biggest, most dangerous enemy' - Yahoo Finance",
+        "[Macro_CPI_PPI] Trump says US Federal Reserve more \u2018dangerous\u2019 enemy than China or Russia - Al Jazeera",
+        "[Geopolitics_Iran_US] Iran Update, December 28, 2026 - Institute for the Study of War",
         "[Geopolitics_Iran_US] Iran says no talks with US unless sanctions lifted, naval blockade ended - Reuters",
-        "[Geopolitics_Iran_US] J.D. Vance, Scott Bessent sent Iran fresh proposal for talks \"within days,\" reports say, but Tehran hasn't responded - CBS News",
-        "[Geopolitics_Iran_US] Iran says received \u2018message\u2019 from US on direct talks - Al Arabiya English",
-        "[Geopolitics_Iran_US] US push for diplomacy goes unanswered amid Iran\u2019s taboo on direct talks - Iran International",
+        "[Geopolitics_Iran_US] Iran dismisses leaked US talks proposal as spin before \u2018another attack\u2019 - The Guardian",
+        "[Geopolitics_Iran_US] Iran Rejects U.S. Move for Direct Negotiations Over War - WSJ",
         "[World] Hasina's foiled homecoming tests India's gamble on Bangladesh",
         "[World] Trump says he will not sign bill that puts tight limits on AI chip exports",
         "[World] Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
@@ -57,15 +56,15 @@
         "[CNBC_Economy] Japan\u2019s megabanks are betting billions on India\u2019s credit boom",
         "[CNBC_Economy] China's record-low bond yields are stoking worries of a Japan-style stagnation"
       ],
-      "news_sentiment": 0.96,
+      "news_sentiment": 0.48,
       "notes": [
         "US10Y 5.04% (+0.06pp 5d)",
-        "Dollar +0.3% 5d",
-        "Oil $81 (-2% 20d)",
+        "Dollar +0.1% 5d",
+        "Oil $80 (-4% 20d)",
         "VIX 15.4",
         "Nasdaq +0.8% 5d",
         "Fear&Greed 12",
-        "News: Geopolitics+: sanctions lifted, Geopolitics+: diplomacy"
+        "News: Geopolitics+: sanctions lifted"
       ],
       "risk": 1,
       "story": [
@@ -74,7 +73,7 @@
       ],
       "total": 2
     },
-    "fetched_utc": "2026-12-29T04:05:37.865114+00:00",
+    "fetched_utc": "2026-12-29T05:06:12.900439+00:00",
     "ok": true
   },
   "paused_until": "2026-12-26T10:05:34.758922+00:00"
