@@ -2,7 +2,7 @@
   "cooldown": {
     "BTC-USDT": "2026-12-28T03:05:39.371056+00:00"
   },
-  "last_briefing_slot": "2026-12-29-1",
+  "last_briefing_slot": "2026-12-29-2",
   "last_feed_alert_utc": "",
   "last_heartbeat_date": "2026-12-29",
   "last_signal_candle_ts": {
@@ -39,14 +39,14 @@
       ],
       "fear_greed": 12,
       "headlines": [
-        "[Macro_CPI_PPI] Trump says Federal Reserve is the 'biggest and most dangerous enemy' of the US - ABC News - Breaking News, Latest News and Videos",
         "[Macro_CPI_PPI] The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates - CNBC",
+        "[Macro_CPI_PPI] Trump says Federal Reserve is the 'biggest and most dangerous enemy' of the US - ABC News - Breaking News, Latest News and Videos",
         "[Macro_CPI_PPI] Trump says Fed a bigger enemy to US than China, Russia - The Hill",
         "[Macro_CPI_PPI] Trump says US Federal Reserve more \u2018dangerous\u2019 enemy than China or Russia - Al Jazeera",
         "[Geopolitics_Iran_US] Iran says no talks with US unless sanctions lifted, naval blockade ended - Reuters",
-        "[Geopolitics_Iran_US] Iran dismisses leaked US talks proposal as spin before \u2018another attack\u2019 - The Guardian",
-        "[Geopolitics_Iran_US] Iran Rejects U.S. Move for Direct Negotiations Over War - WSJ",
         "[Geopolitics_Iran_US] Iran Update, December 28, 2026 - Institute for the Study of War",
+        "[Geopolitics_Iran_US] J.D. Vance, Scott Bessent sent Iran fresh proposal for talks \"within days,\" reports say, but Tehran hasn't responded - CBS News",
+        "[Geopolitics_Iran_US] Iran says received \u2018message\u2019 from US on direct talks - Al Arabiya English",
         "[World] Democrats push war powers measure after Trump's strikes on Cuba",
         "[World] Hasina's foiled homecoming tests India's gamble on Bangladesh",
         "[World] Putin admits Russian cruise missile entered Finnish airspace",
@@ -73,7 +73,7 @@
       ],
       "total": 2
     },
-    "fetched_utc": "2026-12-29T07:05:38.645934+00:00",
+    "fetched_utc": "2026-12-29T08:05:35.978231+00:00",
     "ok": true
   },
   "paused_until": "2026-12-26T10:05:34.758922+00:00"
