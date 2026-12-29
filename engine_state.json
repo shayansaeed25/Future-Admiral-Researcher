@@ -41,8 +41,8 @@
       "headlines": [
         "[Macro_CPI_PPI] Trump says Federal Reserve is the 'biggest and most dangerous enemy' of the US - ABC News - Breaking News, Latest News and Videos",
         "[Macro_CPI_PPI] The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates - CNBC",
-        "[Macro_CPI_PPI] Trump says US Federal Reserve more \u2018dangerous\u2019 enemy than China or Russia - Al Jazeera",
         "[Macro_CPI_PPI] Trump says Fed a bigger enemy to US than China, Russia - The Hill",
+        "[Macro_CPI_PPI] Trump says US Federal Reserve more \u2018dangerous\u2019 enemy than China or Russia - Al Jazeera",
         "[Geopolitics_Iran_US] Iran says no talks with US unless sanctions lifted, naval blockade ended - Reuters",
         "[Geopolitics_Iran_US] Iran dismisses leaked US talks proposal as spin before \u2018another attack\u2019 - The Guardian",
         "[Geopolitics_Iran_US] Iran Rejects U.S. Move for Direct Negotiations Over War - WSJ",
@@ -59,8 +59,8 @@
       "news_sentiment": 0.48,
       "notes": [
         "US10Y 5.04% (+0.06pp 5d)",
-        "Dollar +0.2% 5d",
-        "Oil $81 (-2% 20d)",
+        "Dollar +0.3% 5d",
+        "Oil $80 (-2% 20d)",
         "VIX 15.4",
         "Nasdaq +0.8% 5d",
         "Fear&Greed 12",
@@ -73,7 +73,7 @@
       ],
       "total": 2
     },
-    "fetched_utc": "2026-12-29T06:05:36.087676+00:00",
+    "fetched_utc": "2026-12-29T07:05:38.645934+00:00",
     "ok": true
   },
   "paused_until": "2026-12-26T10:05:34.758922+00:00"
