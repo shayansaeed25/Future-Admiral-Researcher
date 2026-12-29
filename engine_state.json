@@ -24,29 +24,23 @@
     "SUI-USDT": 1797912000000,
     "TRX-USDT": 1796731200000,
     "UNI-USDT": 1796731200000,
-    "XRP-USDT": 1797454800000
+    "XRP-USDT": 1798509600000
   },
   "loss_streak": 0,
   "macro_cache": {
     "data": {
       "blackout": false,
       "blackout_reason": "",
-      "catalysts": [
-        "Geopolitics+: diplomacy"
-      ],
+      "catalysts": [],
       "errors": [
         "FREDcsv T10YIE: ReadTimeout HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed "
       ],
       "fear_greed": 12,
       "headlines": [
-        "[Macro_CPI_PPI] Trump says Federal Reserve is the 'biggest and most dangerous enemy' of the US - ABC News - Breaking News, Latest News and Videos",
-        "[Macro_CPI_PPI] The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates - CNBC",
-        "[Macro_CPI_PPI] Trump calls Federal Reserve the US's 'biggest, most dangerous enemy' - Yahoo Finance",
-        "[Macro_CPI_PPI] Trump says Fed a bigger enemy to US than China, Russia - The Hill",
         "[Geopolitics_Iran_US] Iran Rejects U.S. Move for Direct Negotiations Over War - WSJ",
+        "[Geopolitics_Iran_US] US asked Iran for direct talks, says senior Iranian official - Reuters",
         "[Geopolitics_Iran_US] J.D. Vance, Scott Bessent sent Iran fresh proposal for talks \"within days,\" reports say, but Tehran hasn't responded - CBS News",
         "[Geopolitics_Iran_US] Iran says received \u2018message\u2019 from US on direct talks - Al Arabiya English",
-        "[Geopolitics_Iran_US] US push for diplomacy goes unanswered amid Iran\u2019s taboo on direct talks - Iran International",
         "[World] Hasina's foiled homecoming tests India's gamble on Bangladesh",
         "[World] Trump says he will not sign bill that puts tight limits on AI chip exports",
         "[World] Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
@@ -54,26 +48,28 @@
         "[CNBC_Economy] From a Kospi boom to K-pop AI: How the technology reshaped South Korea in 2026",
         "[CNBC_Economy] Core inflation accelerated to a three-year high, Fed\u2019s preferred measure shows",
         "[CNBC_Economy] Japan\u2019s megabanks are betting billions on India\u2019s credit boom",
-        "[CNBC_Economy] China's record-low bond yields are stoking worries of a Japan-style stagnation"
+        "[CNBC_Economy] China's record-low bond yields are stoking worries of a Japan-style stagnation",
+        "[Cointelegraph] Aave proposal seeks to accelerate $477M leveraged ETH unwind",
+        "[Cointelegraph] Here\u2019s what happened in crypto today",
+        "[Cointelegraph] Bitget Wallet denies breach after discovery of fake AI agent tools",
+        "[Cointelegraph] Aave approves up to $63M to settle Kelp exploit debt on Ethereum"
       ],
-      "news_sentiment": 0.48,
+      "news_sentiment": 0.0,
       "notes": [
         "US10Y 5.04% (+0.06pp 5d)",
-        "Dollar +0.2% 5d",
+        "Dollar +0.3% 5d",
         "Oil $81 (-2% 20d)",
         "VIX 15.4",
         "Nasdaq +0.8% 5d",
-        "Fear&Greed 12",
-        "News: Geopolitics+: diplomacy"
+        "Fear&Greed 12"
       ],
-      "risk": 1,
+      "risk": 0,
       "story": [
-        "extreme retail fear (contrarian whale accumulation zone)",
-        "geopolitical de-escalation / talks progress"
+        "extreme retail fear (contrarian whale accumulation zone)"
       ],
-      "total": 2
+      "total": 1
     },
-    "fetched_utc": "2026-12-29T03:05:32.307214+00:00",
+    "fetched_utc": "2026-12-29T03:38:57.215242+00:00",
     "ok": true
   },
   "paused_until": "2026-12-26T10:05:34.758922+00:00"
