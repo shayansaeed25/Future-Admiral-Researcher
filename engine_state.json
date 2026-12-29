@@ -32,6 +32,7 @@
       "blackout": false,
       "blackout_reason": "",
       "catalysts": [
+        "Geopolitics+: sanctions lifted",
         "Geopolitics-: us strike"
       ],
       "errors": [
@@ -42,8 +43,8 @@
         "[Macro_CPI_PPI] Key questions facing the Federal Reserve in 2027, from inflation to interest rates - CBS News",
         "[Macro_CPI_PPI] The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates - CNBC",
         "[Macro_CPI_PPI] Trump says Federal Reserve is the 'biggest and most dangerous enemy' of the US - ABC News - Breaking News, Latest News and Videos",
-        "[Macro_CPI_PPI] Prediction: The Fed Will Raise Interest Rates Again in 2027. Here's What History Says Investors Should Do Right Now. - Nasdaq",
-        "[Geopolitics_Iran_US] J.D. Vance, Scott Bessent sent Iran fresh proposal for talks \"within days,\" reports say, but Tehran hasn't responded - CBS News",
+        "[Macro_CPI_PPI] Trump says US Federal Reserve more \u2018dangerous\u2019 enemy than China or Russia - Al Jazeera",
+        "[Geopolitics_Iran_US] Iran says no talks with US unless sanctions lifted, naval blockade ended - Yahoo",
         "[Geopolitics_Iran_US] Iran Update, December 28, 2026 - Institute for the Study of War",
         "[Geopolitics_Iran_US] Iran Rejects U.S. Move for Direct Negotiations Over War - WSJ",
         "[Geopolitics_Iran_US] Iran dismisses leaked US talks proposal as spin before \u2018another attack\u2019 - The Guardian",
@@ -56,7 +57,7 @@
         "[CNBC_Economy] Japan\u2019s megabanks are betting billions on India\u2019s credit boom",
         "[CNBC_Economy] China's record-low bond yields are stoking worries of a Japan-style stagnation"
       ],
-      "news_sentiment": -0.52,
+      "news_sentiment": -0.04,
       "notes": [
         "US10Y 5.06% (+0.05pp 5d)",
         "Dollar +0.6% 5d",
@@ -64,16 +65,15 @@
         "VIX 15.6",
         "Nasdaq -0.3% 5d",
         "Fear&Greed 12",
-        "News: Geopolitics-: us strike"
+        "News: Geopolitics+: sanctions lifted, Geopolitics-: us strike"
       ],
       "risk": 0,
       "story": [
-        "extreme retail fear (contrarian whale accumulation zone)",
-        "geopolitical tension elevated (US/Iran/conflict headlines)"
+        "extreme retail fear (contrarian whale accumulation zone)"
       ],
-      "total": 0
+      "total": 1
     },
-    "fetched_utc": "2026-12-29T22:05:48.094428+00:00",
+    "fetched_utc": "2026-12-29T23:05:36.299137+00:00",
     "ok": true
   },
   "paused_until": "2026-12-26T10:05:34.758922+00:00"
