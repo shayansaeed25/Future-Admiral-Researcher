@@ -43,9 +43,9 @@
         "[Macro_CPI_PPI] Trump says Federal Reserve is the 'biggest and most dangerous enemy' of the US - ABC News - Breaking News, Latest News and Videos",
         "[Macro_CPI_PPI] Trump says US Federal Reserve more \u2018dangerous\u2019 enemy than China or Russia - Al Jazeera",
         "[Macro_CPI_PPI] Prediction: The Fed Will Raise Interest Rates Again in 2027. Here's What History Says Investors Should Do Right Now. - Nasdaq",
-        "[Geopolitics_Iran_US] Trump says U.S. has 'total control' of Hormuz as Iran questions Washington's commitment to talks - CNBC",
         "[Geopolitics_Iran_US] Iran war live: Araghchi calls US a threat to global peace; Hormuz ships hit - Al Jazeera",
         "[Geopolitics_Iran_US] Iran Update, December 28, 2026 - Institute for the Study of War",
+        "[Geopolitics_Iran_US] Trump says U.S. has 'total control' of Hormuz as Iran questions Washington's commitment to talks - CNBC",
         "[Geopolitics_Iran_US] Iran Rejects U.S. Move for Direct Negotiations Over War - WSJ",
         "[World] US strike on Havana in maps and images",
         "[World] Democrats push war powers measure after Trump's strikes on Cuba",
@@ -58,11 +58,11 @@
       ],
       "news_sentiment": -0.52,
       "notes": [
-        "US10Y 5.06% (+0.05pp 5d)",
-        "Dollar +0.5% 5d",
+        "US10Y 5.07% (+0.06pp 5d)",
+        "Dollar +0.6% 5d",
         "Oil $79 (-4% 20d)",
-        "VIX 15.8",
-        "Nasdaq -0.2% 5d",
+        "VIX 15.9",
+        "Nasdaq -0.4% 5d",
         "Fear&Greed 12",
         "News: Geopolitics-: us strike"
       ],
@@ -73,7 +73,7 @@
       ],
       "total": 0
     },
-    "fetched_utc": "2026-12-29T18:05:37.984863+00:00",
+    "fetched_utc": "2026-12-29T19:05:39.906634+00:00",
     "ok": true
   },
   "paused_until": "2026-12-26T10:05:34.758922+00:00"
