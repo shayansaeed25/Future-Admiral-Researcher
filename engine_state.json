@@ -31,7 +31,9 @@
     "data": {
       "blackout": false,
       "blackout_reason": "",
-      "catalysts": [],
+      "catalysts": [
+        "Geopolitics+: sanctions lifted"
+      ],
       "errors": [
         "FREDcsv T10YIE: ReadTimeout HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed "
       ],
@@ -39,8 +41,12 @@
       "headlines": [
         "[Macro_CPI_PPI] The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates - CNBC",
         "[Macro_CPI_PPI] Trump says Federal Reserve is the 'biggest and most dangerous enemy' of the US - ABC News - Breaking News, Latest News and Videos",
-        "[Macro_CPI_PPI] Trump says Fed a bigger enemy to US than China, Russia - The Hill",
         "[Macro_CPI_PPI] Trump says US Federal Reserve more \u2018dangerous\u2019 enemy than China or Russia - Al Jazeera",
+        "[Macro_CPI_PPI] Trump says Fed a bigger enemy to US than China, Russia - The Hill",
+        "[Geopolitics_Iran_US] Iran says enemies to be \u2018disappointed again\u2019; Indian sailor dies in Hormuz - Al Jazeera",
+        "[Geopolitics_Iran_US] Iran Update, December 28, 2026 - Institute for the Study of War",
+        "[Geopolitics_Iran_US] Iran Rejects U.S. Move for Direct Negotiations Over War - WSJ",
+        "[Geopolitics_Iran_US] Iran says no talks with US unless sanctions lifted, naval blockade ended - Reuters",
         "[World] Democrats push war powers measure after Trump's strikes on Cuba",
         "[World] Hasina's foiled homecoming tests India's gamble on Bangladesh",
         "[World] Putin admits Russian cruise missile entered Finnish airspace",
@@ -48,28 +54,26 @@
         "[CNBC_Economy] From a Kospi boom to K-pop AI: How the technology reshaped South Korea in 2026",
         "[CNBC_Economy] Core inflation accelerated to a three-year high, Fed\u2019s preferred measure shows",
         "[CNBC_Economy] Japan\u2019s megabanks are betting billions on India\u2019s credit boom",
-        "[CNBC_Economy] China's record-low bond yields are stoking worries of a Japan-style stagnation",
-        "[Cointelegraph] Bitcoin ETFs extend Christmas recovery with $449M in 3-day inflows",
-        "[Cointelegraph] Coinbase hacker began prepping 19 months before attack: BitOK",
-        "[Cointelegraph] Aave proposal seeks to accelerate $477M leveraged ETH unwind",
-        "[Cointelegraph] Here\u2019s what happened in crypto today"
+        "[CNBC_Economy] China's record-low bond yields are stoking worries of a Japan-style stagnation"
       ],
-      "news_sentiment": 0.0,
+      "news_sentiment": 0.48,
       "notes": [
         "US10Y 5.04% (+0.06pp 5d)",
         "Dollar +0.2% 5d",
         "Oil $81 (-2% 20d)",
-        "VIX 15.7",
+        "VIX 15.9",
         "Nasdaq +0.8% 5d",
-        "Fear&Greed 12"
+        "Fear&Greed 12",
+        "News: Geopolitics+: sanctions lifted"
       ],
-      "risk": 0,
+      "risk": 1,
       "story": [
-        "extreme retail fear (contrarian whale accumulation zone)"
+        "extreme retail fear (contrarian whale accumulation zone)",
+        "geopolitical de-escalation / talks progress"
       ],
-      "total": 1
+      "total": 2
     },
-    "fetched_utc": "2026-12-29T09:05:56.403854+00:00",
+    "fetched_utc": "2026-12-29T10:05:49.006568+00:00",
     "ok": true
   },
   "paused_until": "2026-12-26T10:05:34.758922+00:00"
