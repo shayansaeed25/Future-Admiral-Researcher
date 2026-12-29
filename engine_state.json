@@ -41,16 +41,16 @@
       "headlines": [
         "[Macro_CPI_PPI] Trump says Federal Reserve is the 'biggest and most dangerous enemy' of the US - ABC News - Breaking News, Latest News and Videos",
         "[Macro_CPI_PPI] The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates - CNBC",
-        "[Macro_CPI_PPI] Trump says Fed a bigger enemy to US than China, Russia - The Hill",
         "[Macro_CPI_PPI] Trump says US Federal Reserve more \u2018dangerous\u2019 enemy than China or Russia - Al Jazeera",
-        "[Geopolitics_Iran_US] Iran Update, December 28, 2026 - Institute for the Study of War",
+        "[Macro_CPI_PPI] Trump says Fed a bigger enemy to US than China, Russia - The Hill",
         "[Geopolitics_Iran_US] Iran says no talks with US unless sanctions lifted, naval blockade ended - Reuters",
         "[Geopolitics_Iran_US] Iran dismisses leaked US talks proposal as spin before \u2018another attack\u2019 - The Guardian",
         "[Geopolitics_Iran_US] Iran Rejects U.S. Move for Direct Negotiations Over War - WSJ",
+        "[Geopolitics_Iran_US] Iran Update, December 28, 2026 - Institute for the Study of War",
+        "[World] Democrats push war powers measure after Trump's strikes on Cuba",
         "[World] Hasina's foiled homecoming tests India's gamble on Bangladesh",
-        "[World] Trump says he will not sign bill that puts tight limits on AI chip exports",
-        "[World] Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
-        "[World] Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+        "[World] Putin admits Russian cruise missile entered Finnish airspace",
+        "[World] UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
         "[CNBC_Economy] From a Kospi boom to K-pop AI: How the technology reshaped South Korea in 2026",
         "[CNBC_Economy] Core inflation accelerated to a three-year high, Fed\u2019s preferred measure shows",
         "[CNBC_Economy] Japan\u2019s megabanks are betting billions on India\u2019s credit boom",
@@ -59,8 +59,8 @@
       "news_sentiment": 0.48,
       "notes": [
         "US10Y 5.04% (+0.06pp 5d)",
-        "Dollar +0.1% 5d",
-        "Oil $80 (-4% 20d)",
+        "Dollar +0.2% 5d",
+        "Oil $81 (-2% 20d)",
         "VIX 15.4",
         "Nasdaq +0.8% 5d",
         "Fear&Greed 12",
@@ -73,7 +73,7 @@
       ],
       "total": 2
     },
-    "fetched_utc": "2026-12-29T05:06:12.900439+00:00",
+    "fetched_utc": "2026-12-29T06:05:36.087676+00:00",
     "ok": true
   },
   "paused_until": "2026-12-26T10:05:34.758922+00:00"
