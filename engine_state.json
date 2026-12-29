@@ -2,7 +2,7 @@
   "cooldown": {
     "BTC-USDT": "2026-12-28T03:05:39.371056+00:00"
   },
-  "last_briefing_slot": "2026-12-29-2",
+  "last_briefing_slot": "2026-12-29-3",
   "last_feed_alert_utc": "",
   "last_heartbeat_date": "2026-12-29",
   "last_signal_candle_ts": {
@@ -31,7 +31,9 @@
     "data": {
       "blackout": false,
       "blackout_reason": "",
-      "catalysts": [],
+      "catalysts": [
+        "Geopolitics+: sanctions lifted"
+      ],
       "errors": [
         "FREDcsv T10YIE: ReadTimeout HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed "
       ],
@@ -41,35 +43,37 @@
         "[Macro_CPI_PPI] Trump says Federal Reserve is the 'biggest and most dangerous enemy' of the US - ABC News - Breaking News, Latest News and Videos",
         "[Macro_CPI_PPI] Trump says US Federal Reserve more \u2018dangerous\u2019 enemy than China or Russia - Al Jazeera",
         "[Macro_CPI_PPI] Trump says Fed a bigger enemy to US than China, Russia - The Hill",
-        "[Geopolitics_Iran_US] Iran war live: Araghchi calls US a threat to global peace; Hormuz ships hit - Al Jazeera",
         "[Geopolitics_Iran_US] Iran Update, December 28, 2026 - Institute for the Study of War",
         "[Geopolitics_Iran_US] Iran Rejects U.S. Move for Direct Negotiations Over War - WSJ",
+        "[Geopolitics_Iran_US] Iran says no talks with US unless sanctions lifted, naval blockade ended - Reuters",
         "[Geopolitics_Iran_US] Iran dismisses leaked US talks proposal as spin before \u2018another attack\u2019 - The Guardian",
         "[World] Democrats push war powers measure after Trump's strikes on Cuba",
         "[World] Hasina's foiled homecoming tests India's gamble on Bangladesh",
         "[World] Putin admits Russian cruise missile entered Finnish airspace",
-        "[World] Ukrainian pilot among four killed in plane crash near Nigerian airport",
+        "[World] Pope welcomes Chow Chow puppy Max to Vatican",
         "[CNBC_Economy] From a Kospi boom to K-pop AI: How the technology reshaped South Korea in 2026",
         "[CNBC_Economy] Core inflation accelerated to a three-year high, Fed\u2019s preferred measure shows",
         "[CNBC_Economy] Japan\u2019s megabanks are betting billions on India\u2019s credit boom",
         "[CNBC_Economy] China's record-low bond yields are stoking worries of a Japan-style stagnation"
       ],
-      "news_sentiment": 0.0,
+      "news_sentiment": 0.48,
       "notes": [
         "US10Y 5.04% (+0.06pp 5d)",
         "Dollar +0.2% 5d",
         "Oil $80 (-2% 20d)",
-        "VIX 15.9",
+        "VIX 16.0",
         "Nasdaq +0.8% 5d",
-        "Fear&Greed 12"
+        "Fear&Greed 12",
+        "News: Geopolitics+: sanctions lifted"
       ],
       "risk": 0,
       "story": [
-        "extreme retail fear (contrarian whale accumulation zone)"
+        "extreme retail fear (contrarian whale accumulation zone)",
+        "geopolitical de-escalation / talks progress"
       ],
       "total": 1
     },
-    "fetched_utc": "2026-12-29T11:05:35.784607+00:00",
+    "fetched_utc": "2026-12-29T12:05:38.985614+00:00",
     "ok": true
   },
   "paused_until": "2026-12-26T10:05:34.758922+00:00"
