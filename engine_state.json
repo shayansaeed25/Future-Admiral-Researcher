@@ -44,14 +44,14 @@
         "[Macro_CPI_PPI] The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates - CNBC",
         "[Macro_CPI_PPI] Trump says US Federal Reserve more \u2018dangerous\u2019 enemy than China or Russia - Al Jazeera",
         "[Macro_CPI_PPI] Trump says Federal Reserve is the 'biggest and most dangerous enemy' of the US - ABC News - Breaking News, Latest News and Videos",
-        "[Geopolitics_Iran_US] J.D. Vance, Scott Bessent sent Iran fresh proposal for talks \"within days,\" reports say, but Tehran hasn't responded - CBS News",
+        "[Geopolitics_Iran_US] Iran says no talks with US unless sanctions lifted, naval blockade ended - Yahoo",
         "[Geopolitics_Iran_US] Iran Update, December 28, 2026 - Institute for the Study of War",
         "[Geopolitics_Iran_US] Iran Rejects U.S. Move for Direct Negotiations Over War - WSJ",
-        "[Geopolitics_Iran_US] Iran says no talks with US unless sanctions lifted, naval blockade ended - Reuters",
+        "[Geopolitics_Iran_US] Iran dismisses leaked US talks proposal as spin before \u2018another attack\u2019 - The Guardian",
         "[World] US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
         "[World] Cubans tell of anxiety and fears over what could follow US strikes",
+        "[World] Google says cutting-edge AI code stolen in Christmas hack",
         "[World] Democrats push war powers measure after Trump's strikes on Cuba",
-        "[World] One dead and five injured after California Sikh temple shooting",
         "[CNBC_Economy] From a Kospi boom to K-pop AI: How the technology reshaped South Korea in 2026",
         "[CNBC_Economy] Core inflation accelerated to a three-year high, Fed\u2019s preferred measure shows",
         "[CNBC_Economy] Japan\u2019s megabanks are betting billions on India\u2019s credit boom",
@@ -61,7 +61,7 @@
       "notes": [
         "US10Y 5.06% (+0.05pp 5d)",
         "Dollar +0.6% 5d",
-        "Oil $79 (-4% 20d)",
+        "Oil $78 (-5% 20d)",
         "VIX 15.6",
         "Nasdaq -0.3% 5d",
         "Fear&Greed 10",
@@ -73,7 +73,7 @@
       ],
       "total": 1
     },
-    "fetched_utc": "2026-12-30T01:05:35.228258+00:00",
+    "fetched_utc": "2026-12-30T01:35:18.868920+00:00",
     "ok": true
   },
   "paused_until": "2026-12-26T10:05:34.758922+00:00"
