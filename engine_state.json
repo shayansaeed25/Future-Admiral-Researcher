@@ -32,7 +32,6 @@
       "blackout": false,
       "blackout_reason": "",
       "catalysts": [
-        "Geopolitics+: sanctions lifted",
         "Geopolitics-: us strike"
       ],
       "errors": [
@@ -44,37 +43,38 @@
         "[Macro_CPI_PPI] The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates - CNBC",
         "[Macro_CPI_PPI] Trump says Federal Reserve is the 'biggest and most dangerous enemy' of the US - ABC News - Breaking News, Latest News and Videos",
         "[Macro_CPI_PPI] Trump says US Federal Reserve more \u2018dangerous\u2019 enemy than China or Russia - Al Jazeera",
-        "[Geopolitics_Iran_US] Iran says no talks with US unless sanctions lifted, naval blockade ended - Reuters",
+        "[Geopolitics_Iran_US] Iran war live: Tehran says 6 tankers ablaze, slams S Korea\u2019s Hormuz mission - Al Jazeera",
         "[Geopolitics_Iran_US] Iran Rejects U.S. Move for Direct Negotiations Over War - WSJ",
-        "[Geopolitics_Iran_US] Iran Rejects U.S. Direct Talks Offer Unless Sanctions and Naval Blockade End - Haaretz",
         "[Geopolitics_Iran_US] Iran Update, December 28, 2026 - Institute for the Study of War",
+        "[Geopolitics_Iran_US] Iran dismisses leaked US talks proposal as spin before \u2018another attack\u2019 - The Guardian",
         "[World] Trump says US talking to Cuba 'on daily basis' after strikes",
-        "[World] Cuba backlash puts distance between US and European allies",
         "[World] Cubans tell of anxiety and fears over what could follow US strikes",
         "[World] Google says cutting-edge AI code stolen in Christmas hack",
+        "[World] South Korea set to end year with no foreign adoptions, for first time in 70 years",
         "[CNBC_Economy] From a Kospi boom to K-pop AI: How the technology reshaped South Korea in 2026",
         "[CNBC_Economy] Core inflation accelerated to a three-year high, Fed\u2019s preferred measure shows",
         "[CNBC_Economy] Japan\u2019s megabanks are betting billions on India\u2019s credit boom",
         "[CNBC_Economy] China's record-low bond yields are stoking worries of a Japan-style stagnation"
       ],
-      "news_sentiment": -0.04,
+      "news_sentiment": -0.52,
       "notes": [
         "US10Y 5.06% (+0.05pp 5d)",
-        "Dollar +0.8% 5d",
+        "Dollar +0.7% 5d",
         "Oil $77 (-11% 20d)",
-        "VIX 15.6",
+        "VIX 15.7",
         "Nasdaq -0.3% 5d",
         "Fear&Greed 10",
-        "News: Geopolitics+: sanctions lifted, Geopolitics-: us strike"
+        "News: Geopolitics-: us strike"
       ],
       "risk": 0,
       "story": [
         "dollar strengthening",
-        "extreme retail fear (contrarian whale accumulation zone)"
+        "extreme retail fear (contrarian whale accumulation zone)",
+        "geopolitical tension elevated (US/Iran/conflict headlines)"
       ],
-      "total": 1
+      "total": 0
     },
-    "fetched_utc": "2026-12-30T10:05:58.341379+00:00",
+    "fetched_utc": "2026-12-30T11:06:01.272224+00:00",
     "ok": true
   },
   "paused_until": "2026-12-26T10:05:34.758922+00:00"
