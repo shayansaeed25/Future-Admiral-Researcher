@@ -48,7 +48,7 @@
         "[Geopolitics_Iran_US] Iran Update, December 28, 2026 - Institute for the Study of War",
         "[Geopolitics_Iran_US] Iran dismisses leaked US talks proposal as spin before \u2018another attack\u2019 - The Guardian",
         "[Geopolitics_Iran_US] Iran says no talks with US unless sanctions lifted, naval blockade ended - Reuters",
-        "[World] Trump says US talking to Cuba 'on daily basis' after strikes",
+        "[World] Cuba 'will not kneel before the empire', President D\u00edaz-Canel says",
         "[World] Cubans tell of anxiety and fears over what could follow US strikes",
         "[World] Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
         "[World] Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
@@ -59,22 +59,23 @@
       ],
       "news_sentiment": 0.297,
       "notes": [
-        "US10Y 5.07% (+0.06pp 5d)",
-        "Dollar +0.7% 5d",
+        "US10Y 5.06% (+0.05pp 5d)",
+        "Dollar +0.8% 5d",
         "Oil $77 (-11% 20d)",
-        "VIX 15.9",
-        "Nasdaq +0.3% 5d",
+        "VIX 16.3",
+        "Nasdaq +0.1% 5d",
         "Fear&Greed 10",
         "News: Geopolitics+: sanctions lifted, Geopolitics-: us strike"
       ],
-      "risk": 1,
+      "risk": 0,
       "story": [
+        "dollar strengthening",
         "extreme retail fear (contrarian whale accumulation zone)",
         "geopolitical de-escalation / talks progress"
       ],
-      "total": 3
+      "total": 1
     },
-    "fetched_utc": "2026-12-30T16:05:39.756294+00:00",
+    "fetched_utc": "2026-12-30T16:57:14.909364+00:00",
     "ok": true
   },
   "paused_until": "2026-12-26T10:05:34.758922+00:00"
