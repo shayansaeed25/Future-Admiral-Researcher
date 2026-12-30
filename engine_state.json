@@ -33,6 +33,7 @@
       "blackout_reason": "",
       "catalysts": [
         "Geopolitics+: ceasefire",
+        "Macro-: rate hike",
         "Macro-: rate hike"
       ],
       "errors": [
@@ -40,10 +41,10 @@
       ],
       "fear_greed": 10,
       "headlines": [
-        "[Geopolitics_Iran_US] Iran Rejects U.S. Move for Direct Negotiations Over War - WSJ",
-        "[Geopolitics_Iran_US] Iran Update, December 28, 2026 - Institute for the Study of War",
-        "[Geopolitics_Iran_US] Trump convenes high-level meeting on Iran as clock ticks toward new Congress, sources confirm - The Jerusalem Post",
-        "[Geopolitics_Iran_US] Iran dismisses leaked US talks proposal as spin before \u2018another attack\u2019 - The Guardian",
+        "[Macro_CPI_PPI] Fed officials see further rate hikes amid US inflation concern, minutes show - The Guardian",
+        "[Macro_CPI_PPI] The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates - CNBC",
+        "[Macro_CPI_PPI] Fed December meeting minutes show strong lean to more rate hikes, heightened inflation concern - Reuters",
+        "[Macro_CPI_PPI] Key questions facing the Federal Reserve in 2027, from inflation to interest rates - CBS News",
         "[World] Second 48-hour ceasefire between Ukraine and Russia takes effect",
         "[World] Cuba 'will not kneel before the empire', President D\u00edaz-Canel says",
         "[World] Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
@@ -52,16 +53,16 @@
         "[CNBC_Economy] Core inflation accelerated to a three-year high, Fed\u2019s preferred measure shows",
         "[CNBC_Economy] Japan\u2019s megabanks are betting billions on India\u2019s credit boom",
         "[CNBC_Economy] China's record-low bond yields are stoking worries of a Japan-style stagnation",
+        "[Cointelegraph] Here\u2019s what happened in crypto today",
+        "[Cointelegraph] Trump signs law banning war, death bets on US prediction markets: Report",
         "[Cointelegraph] Fed officials float larger rate hikes as inflation progress stalls",
-        "[Cointelegraph] Zcash nears $1K, heads for back-to-back annual gains despite crypto downturn",
-        "[Cointelegraph] New York overhauls stablecoin rules ahead of GENIUS Act rollout",
-        "[Cointelegraph] Ethereum researcher claims AI advance that could weaken crypto wallet security"
+        "[Cointelegraph] Zcash nears $1K, heads for back-to-back annual gains despite crypto downturn"
       ],
-      "news_sentiment": 0.0,
+      "news_sentiment": -0.5,
       "notes": [
         "US10Y 5.06% (+0.05pp 5d)",
         "Dollar +0.8% 5d",
-        "Oil $77 (-11% 20d)",
+        "Oil $77 (-10% 20d)",
         "VIX 16.8",
         "Nasdaq -0.1% 5d",
         "Fear&Greed 10",
@@ -74,9 +75,9 @@
         "geopolitical de-escalation / talks progress",
         "inflation/Fed headlines hawkish (CPI/PPI/rates pressure)"
       ],
-      "total": 0
+      "total": -1
     },
-    "fetched_utc": "2026-12-30T22:05:53.014119+00:00",
+    "fetched_utc": "2026-12-30T22:44:58.491201+00:00",
     "ok": true
   },
   "paused_until": "2026-12-26T10:05:34.758922+00:00"
