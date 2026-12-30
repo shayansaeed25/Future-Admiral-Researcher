@@ -34,6 +34,7 @@
       "catalysts": [
         "Geopolitics+: sanctions lifted",
         "Geopolitics+: ceasefire",
+        "Macro-: rate hike",
         "Macro-: rate hike"
       ],
       "errors": [
@@ -41,10 +42,10 @@
       ],
       "fear_greed": 10,
       "headlines": [
-        "[Macro_CPI_PPI] Fed minutes to detail debate over inflation, longer-term economic changes - Reuters",
-        "[Macro_CPI_PPI] Fed Minutes Signal Potential for Larger Rate Hikes in 2027 - Barron's",
         "[Macro_CPI_PPI] The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates - CNBC",
+        "[Macro_CPI_PPI] Fed December meeting minutes show strong lean to more rate hikes, heightened inflation concern - Reuters",
         "[Macro_CPI_PPI] Key questions facing the Federal Reserve in 2027, from inflation to interest rates - CBS News",
+        "[Macro_CPI_PPI] Fed Minutes Signal Potential for Larger Rate Hikes in 2027 - Barron's",
         "[Geopolitics_Iran_US] Iran Rejects U.S. Move for Direct Negotiations Over War - WSJ",
         "[Geopolitics_Iran_US] Iran Update, December 28, 2026 - Institute for the Study of War",
         "[Geopolitics_Iran_US] Iran dismisses leaked US talks proposal as spin before \u2018another attack\u2019 - The Guardian",
@@ -58,13 +59,13 @@
         "[CNBC_Economy] Japan\u2019s megabanks are betting billions on India\u2019s credit boom",
         "[CNBC_Economy] China's record-low bond yields are stoking worries of a Japan-style stagnation"
       ],
-      "news_sentiment": 0.333,
+      "news_sentiment": 0.0,
       "notes": [
         "US10Y 5.06% (+0.05pp 5d)",
         "Dollar +0.8% 5d",
-        "Oil $77 (-11% 20d)",
-        "VIX 17.2",
-        "Nasdaq -0.5% 5d",
+        "Oil $76 (-12% 20d)",
+        "VIX 16.9",
+        "Nasdaq -0.1% 5d",
         "Fear&Greed 10",
         "News: Geopolitics+: sanctions lifted, Geopolitics+: ceasefire"
       ],
@@ -75,9 +76,9 @@
         "geopolitical de-escalation / talks progress",
         "inflation/Fed headlines hawkish (CPI/PPI/rates pressure)"
       ],
-      "total": 1
+      "total": 0
     },
-    "fetched_utc": "2026-12-30T20:05:34.961547+00:00",
+    "fetched_utc": "2026-12-30T21:05:40.679449+00:00",
     "ok": true
   },
   "paused_until": "2026-12-26T10:05:34.758922+00:00"
