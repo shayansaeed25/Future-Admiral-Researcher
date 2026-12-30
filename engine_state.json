@@ -24,7 +24,7 @@
     "SUI-USDT": 1797912000000,
     "TRX-USDT": 1796731200000,
     "UNI-USDT": 1796731200000,
-    "XRP-USDT": 1798509600000
+    "XRP-USDT": 1798650000000
   },
   "loss_streak": 0,
   "macro_cache": {
@@ -33,7 +33,7 @@
       "blackout_reason": "",
       "catalysts": [
         "Geopolitics+: sanctions lifted",
-        "Geopolitics-: us strike"
+        "Geopolitics+: ceasefire"
       ],
       "errors": [
         "FREDcsv T10YIE: ReadTimeout HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed "
@@ -49,7 +49,7 @@
         "[Geopolitics_Iran_US] Iran dismisses leaked US talks proposal as spin before \u2018another attack\u2019 - The Guardian",
         "[Geopolitics_Iran_US] Iran says no talks with US unless sanctions lifted, naval blockade ended - Reuters",
         "[World] Cuba 'will not kneel before the empire', President D\u00edaz-Canel says",
-        "[World] Cubans tell of anxiety and fears over what could follow US strikes",
+        "[World] Analysis: Vance and Rubio navigate 2028 tightrope after Cuba attack",
         "[World] Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
         "[World] Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
         "[CNBC_Economy] From a Kospi boom to K-pop AI: How the technology reshaped South Korea in 2026",
@@ -57,15 +57,15 @@
         "[CNBC_Economy] Japan\u2019s megabanks are betting billions on India\u2019s credit boom",
         "[CNBC_Economy] China's record-low bond yields are stoking worries of a Japan-style stagnation"
       ],
-      "news_sentiment": 0.297,
+      "news_sentiment": 0.96,
       "notes": [
         "US10Y 5.06% (+0.05pp 5d)",
         "Dollar +0.8% 5d",
         "Oil $77 (-11% 20d)",
-        "VIX 16.3",
-        "Nasdaq +0.1% 5d",
+        "VIX 16.9",
+        "Nasdaq -0.2% 5d",
         "Fear&Greed 10",
-        "News: Geopolitics+: sanctions lifted, Geopolitics-: us strike"
+        "News: Geopolitics+: sanctions lifted, Geopolitics+: ceasefire"
       ],
       "risk": 0,
       "story": [
@@ -75,7 +75,7 @@
       ],
       "total": 1
     },
-    "fetched_utc": "2026-12-30T16:57:14.909364+00:00",
+    "fetched_utc": "2026-12-30T18:05:55.919232+00:00",
     "ok": true
   },
   "paused_until": "2026-12-26T10:05:34.758922+00:00"
