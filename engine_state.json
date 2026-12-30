@@ -2,7 +2,7 @@
   "cooldown": {
     "BTC-USDT": "2026-12-28T03:05:39.371056+00:00"
   },
-  "last_briefing_slot": "2026-12-29-5",
+  "last_briefing_slot": "2026-12-30-0",
   "last_feed_alert_utc": "",
   "last_heartbeat_date": "2026-12-29",
   "last_signal_candle_ts": {
@@ -38,16 +38,16 @@
       "errors": [
         "FREDcsv T10YIE: ReadTimeout HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed "
       ],
-      "fear_greed": 12,
+      "fear_greed": 10,
       "headlines": [
         "[Macro_CPI_PPI] Key questions facing the Federal Reserve in 2027, from inflation to interest rates - CBS News",
         "[Macro_CPI_PPI] The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates - CNBC",
         "[Macro_CPI_PPI] Trump says Federal Reserve is the 'biggest and most dangerous enemy' of the US - ABC News - Breaking News, Latest News and Videos",
         "[Macro_CPI_PPI] Trump says US Federal Reserve more \u2018dangerous\u2019 enemy than China or Russia - Al Jazeera",
-        "[Geopolitics_Iran_US] Iran says no talks with US unless sanctions lifted, naval blockade ended - Yahoo",
-        "[Geopolitics_Iran_US] Iran Update, December 28, 2026 - Institute for the Study of War",
+        "[Geopolitics_Iran_US] Iran war live: Araghchi calls US a threat to global peace; Hormuz ships hit - Al Jazeera",
         "[Geopolitics_Iran_US] Iran Rejects U.S. Move for Direct Negotiations Over War - WSJ",
-        "[Geopolitics_Iran_US] Iran dismisses leaked US talks proposal as spin before \u2018another attack\u2019 - The Guardian",
+        "[Geopolitics_Iran_US] Iran Update, December 28, 2026 - Institute for the Study of War",
+        "[Geopolitics_Iran_US] Iran says no talks with US unless sanctions lifted, naval blockade ended - Reuters",
         "[World] US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
         "[World] Cubans tell of anxiety and fears over what could follow US strikes",
         "[World] Democrats push war powers measure after Trump's strikes on Cuba",
@@ -61,10 +61,10 @@
       "notes": [
         "US10Y 5.06% (+0.05pp 5d)",
         "Dollar +0.6% 5d",
-        "Oil $79 (-4% 20d)",
+        "Oil $79 (-5% 20d)",
         "VIX 15.6",
         "Nasdaq -0.3% 5d",
-        "Fear&Greed 12",
+        "Fear&Greed 10",
         "News: Geopolitics+: sanctions lifted, Geopolitics-: us strike"
       ],
       "risk": 0,
@@ -73,7 +73,7 @@
       ],
       "total": 1
     },
-    "fetched_utc": "2026-12-29T23:05:36.299137+00:00",
+    "fetched_utc": "2026-12-30T00:05:38.382857+00:00",
     "ok": true
   },
   "paused_until": "2026-12-26T10:05:34.758922+00:00"
