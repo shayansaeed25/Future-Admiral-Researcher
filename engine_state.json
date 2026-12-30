@@ -2,7 +2,7 @@
   "cooldown": {
     "LTC-USDT": "2026-12-30T19:05:57.139480+00:00"
   },
-  "last_briefing_slot": "2026-12-30-4",
+  "last_briefing_slot": "2026-12-30-5",
   "last_feed_alert_utc": "",
   "last_heartbeat_date": "2026-12-30",
   "last_signal_candle_ts": {
@@ -33,7 +33,8 @@
       "blackout_reason": "",
       "catalysts": [
         "Geopolitics+: sanctions lifted",
-        "Geopolitics+: ceasefire"
+        "Geopolitics+: ceasefire",
+        "Macro-: rate hike"
       ],
       "errors": [
         "FREDcsv T10YIE: ReadTimeout HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed "
@@ -41,9 +42,9 @@
       "fear_greed": 10,
       "headlines": [
         "[Macro_CPI_PPI] Fed minutes to detail debate over inflation, longer-term economic changes - Reuters",
-        "[Macro_CPI_PPI] Key questions facing the Federal Reserve in 2027, from inflation to interest rates - CBS News",
+        "[Macro_CPI_PPI] Fed Minutes Signal Potential for Larger Rate Hikes in 2027 - Barron's",
         "[Macro_CPI_PPI] The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates - CNBC",
-        "[Macro_CPI_PPI] Trump says Federal Reserve is the 'biggest and most dangerous enemy' of the US - ABC News - Breaking News, Latest News and Videos",
+        "[Macro_CPI_PPI] Key questions facing the Federal Reserve in 2027, from inflation to interest rates - CBS News",
         "[Geopolitics_Iran_US] Iran Rejects U.S. Move for Direct Negotiations Over War - WSJ",
         "[Geopolitics_Iran_US] Iran Update, December 28, 2026 - Institute for the Study of War",
         "[Geopolitics_Iran_US] Iran dismisses leaked US talks proposal as spin before \u2018another attack\u2019 - The Guardian",
@@ -57,13 +58,13 @@
         "[CNBC_Economy] Japan\u2019s megabanks are betting billions on India\u2019s credit boom",
         "[CNBC_Economy] China's record-low bond yields are stoking worries of a Japan-style stagnation"
       ],
-      "news_sentiment": 0.96,
+      "news_sentiment": 0.333,
       "notes": [
         "US10Y 5.06% (+0.05pp 5d)",
         "Dollar +0.8% 5d",
         "Oil $77 (-11% 20d)",
-        "VIX 16.9",
-        "Nasdaq -0.4% 5d",
+        "VIX 17.2",
+        "Nasdaq -0.5% 5d",
         "Fear&Greed 10",
         "News: Geopolitics+: sanctions lifted, Geopolitics+: ceasefire"
       ],
@@ -71,11 +72,12 @@
       "story": [
         "dollar strengthening",
         "extreme retail fear (contrarian whale accumulation zone)",
-        "geopolitical de-escalation / talks progress"
+        "geopolitical de-escalation / talks progress",
+        "inflation/Fed headlines hawkish (CPI/PPI/rates pressure)"
       ],
       "total": 1
     },
-    "fetched_utc": "2026-12-30T19:05:37.356076+00:00",
+    "fetched_utc": "2026-12-30T20:05:34.961547+00:00",
     "ok": true
   },
   "paused_until": "2026-12-26T10:05:34.758922+00:00"
