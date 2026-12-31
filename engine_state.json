@@ -33,6 +33,7 @@
       "blackout": false,
       "blackout_reason": "",
       "catalysts": [
+        "Geopolitics+: sanctions lifted",
         "Geopolitics+: ceasefire",
         "Macro-: rate hike",
         "Macro-: rate hike"
@@ -43,42 +44,41 @@
       "fear_greed": 19,
       "headlines": [
         "[Macro_CPI_PPI] Fed officials see further rate hikes amid US inflation concern, minutes show - The Guardian",
+        "[Macro_CPI_PPI] Fed December meeting minutes show strong lean to more rate hikes, heightened inflation concern - Reuters",
         "[Macro_CPI_PPI] The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates - CNBC",
         "[Macro_CPI_PPI] Key questions facing the Federal Reserve in 2027, from inflation to interest rates - CBS News",
-        "[Macro_CPI_PPI] Fed December meeting minutes show strong lean to more rate hikes, heightened inflation concern - Reuters",
-        "[Geopolitics_Iran_US] Iran Rejects U.S. Move for Direct Negotiations Over War - WSJ",
+        "[Geopolitics_Iran_US] Iran says no talks with US unless sanctions lifted, naval blockade ended - Reuters",
         "[Geopolitics_Iran_US] Iran Update, December 28, 2026 - Institute for the Study of War",
+        "[Geopolitics_Iran_US] Iran Rejects U.S. Move for Direct Negotiations Over War - WSJ",
         "[Geopolitics_Iran_US] Iran dismisses leaked US talks proposal as spin before \u2018another attack\u2019 - The Guardian",
-        "[Geopolitics_Iran_US] Iran says received \u2018message\u2019 from US on direct talks - Al Arabiya English",
         "[World] Second 48-hour ceasefire between Ukraine and Russia takes effect",
         "[World] Cuba 'will not kneel before the empire', President D\u00edaz-Canel says",
         "[World] Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
-        "[World] Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
+        "[World] Australian supermarket giant Woolworths says cyber-attack cost it $647m",
         "[CNBC_Economy] China's factory activity contracts for a third straight month",
         "[CNBC_Economy] From a Kospi boom to K-pop AI: How the technology reshaped South Korea in 2026",
         "[CNBC_Economy] Core inflation accelerated to a three-year high, Fed\u2019s preferred measure shows",
         "[CNBC_Economy] Japan\u2019s megabanks are betting billions on India\u2019s credit boom"
       ],
-      "news_sentiment": -0.5,
+      "news_sentiment": 0.0,
       "notes": [
         "US10Y 5.06% (+0.05pp 5d)",
-        "Dollar +0.9% 5d",
-        "Oil $78 (-11% 20d)",
+        "Dollar +0.6% 5d",
+        "Oil $78 (-10% 20d)",
         "VIX 16.8",
         "Nasdaq -0.1% 5d",
         "Fear&Greed 19",
-        "News: Geopolitics+: ceasefire, Macro-: rate hike"
+        "News: Geopolitics+: sanctions lifted, Geopolitics+: ceasefire"
       ],
       "risk": 0,
       "story": [
-        "dollar strengthening",
         "extreme retail fear (contrarian whale accumulation zone)",
         "geopolitical de-escalation / talks progress",
         "inflation/Fed headlines hawkish (CPI/PPI/rates pressure)"
       ],
-      "total": -1
+      "total": 0
     },
-    "fetched_utc": "2026-12-31T02:05:32.131498+00:00",
+    "fetched_utc": "2026-12-31T03:05:30.975919+00:00",
     "ok": true
   },
   "paused_until": "2026-12-26T10:05:34.758922+00:00"
