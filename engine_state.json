@@ -47,11 +47,11 @@
         "[Macro_CPI_PPI] The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates - CNBC",
         "[Macro_CPI_PPI] Key questions facing the Federal Reserve in 2027, from inflation to interest rates - CBS News",
         "[Macro_CPI_PPI] Fed December meeting minutes show strong lean to more rate hikes, heightened inflation concern - Reuters",
+        "[Geopolitics_Iran_US] Iran says new U.S. attack would threaten the whole region - NBC News",
+        "[Geopolitics_Iran_US] Iran 'loaded, locked' against any renewed US strikes, foreign minister warns - DW.com",
         "[Geopolitics_Iran_US] Iran Update, December 30, 2026 - Institute for the Study of War",
-        "[Geopolitics_Iran_US] Amid speculation about new US strikes, Iranian FM says country more ready for war than ever - The Times of Israel",
-        "[Geopolitics_Iran_US] Iran Rejects U.S. Direct Talks Offer Unless Sanctions and Naval Blockade End - Haaretz",
-        "[Geopolitics_Iran_US] Iran war: US, Israel hold closed-door talks as Trump weighs next move - Gulf News",
-        "[World] Dozens feared dead after avalanche buries Kashmir village",
+        "[Geopolitics_Iran_US] Iran war live: Araghchi says Iran \u2018ready\u2019 for war as Trump weighs strikes - Al Jazeera",
+        "[World] At least 28 dead and dozens missing after avalanche buries Kashmir village",
         "[World] New year ceasefire between Russia and Ukraine appears to be holding",
         "[World] Trump signs legislation to ban Chinese cars from US market",
         "[World] Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
@@ -63,9 +63,9 @@
       "news_sentiment": -0.613,
       "notes": [
         "US10Y 5.06% (+0.05pp 5d)",
-        "Dollar +0.5% 5d",
+        "Dollar +0.6% 5d",
         "Oil $81 (-7% 20d)",
-        "VIX 17.6",
+        "VIX 17.7",
         "Nasdaq -0.1% 5d",
         "Fear&Greed 19",
         "News: Geopolitics-: us strike, Geopolitics+: ceasefire"
@@ -78,7 +78,7 @@
       ],
       "total": -1
     },
-    "fetched_utc": "2026-12-31T10:05:33.694513+00:00",
+    "fetched_utc": "2026-12-31T11:05:36.545863+00:00",
     "ok": true
   },
   "paused_until": "2026-12-26T10:05:34.758922+00:00"
