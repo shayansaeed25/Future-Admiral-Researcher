@@ -51,10 +51,10 @@
         "[Geopolitics_Iran_US] Iran Rejects U.S. Move for Direct Negotiations Over War - WSJ",
         "[Geopolitics_Iran_US] Iran says no talks with US unless sanctions lifted, naval blockade ended - Reuters",
         "[Geopolitics_Iran_US] Iran dismisses leaked US talks proposal as spin before \u2018another attack\u2019 - The Guardian",
+        "[World] Trump signs legislation to ban Chinese cars from US market",
         "[World] Second 48-hour ceasefire between Ukraine and Russia takes effect",
-        "[World] Cuba 'will not kneel before the empire', President D\u00edaz-Canel says",
-        "[World] Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
         "[World] Australian supermarket giant Woolworths says cyber-attack cost it $647m",
+        "[World] Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
         "[CNBC_Economy] China's factory activity contracts for a third straight month",
         "[CNBC_Economy] From a Kospi boom to K-pop AI: How the technology reshaped South Korea in 2026",
         "[CNBC_Economy] Core inflation accelerated to a three-year high, Fed\u2019s preferred measure shows",
@@ -63,8 +63,8 @@
       "news_sentiment": 0.0,
       "notes": [
         "US10Y 5.06% (+0.05pp 5d)",
-        "Dollar +0.8% 5d",
-        "Oil $76 (-12% 20d)",
+        "Dollar +0.6% 5d",
+        "Oil $79 (-9% 20d)",
         "VIX 16.8",
         "Nasdaq -0.1% 5d",
         "Fear&Greed 19",
@@ -72,14 +72,13 @@
       ],
       "risk": 0,
       "story": [
-        "dollar strengthening",
         "extreme retail fear (contrarian whale accumulation zone)",
         "geopolitical de-escalation / talks progress",
         "inflation/Fed headlines hawkish (CPI/PPI/rates pressure)"
       ],
       "total": 0
     },
-    "fetched_utc": "2026-12-31T05:05:39.414238+00:00",
+    "fetched_utc": "2026-12-31T06:05:34.763844+00:00",
     "ok": true
   },
   "paused_until": "2026-12-26T10:05:34.758922+00:00"
