@@ -34,36 +34,37 @@
       "blackout_reason": "",
       "catalysts": [
         "Geopolitics-: us strike",
-        "Geopolitics+: ceasefire"
+        "Geopolitics+: ceasefire",
+        "Macro-: rate hike"
       ],
       "errors": [
         "FREDcsv T10YIE: ReadTimeout HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed "
       ],
       "fear_greed": 19,
       "headlines": [
+        "[Macro_CPI_PPI] The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates - CNBC",
+        "[Macro_CPI_PPI] Key questions facing the Federal Reserve in 2027, from inflation to interest rates - CBS News",
+        "[Macro_CPI_PPI] Fed officials see further rate hikes amid US inflation concern, minutes show - The Guardian",
+        "[Macro_CPI_PPI] Trump says Federal Reserve is the 'biggest and most dangerous enemy' of the US - ABC News - Breaking News, Latest News and Videos",
         "[Geopolitics_Iran_US] Iran threatens \u2018painful\u2019 Middle East war as Trump mulls new strikes - CNN",
-        "[Geopolitics_Iran_US] Iran war live: Araghchi warns any US attack threatens the entire region - Al Jazeera",
         "[Geopolitics_Iran_US] Iran Update, December 30, 2026 - Institute for the Study of War",
-        "[Geopolitics_Iran_US] Iran warns US against renewed strikes as oil prices jump - The Hill",
+        "[Geopolitics_Iran_US] Trump Weighs New Round of Major Strikes Against Iran - The New York Times",
+        "[Geopolitics_Iran_US] INSIDE TRUMP\u2019S DECEPTIVE WAR ON IRAN - The Washington Post",
         "[World] At least 31 dead and dozens missing after avalanche buries Kashmir village",
         "[World] Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
-        "[World] Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
-        "[World] Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
+        "[World] Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
+        "[World] 'The toughest year for Cubans' - BBC reports from Havana",
         "[CNBC_Economy] China's factory activity contracts for a third straight month",
         "[CNBC_Economy] From a Kospi boom to K-pop AI: How the technology reshaped South Korea in 2026",
         "[CNBC_Economy] Core inflation accelerated to a three-year high, Fed\u2019s preferred measure shows",
-        "[CNBC_Economy] Japan\u2019s megabanks are betting billions on India\u2019s credit boom",
-        "[Cointelegraph] Crypto\u2019s New Year\u2019s resolutions: What industry leaders want to see in 2027",
-        "[Cointelegraph] Bitcoin battles for $50K as US stocks fall in last 2026 trading session",
-        "[Cointelegraph] Ethereum researcher urges privacy protocol withdrawals, warns $500M at risk",
-        "[Cointelegraph] Here\u2019s what happened in crypto today"
+        "[CNBC_Economy] Japan\u2019s megabanks are betting billions on India\u2019s credit boom"
       ],
-      "news_sentiment": -0.368,
+      "news_sentiment": -0.351,
       "notes": [
         "US10Y 5.20% (+0.17pp 5d)",
         "Dollar +1.0% 5d",
         "Oil $81 (-7% 20d)",
-        "VIX 18.0",
+        "VIX 17.7",
         "Nasdaq -2.1% 5d",
         "Fear&Greed 19",
         "News: Geopolitics-: us strike, Geopolitics+: ceasefire"
@@ -73,11 +74,11 @@
         "yields rising -> tighter money",
         "dollar strengthening",
         "extreme retail fear (contrarian whale accumulation zone)",
-        "geopolitical tension elevated (US/Iran/conflict headlines)"
+        "inflation/Fed headlines hawkish (CPI/PPI/rates pressure)"
       ],
       "total": -3
     },
-    "fetched_utc": "2026-12-31T21:05:48.477513+00:00",
+    "fetched_utc": "2026-12-31T22:05:30.529499+00:00",
     "ok": true
   },
   "paused_until": "2026-12-26T10:05:34.758922+00:00"
