@@ -48,7 +48,7 @@
         "[Macro_CPI_PPI] Trump says Federal Reserve is the 'biggest and most dangerous enemy' of the US - ABC News - Breaking News, Latest News and Videos",
         "[Geopolitics_Iran_US] Iran threatens \u2018painful\u2019 Middle East war as Trump mulls new strikes - CNN",
         "[Geopolitics_Iran_US] Iran Update, December 30, 2026 - Institute for the Study of War",
-        "[Geopolitics_Iran_US] Iran warns US against renewed strikes as oil prices jump - The Hill",
+        "[Geopolitics_Iran_US] Iran says new U.S. attack would threaten the whole region - NBC News",
         "[Geopolitics_Iran_US] US warships head to Middle East as Iran warns it is \u2018more prepared for war than ever before\u2019 - Ynetnews",
         "[World] At least 31 dead and dozens missing after avalanche buries Kashmir village",
         "[World] Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
@@ -61,11 +61,11 @@
       ],
       "news_sentiment": -0.52,
       "notes": [
-        "US10Y 5.18% (+0.15pp 5d)",
-        "Dollar +0.9% 5d",
+        "US10Y 5.19% (+0.16pp 5d)",
+        "Dollar +1.0% 5d",
         "Oil $81 (-7% 20d)",
-        "VIX 18.6",
-        "Nasdaq -2.6% 5d",
+        "VIX 19.3",
+        "Nasdaq -2.8% 5d",
         "Fear&Greed 19",
         "News: Geopolitics-: us strike, Geopolitics+: ceasefire"
       ],
@@ -79,7 +79,7 @@
       ],
       "total": -3
     },
-    "fetched_utc": "2026-12-31T17:05:35.196294+00:00",
+    "fetched_utc": "2026-12-31T18:05:31.004864+00:00",
     "ok": true
   },
   "paused_until": "2026-12-26T10:05:34.758922+00:00"
