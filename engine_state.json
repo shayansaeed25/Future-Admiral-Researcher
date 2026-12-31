@@ -44,9 +44,9 @@
       "fear_greed": 19,
       "headlines": [
         "[Macro_CPI_PPI] Fed officials see further rate hikes amid US inflation concern, minutes show - The Guardian",
-        "[Macro_CPI_PPI] Fed December meeting minutes show strong lean to more rate hikes, heightened inflation concern - Reuters",
         "[Macro_CPI_PPI] The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates - CNBC",
         "[Macro_CPI_PPI] Key questions facing the Federal Reserve in 2027, from inflation to interest rates - CBS News",
+        "[Macro_CPI_PPI] Fed December meeting minutes show strong lean to more rate hikes, heightened inflation concern - Reuters",
         "[Geopolitics_Iran_US] Iran Update, December 30, 2026 - Institute for the Study of War",
         "[Geopolitics_Iran_US] Iran Rejects U.S. Move for Direct Negotiations Over War - WSJ",
         "[Geopolitics_Iran_US] Iran says no talks with US unless sanctions lifted, naval blockade ended - Reuters",
@@ -63,8 +63,8 @@
       "news_sentiment": 0.0,
       "notes": [
         "US10Y 5.06% (+0.05pp 5d)",
-        "Dollar +0.6% 5d",
-        "Oil $79 (-9% 20d)",
+        "Dollar +0.8% 5d",
+        "Oil $76 (-12% 20d)",
         "VIX 16.8",
         "Nasdaq -0.1% 5d",
         "Fear&Greed 19",
@@ -72,13 +72,14 @@
       ],
       "risk": 0,
       "story": [
+        "dollar strengthening",
         "extreme retail fear (contrarian whale accumulation zone)",
         "geopolitical de-escalation / talks progress",
         "inflation/Fed headlines hawkish (CPI/PPI/rates pressure)"
       ],
       "total": 0
     },
-    "fetched_utc": "2026-12-31T04:05:33.172166+00:00",
+    "fetched_utc": "2026-12-31T05:05:39.414238+00:00",
     "ok": true
   },
   "paused_until": "2026-12-26T10:05:34.758922+00:00"
