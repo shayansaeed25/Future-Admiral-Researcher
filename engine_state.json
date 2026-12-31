@@ -33,8 +33,8 @@
       "blackout": false,
       "blackout_reason": "",
       "catalysts": [
-        "Geopolitics+: ceasefire",
         "Geopolitics-: us strike",
+        "Geopolitics+: ceasefire",
         "Macro-: rate hike",
         "Macro-: rate hike"
       ],
@@ -48,37 +48,37 @@
         "[Macro_CPI_PPI] Key questions facing the Federal Reserve in 2027, from inflation to interest rates - CBS News",
         "[Macro_CPI_PPI] Fed December meeting minutes show strong lean to more rate hikes, heightened inflation concern - Reuters",
         "[Geopolitics_Iran_US] Iran Update, December 30, 2026 - Institute for the Study of War",
+        "[Geopolitics_Iran_US] Amid speculation about new US strikes, Iranian FM says country more ready for war than ever - The Times of Israel",
         "[Geopolitics_Iran_US] Iran Rejects U.S. Direct Talks Offer Unless Sanctions and Naval Blockade End - Haaretz",
-        "[Geopolitics_Iran_US] Iran Update, December 28, 2026 - Institute for the Study of War",
-        "[Geopolitics_Iran_US] Iran war live: Araghchi says Iran \u2018ready\u2019 for war as Trump weighs strikes - Al Jazeera",
-        "[World] New year ceasefire between Russia and Ukraine appears to be holding",
+        "[Geopolitics_Iran_US] Iran war: US, Israel hold closed-door talks as Trump weighs next move - Gulf News",
         "[World] Dozens feared dead after avalanche buries Kashmir village",
+        "[World] New year ceasefire between Russia and Ukraine appears to be holding",
         "[World] Trump signs legislation to ban Chinese cars from US market",
-        "[World] Exhausted Cubans want lives to improve but question whether US strikes will help",
+        "[World] Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
         "[CNBC_Economy] China's factory activity contracts for a third straight month",
         "[CNBC_Economy] From a Kospi boom to K-pop AI: How the technology reshaped South Korea in 2026",
         "[CNBC_Economy] Core inflation accelerated to a three-year high, Fed\u2019s preferred measure shows",
         "[CNBC_Economy] Japan\u2019s megabanks are betting billions on India\u2019s credit boom"
       ],
-      "news_sentiment": -0.51,
+      "news_sentiment": -0.613,
       "notes": [
         "US10Y 5.06% (+0.05pp 5d)",
-        "Dollar +0.7% 5d",
-        "Oil $80 (-8% 20d)",
-        "VIX 17.9",
+        "Dollar +0.5% 5d",
+        "Oil $81 (-7% 20d)",
+        "VIX 17.6",
         "Nasdaq -0.1% 5d",
         "Fear&Greed 19",
-        "News: Geopolitics+: ceasefire, Geopolitics-: us strike"
+        "News: Geopolitics-: us strike, Geopolitics+: ceasefire"
       ],
-      "risk": -1,
+      "risk": 0,
       "story": [
-        "dollar strengthening",
         "extreme retail fear (contrarian whale accumulation zone)",
+        "geopolitical tension elevated (US/Iran/conflict headlines)",
         "inflation/Fed headlines hawkish (CPI/PPI/rates pressure)"
       ],
-      "total": -2
+      "total": -1
     },
-    "fetched_utc": "2026-12-31T09:05:49.393261+00:00",
+    "fetched_utc": "2026-12-31T10:05:33.694513+00:00",
     "ok": true
   },
   "paused_until": "2026-12-26T10:05:34.758922+00:00"
