@@ -3,7 +3,7 @@
     "DOGE-USDT": "2026-12-31T02:05:48.494602+00:00",
     "XRP-USDT": "2026-12-31T13:05:35.949353+00:00"
   },
-  "last_briefing_slot": "2026-12-31-3",
+  "last_briefing_slot": "2026-12-31-4",
   "last_feed_alert_utc": "",
   "last_heartbeat_date": "2026-12-31",
   "last_signal_candle_ts": {
@@ -35,7 +35,6 @@
       "catalysts": [
         "Geopolitics-: us strike",
         "Geopolitics+: ceasefire",
-        "Macro-: rate hike",
         "Macro-: rate hike"
       ],
       "errors": [
@@ -46,11 +45,11 @@
         "[Macro_CPI_PPI] Fed officials see further rate hikes amid US inflation concern, minutes show - The Guardian",
         "[Macro_CPI_PPI] The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates - CNBC",
         "[Macro_CPI_PPI] Key questions facing the Federal Reserve in 2027, from inflation to interest rates - CBS News",
-        "[Macro_CPI_PPI] Fed December meeting minutes show strong lean to more rate hikes, heightened inflation concern - Reuters",
+        "[Macro_CPI_PPI] Trump says Federal Reserve is the 'biggest and most dangerous enemy' of the US - ABC News - Breaking News, Latest News and Videos",
         "[Geopolitics_Iran_US] Iran threatens \u2018painful\u2019 Middle East war as Trump mulls new strikes - CNN",
-        "[Geopolitics_Iran_US] Iran declares \u2018we are ready for war\u2019 in response to Trump\u2019s new threat - The Independent",
-        "[Geopolitics_Iran_US] Iran warns it is ready for return to war as Trump said to mull resuming strikes - Reuters",
-        "[Geopolitics_Iran_US] 'Iran warns it is 'locked and loaded' and 'ready for war' - Daily Mail",
+        "[Geopolitics_Iran_US] Iran Update, December 30, 2026 - Institute for the Study of War",
+        "[Geopolitics_Iran_US] Iran says new U.S. attack would threaten the whole region - NBC News",
+        "[Geopolitics_Iran_US] US warships head to Middle East as Iran warns it is \u2018more prepared for war than ever before\u2019 - Ynetnews",
         "[World] At least 31 dead and dozens missing after avalanche buries Kashmir village",
         "[World] Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
         "[World] Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
@@ -60,26 +59,27 @@
         "[CNBC_Economy] Core inflation accelerated to a three-year high, Fed\u2019s preferred measure shows",
         "[CNBC_Economy] Japan\u2019s megabanks are betting billions on India\u2019s credit boom"
       ],
-      "news_sentiment": -0.613,
+      "news_sentiment": -0.52,
       "notes": [
         "US10Y 5.18% (+0.15pp 5d)",
         "Dollar +0.8% 5d",
-        "Oil $80 (-8% 20d)",
-        "VIX 18.0",
-        "Nasdaq -1.8% 5d",
+        "Oil $81 (-7% 20d)",
+        "VIX 18.4",
+        "Nasdaq -2.5% 5d",
         "Fear&Greed 19",
         "News: Geopolitics-: us strike, Geopolitics+: ceasefire"
       ],
       "risk": -1,
       "story": [
+        "yields rising -> tighter money",
         "dollar strengthening",
         "extreme retail fear (contrarian whale accumulation zone)",
         "geopolitical tension elevated (US/Iran/conflict headlines)",
         "inflation/Fed headlines hawkish (CPI/PPI/rates pressure)"
       ],
-      "total": -2
+      "total": -3
     },
-    "fetched_utc": "2026-12-31T15:05:33.471561+00:00",
+    "fetched_utc": "2026-12-31T16:05:27.758535+00:00",
     "ok": true
   },
   "paused_until": "2026-12-26T10:05:34.758922+00:00"
