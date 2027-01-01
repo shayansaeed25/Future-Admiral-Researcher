@@ -43,7 +43,7 @@
       "headlines": [
         "[Macro_CPI_PPI] The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates - CNBC",
         "[Macro_CPI_PPI] Key questions facing the Federal Reserve in 2027, from inflation to interest rates - CBS News",
-        "[Macro_CPI_PPI] Trump says Federal Reserve is the 'biggest and most dangerous enemy' of the US - ABC News - Breaking News, Latest News and Videos",
+        "[Macro_CPI_PPI] Federal Reserve raises interest rates for the 1st time since 2023 - ABC News - Breaking News, Latest News and Videos",
         "[Macro_CPI_PPI] Fed officials see further rate hikes amid US inflation concern, minutes show - The Guardian",
         "[Geopolitics_Iran_US] Iran says revenge for Khamenei killing is 'certain' as Trump weighs Tehran 'dust-off' - Fox News",
         "[Geopolitics_Iran_US] Trump says 'nothing imminent' on Iran strikes as Tehran seeks regional talks - Reuters",
@@ -78,7 +78,7 @@
       ],
       "total": -3
     },
-    "fetched_utc": "2027-01-01T05:05:32.326995+00:00",
+    "fetched_utc": "2027-01-01T06:05:32.186575+00:00",
     "ok": true
   },
   "paused_until": "2026-12-26T10:05:34.758922+00:00"
