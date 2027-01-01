@@ -3,9 +3,9 @@
     "DOGE-USDT": "2026-12-31T02:05:48.494602+00:00",
     "XRP-USDT": "2026-12-31T13:05:35.949353+00:00"
   },
-  "last_briefing_slot": "2027-01-01-0",
+  "last_briefing_slot": "2027-01-01-1",
   "last_feed_alert_utc": "",
-  "last_heartbeat_date": "2026-12-31",
+  "last_heartbeat_date": "2027-01-01",
   "last_signal_candle_ts": {
     "ADA-USDT": 1796036400000,
     "APT-USDT": 1794988800000,
@@ -41,14 +41,14 @@
       ],
       "fear_greed": 19,
       "headlines": [
+        "[Macro_CPI_PPI] Fed holds interest rates steady in 1st move since Iran war spiked oil prices - ABC News - Breaking News, Latest News and Videos",
         "[Macro_CPI_PPI] The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates - CNBC",
         "[Macro_CPI_PPI] Key questions facing the Federal Reserve in 2027, from inflation to interest rates - CBS News",
-        "[Macro_CPI_PPI] Trump says Federal Reserve is the 'biggest and most dangerous enemy' of the US - ABC News - Breaking News, Latest News and Videos",
         "[Macro_CPI_PPI] Fed officials see further rate hikes amid US inflation concern, minutes show - The Guardian",
-        "[Geopolitics_Iran_US] Trump says 'nothing imminent' on Iran strikes as Tehran seeks regional talks - Yahoo",
         "[Geopolitics_Iran_US] Iran threatens \u2018painful\u2019 Middle East war as Trump mulls new strikes - CNN",
+        "[Geopolitics_Iran_US] Trump says 'nothing imminent' on Iran strikes as Tehran seeks regional talks - Reuters",
         "[Geopolitics_Iran_US] Iran Update, December 30, 2026 - Institute for the Study of War",
-        "[Geopolitics_Iran_US] Iran says revenge for Khamenei killing is 'certain' as Trump weighs Tehran 'dust-off' - Fox News",
+        "[Geopolitics_Iran_US] Iran says new U.S. attack would threaten the whole region - NBC News",
         "[World] At least 60 dead after avalanche buries Kashmir village",
         "[World] Trump raises US auto tariffs on Canada in trade war escalation",
         "[World] 'The toughest year for Cubans' - BBC reports from Havana",
@@ -78,7 +78,7 @@
       ],
       "total": -3
     },
-    "fetched_utc": "2027-01-01T03:05:30.855276+00:00",
+    "fetched_utc": "2027-01-01T04:05:29.503159+00:00",
     "ok": true
   },
   "paused_until": "2026-12-26T10:05:34.758922+00:00"
