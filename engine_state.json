@@ -41,18 +41,18 @@
       ],
       "fear_greed": 19,
       "headlines": [
+        "[Macro_CPI_PPI] Federal Reserve raises rates again, with 2 more hikes expected in 2027 - ABC News - Breaking News, Latest News and Videos",
         "[Macro_CPI_PPI] Key questions facing the Federal Reserve in 2027, from inflation to interest rates - CBS News",
         "[Macro_CPI_PPI] Fed officials see further rate hikes amid US inflation concern, minutes show - The Guardian",
         "[Macro_CPI_PPI] The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates - CNBC",
-        "[Macro_CPI_PPI] Federal Reserve raises interest rates for the 1st time since 2023 - ABC News - Breaking News, Latest News and Videos",
         "[Geopolitics_Iran_US] Iran threatens \u2018painful\u2019 Middle East war as Trump mulls new strikes - CNN",
         "[Geopolitics_Iran_US] Iran Update, December 30, 2026 - Institute for the Study of War",
+        "[Geopolitics_Iran_US] Iran warns it is ready for return to war as Trump said to mull resuming strikes - CNBC",
         "[Geopolitics_Iran_US] Iran says revenge for Khamenei killing is 'certain' as Trump weighs Tehran 'dust-off' - Fox News",
-        "[Geopolitics_Iran_US] Iran says it is ready for renewed war as Trump weighs resuming strikes - Yahoo",
         "[World] More than 30 dead and dozens missing in Kashmir avalanche that buried village",
+        "[World] 'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
         "[World] Trump raises US auto tariffs on Canada in trade war escalation",
         "[World] 'The toughest year for Cubans' - BBC reports from Havana",
-        "[World] Trump says US working to get stranded Americans out of Cuba",
         "[CNBC_Economy] China's factory activity contracts for a third straight month",
         "[CNBC_Economy] From a Kospi boom to K-pop AI: How the technology reshaped South Korea in 2026",
         "[CNBC_Economy] Core inflation accelerated to a three-year high, Fed\u2019s preferred measure shows",
@@ -78,7 +78,7 @@
       ],
       "total": -3
     },
-    "fetched_utc": "2027-01-01T08:05:54.131676+00:00",
+    "fetched_utc": "2027-01-01T09:05:31.211414+00:00",
     "ok": true
   },
   "paused_until": "2026-12-26T10:05:34.758922+00:00"
