@@ -44,10 +44,10 @@
         "[Macro_CPI_PPI] Key questions facing the Federal Reserve in 2027, from inflation to interest rates - CBS News",
         "[Macro_CPI_PPI] Fed officials see further rate hikes amid US inflation concern, minutes show - The Guardian",
         "[Macro_CPI_PPI] The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates - CNBC",
+        "[Geopolitics_Iran_US] Iran war latest: US and Israel launch new strikes as Tehran retaliates across region - The Independent",
         "[Geopolitics_Iran_US] Iran war in 2027: Will the US blockade force a deal or spark new fighting? - Iran International",
-        "[Geopolitics_Iran_US] Iran says revenge for Khamenei killing is 'certain' as Trump weighs Tehran 'dust-off' - Fox News",
         "[Geopolitics_Iran_US] Iran warns US against renewed strikes as oil prices jump - The Hill",
-        "[Geopolitics_Iran_US] 'Do not threaten us': Iran warns it's ready for return to war as Trump said to mull resuming strikes - CBC",
+        "[Geopolitics_Iran_US] Iran to host meeting with five regional countries: Why it matters - Al Jazeera",
         "[World] What we know about US and Israel's latest strikes on Iran",
         "[World] Analysis: Trump reignites Iran war and readies for fight with Congress",
         "[World] Watch: Moment strikes hit Iran, sending clouds of smoke into sky",
@@ -77,7 +77,7 @@
       ],
       "total": -3
     },
-    "fetched_utc": "2027-01-02T10:05:50.706804+00:00",
+    "fetched_utc": "2027-01-02T11:05:45.918640+00:00",
     "ok": true
   },
   "paused_until": "2027-01-01T18:05:29.070800+00:00"
