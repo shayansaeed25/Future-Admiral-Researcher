@@ -2,7 +2,7 @@
   "cooldown": {
     "XRP-USDT": "2027-01-02T00:05:29.070800+00:00"
   },
-  "last_briefing_slot": "2027-01-02-1",
+  "last_briefing_slot": "2027-01-02-2",
   "last_feed_alert_utc": "",
   "last_heartbeat_date": "2027-01-02",
   "last_signal_candle_ts": {
@@ -45,9 +45,9 @@
         "[Macro_CPI_PPI] Fed officials see further rate hikes amid US inflation concern, minutes show - The Guardian",
         "[Macro_CPI_PPI] The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates - CNBC",
         "[Geopolitics_Iran_US] Iran war in 2027: Will the US blockade force a deal or spark new fighting? - Iran International",
-        "[Geopolitics_Iran_US] Iran says it is ready for renewed war as Trump weighs resuming strikes - Yahoo",
+        "[Geopolitics_Iran_US] Iran declares \u2018we are ready for war\u2019 in response to Trump\u2019s new threat - The Independent",
         "[Geopolitics_Iran_US] Iran warns US against renewed strikes as oil prices jump - The Hill",
-        "[Geopolitics_Iran_US] Iran to host meeting with five regional countries: Why it matters - Al Jazeera",
+        "[Geopolitics_Iran_US] Iran warns it is ready for return to war as Trump mulls possible resumption of military action - The Globe and Mail",
         "[World] What we know about US and Israel's latest strikes on Iran",
         "[World] Analysis: Trump reignites Iran war and readies for fight with Congress",
         "[World] Watch: Moment strikes hit Iran, sending clouds of smoke into sky",
@@ -77,7 +77,7 @@
       ],
       "total": -3
     },
-    "fetched_utc": "2027-01-02T07:05:30.637789+00:00",
+    "fetched_utc": "2027-01-02T08:05:28.838311+00:00",
     "ok": true
   },
   "paused_until": "2027-01-01T18:05:29.070800+00:00"
