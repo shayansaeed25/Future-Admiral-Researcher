@@ -2,9 +2,9 @@
   "cooldown": {
     "XRP-USDT": "2027-01-02T00:05:29.070800+00:00"
   },
-  "last_briefing_slot": "2027-01-02-0",
+  "last_briefing_slot": "2027-01-02-1",
   "last_feed_alert_utc": "",
-  "last_heartbeat_date": "2027-01-01",
+  "last_heartbeat_date": "2027-01-02",
   "last_signal_candle_ts": {
     "ADA-USDT": 1796036400000,
     "APT-USDT": 1794988800000,
@@ -43,11 +43,11 @@
       "headlines": [
         "[Macro_CPI_PPI] Federal Reserve raises rates again, with 2 more hikes expected in 2027 - ABC News - Breaking News, Latest News and Videos",
         "[Macro_CPI_PPI] Key questions facing the Federal Reserve in 2027, from inflation to interest rates - CBS News",
-        "[Macro_CPI_PPI] The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates - CNBC",
         "[Macro_CPI_PPI] Fed officials see further rate hikes amid US inflation concern, minutes show - The Guardian",
+        "[Macro_CPI_PPI] The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates - CNBC",
         "[Geopolitics_Iran_US] Iran war in 2027: Will the US blockade force a deal or spark new fighting? - Iran International",
-        "[Geopolitics_Iran_US] Iran Update, December 30, 2026 - Institute for the Study of War",
         "[Geopolitics_Iran_US] Iran says it is ready for renewed war as Trump weighs resuming strikes - Yahoo",
+        "[Geopolitics_Iran_US] Iran warns US against renewed strikes as oil prices jump - The Hill",
         "[Geopolitics_Iran_US] Iran to host meeting with five regional countries: Why it matters - Al Jazeera",
         "[World] Kashmir villagers tell BBC they dug for avalanche survivors for days",
         "[World] Inside Havana shipyard targeted by US strikes",
@@ -78,7 +78,7 @@
       ],
       "total": -3
     },
-    "fetched_utc": "2027-01-02T03:05:31.089702+00:00",
+    "fetched_utc": "2027-01-02T04:05:54.771852+00:00",
     "ok": true
   },
   "paused_until": "2027-01-01T18:05:29.070800+00:00"
