@@ -2,7 +2,7 @@
   "cooldown": {
     "XRP-USDT": "2027-01-02T00:05:29.070800+00:00"
   },
-  "last_briefing_slot": "2027-01-01-5",
+  "last_briefing_slot": "2027-01-02-0",
   "last_feed_alert_utc": "",
   "last_heartbeat_date": "2027-01-01",
   "last_signal_candle_ts": {
@@ -39,15 +39,15 @@
       "errors": [
         "FREDcsv T10YIE: ReadTimeout HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed "
       ],
-      "fear_greed": 19,
+      "fear_greed": 12,
       "headlines": [
         "[Macro_CPI_PPI] Federal Reserve raises rates again, with 2 more hikes expected in 2027 - ABC News - Breaking News, Latest News and Videos",
         "[Macro_CPI_PPI] Key questions facing the Federal Reserve in 2027, from inflation to interest rates - CBS News",
         "[Macro_CPI_PPI] The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates - CNBC",
         "[Macro_CPI_PPI] Fed officials see further rate hikes amid US inflation concern, minutes show - The Guardian",
-        "[Geopolitics_Iran_US] Iran renews threats to hit global economy if US strikes again - Reuters",
         "[Geopolitics_Iran_US] Iran threatens \u2018painful\u2019 Middle East war as Trump mulls new strikes - CNN",
-        "[Geopolitics_Iran_US] Iran Update, December 30, 2026 - Institute for the Study of War",
+        "[Geopolitics_Iran_US] Iran war in 2027: Will the US blockade force a deal or spark new fighting? - Iran International",
+        "[Geopolitics_Iran_US] Iran says revenge for Khamenei killing is 'certain' as Trump weighs Tehran 'dust-off' - Fox News",
         "[Geopolitics_Iran_US] Iran to host meeting with five regional countries: Why it matters - Al Jazeera",
         "[World] Kashmir villagers tell BBC they dug for avalanche survivors for days",
         "[World] Inside Havana shipyard targeted by US strikes",
@@ -65,7 +65,7 @@
         "Oil $81 (-7% 20d)",
         "VIX 17.7",
         "Nasdaq -2.1% 5d",
-        "Fear&Greed 19",
+        "Fear&Greed 12",
         "News: Geopolitics-: us strike, Geopolitics-: us strike"
       ],
       "risk": -1,
@@ -78,7 +78,7 @@
       ],
       "total": -3
     },
-    "fetched_utc": "2027-01-01T23:05:28.494812+00:00",
+    "fetched_utc": "2027-01-02T00:05:31.742005+00:00",
     "ok": true
   },
   "paused_until": "2027-01-01T18:05:29.070800+00:00"
